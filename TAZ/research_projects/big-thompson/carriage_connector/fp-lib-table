@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name carriage_connector)(type KiCad)(uri "$(KIPRJMOD)/carriage_connector.pretty")(options "")(descr ""))
+)

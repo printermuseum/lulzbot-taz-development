@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="D">
+  <design>
+    <source>/home/aleph/big-thompson/carriage_connector/carriage_connector.sch</source>
+    <date>Mon 12 Dec 2016 10:02:14 AM MST</date>
+    <tool>Eeschema (2016-09-20 revision a0104d6)-master</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Carriage Connector</title>
+        <company>Aleph Objects Inc.</company>
+        <rev>0.5</rev>
+        <date>2016-12-07</date>
+        <source>carriage_connector.sch</source>
+        <comment number="1" value="GNU GPLv3, Copyright 2016"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="P1">
+      <value>CONN_02X10</value>
+      <footprint>Pin_Headers:Pin_Header_Straight_2x10</footprint>
+      <datasheet>https://www.mill-max.com/assets/pdfs/metric/013M.PDF</datasheet>
+      <fields>
+        <field name="MFG Name">Mill Max</field>
+        <field name="MFG Part Num">823-22-020-10-000101</field>
+        <field name="Distrib PN">ED8175-20-ND</field>
+        <field name="Distrib Link">http://www.digikey.com/product-detail/en/mill-max-manufacturing-corp/823-22-020-10-000101/ED8175-20-ND/1146852</field>
+        <field name="Tolerance">-</field>
+        <field name="Others">http://www.digikey.com/product-search/en/connectors-interconnects/rectangular-connectors-spring-loaded/1442900?k=&amp;pkeyword=&amp;pv28=2333&amp;FV=fff40016%2Cfff80454%2C6c0014%2C1680002&amp;mnonly=0&amp;newproducts=0&amp;ColumnSort=0&amp;page=1&amp;quantity=0&amp;ptm=0&amp;fid=0&amp;pageSize=25</field>
+      </fields>
+      <libsource lib="conn" part="CONN_02X10"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>584878D8</tstamp>
+    </comp>
+    <comp ref="P2">
+      <value>CONN_02X10</value>
+      <footprint>Pin_Headers:Pin_Header_Straight_2x10</footprint>
+      <datasheet>http://www.molex.com/pdm_docs/sd/901301120_sd.pdf</datasheet>
+      <fields>
+        <field name="MFG Name">Molex</field>
+        <field name="MFG Part Num">0901301120</field>
+        <field name="Distrib PN">WM8240-ND</field>
+        <field name="Distrib Link">http://www.digikey.com/product-detail/en/molex-llc/0901301120/WM8240-ND/760952</field>
+        <field name="Tolerance">-</field>
+        <field name="Others">http://www.digikey.com/product-search/en/connectors-interconnects/rectangular-connectors-headers-male-pins/1442547?k=&amp;pkeyword=&amp;pv88=34&amp;pv90=2&amp;FV=fff40016%2Cfff802f3&amp;mnonly=0&amp;newproducts=0&amp;ColumnSort=0&amp;page=1&amp;quantity=0&amp;ptm=0&amp;fid=0&amp;pageSize=25</field>
+      </fields>
+      <libsource lib="conn" part="CONN_02X10"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>584888F6</tstamp>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="conn" part="CONN_02X10">
+      <description>Connector, double row, 02x10</description>
+      <footprints>
+        <fp>Pin_Header_Straight_2X10</fp>
+        <fp>Pin_Header_Angled_2X10</fp>
+        <fp>Socket_Strip_Straight_2X10</fp>
+        <fp>Socket_Strip_Angled_2X10</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">CONN_02X10</field>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+        <pin num="7" name="P7" type="passive"/>
+        <pin num="8" name="P8" type="passive"/>
+        <pin num="9" name="P9" type="passive"/>
+        <pin num="10" name="P10" type="passive"/>
+        <pin num="11" name="P11" type="passive"/>
+        <pin num="12" name="P12" type="passive"/>
+        <pin num="13" name="P13" type="passive"/>
+        <pin num="14" name="P14" type="passive"/>
+        <pin num="15" name="P15" type="passive"/>
+        <pin num="16" name="P16" type="passive"/>
+        <pin num="17" name="P17" type="passive"/>
+        <pin num="18" name="P18" type="passive"/>
+        <pin num="19" name="P19" type="passive"/>
+        <pin num="20" name="P20" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="conn">
+      <uri>/usr/share/kicad/template/conn.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/IO1">
+      <node ref="P1" pin="6"/>
+      <node ref="P2" pin="6"/>
+    </net>
+    <net code="2" name="+3V3">
+      <node ref="P1" pin="2"/>
+      <node ref="P2" pin="2"/>
+    </net>
+    <net code="3" name="+5V">
+      <node ref="P2" pin="1"/>
+      <node ref="P1" pin="1"/>
+    </net>
+    <net code="4" name="/IO2">
+      <node ref="P2" pin="8"/>
+      <node ref="P1" pin="8"/>
+    </net>
+    <net code="5" name="/IO3">
+      <node ref="P2" pin="10"/>
+      <node ref="P1" pin="10"/>
+    </net>
+    <net code="6" name="/OB2">
+      <node ref="P1" pin="12"/>
+      <node ref="P2" pin="12"/>
+    </net>
+    <net code="7" name="/OB1">
+      <node ref="P1" pin="14"/>
+      <node ref="P2" pin="14"/>
+    </net>
+    <net code="8" name="/OA2">
+      <node ref="P2" pin="16"/>
+      <node ref="P1" pin="16"/>
+    </net>
+    <net code="9" name="/OA1">
+      <node ref="P2" pin="18"/>
+      <node ref="P1" pin="18"/>
+    </net>
+    <net code="10" name="/IO0">
+      <node ref="P2" pin="4"/>
+      <node ref="P1" pin="4"/>
+    </net>
+    <net code="11" name="GND">
+      <node ref="P1" pin="20"/>
+      <node ref="P2" pin="20"/>
+    </net>
+    <net code="12" name="/IO5">
+      <node ref="P2" pin="11"/>
+      <node ref="P1" pin="11"/>
+    </net>
+    <net code="13" name="/IO6">
+      <node ref="P1" pin="13"/>
+      <node ref="P2" pin="13"/>
+    </net>
+    <net code="14" name="/IO7">
+      <node ref="P1" pin="15"/>
+      <node ref="P2" pin="15"/>
+    </net>
+    <net code="15" name="/E-FAN">
+      <node ref="P1" pin="17"/>
+      <node ref="P2" pin="17"/>
+    </net>
+    <net code="16" name="/HEAT">
+      <node ref="P2" pin="19"/>
+      <node ref="P1" pin="19"/>
+    </net>
+    <net code="17" name="/IO4">
+      <node ref="P1" pin="9"/>
+      <node ref="P2" pin="9"/>
+    </net>
+    <net code="18" name="/MOSI">
+      <node ref="P1" pin="3"/>
+      <node ref="P2" pin="3"/>
+    </net>
+    <net code="19" name="/SCLK">
+      <node ref="P1" pin="5"/>
+      <node ref="P2" pin="5"/>
+    </net>
+    <net code="20" name="/MISO">
+      <node ref="P2" pin="7"/>
+      <node ref="P1" pin="7"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,208 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 10118241-001RLF
+D Micro HDMI Receptacle
+K micro hdmi
+$ENDCMP
+#
+$CMP 2N7002P,215
+D 60V Max Vds, 1.75V Typ 2.5V Max Vgsth, 360mA Max Id, 1Ω Typ 1.6Ω Max Rdson
+K NMOS, NFET, N-Channel, MOSFET
+$ENDCMP
+#
+$CMP 74LVC1G06
+D Single Inverter Buffer/Driver With Open-Drain Output
+K Buffer Open-Drain
+$ENDCMP
+#
+$CMP 74LVC1G07
+D Single Buffer/Driver With Open-Drain Output
+K Buffer Open-Drain
+$ENDCMP
+#
+$CMP 74LVC1G74
+D Dual D FlipFlop, Set & Reset
+K TTL DFF
+F 74xx/74hc_hct74.pdf
+$ENDCMP
+#
+$CMP 74LVC2G241
+D Dual buffer/line driver; 3-state
+K Buffer
+$ENDCMP
+#
+$CMP 74x2G00
+D Dual nand2
+K TTL nand2
+$ENDCMP
+#
+$CMP ASDMB
+D Clock Oscillator
+$ENDCMP
+#
+$CMP CGND
+K Chassis, GND
+$ENDCMP
+#
+$CMP CONN_01X06_SEP
+D Connector, single row, 01x06, seperate
+K connector seperate
+$ENDCMP
+#
+$CMP CONN_01X10_SEP
+D Connector, single row, 01x10, seperate
+K connector seperate
+$ENDCMP
+#
+$CMP CS326
+D 8-SMD, Dual DC Optocoupler, Vds_max 40V,
+K CMOS DC Dual Optocoupler
+F http://cotorelay.com/wp-content/uploads/2014/10/ct326_cs326_mosfet_relay_datasheet.pdf
+$ENDCMP
+#
+$CMP DMP3098L-7
+D -30V Vds, 3.8A Id, P-Channel MOSFET, SOT23
+K P-Channel MOSFET
+F http://www.diodes.com/_files/datasheets/ds31447.pdf
+$ENDCMP
+#
+$CMP EMI_FILTER_4pin
+D Common Mode Choke
+$ENDCMP
+#
+$CMP EMMC**G-S100
+D Kingston Embedded MMC 153-Pin
+K eMMC
+$ENDCMP
+#
+$CMP Ethernet_Connector
+D Ethernet Connector
+K T568A, T568B, Ethernet, RJ45
+$ENDCMP
+#
+$CMP HDMI_1V8
+K POWER, PWR
+$ENDCMP
+#
+$CMP LAN8710A
+D Ethernet Transceiver
+K Ethernet
+$ENDCMP
+#
+$CMP LED_Short
+D LED generic
+K led diode
+$ENDCMP
+#
+$CMP LM2592HVSX-5.0
+D Fixed 150-kHz 5V 2A BJT Buck Converter
+$ENDCMP
+#
+$CMP Micro_SD_Card_Shield
+D Micro SD Card Socket
+K connector SD microsd
+F http://katalog.we-online.de/em/datasheet/693072010801.pdf
+$ENDCMP
+#
+$CMP SMALL_VARISTOR
+D Voltage dependent resistor
+K vdr resistance
+$ENDCMP
+#
+$CMP SW_DPST_Passive
+D Double Pole Single Throw (DPST) Switch, small symbol
+K switch dual double-pole single-throw OFF-ON
+$ENDCMP
+#
+$CMP SYS_5V
+K POWER, PWR
+$ENDCMP
+#
+$CMP TDA19988BHN/C1,557
+D HDMI 1.4a Transmitter
+K HDMI
+$ENDCMP
+#
+$CMP TMC260
+D Trinamic Programmable Stepper Motor Driver
+K Stepper, Motor, Driver
+F http://www.trinamic.com/_articles/products/integrated-circuits/tmc260/_datasheet/TMC260_datasheet.pdf
+$ENDCMP
+#
+$CMP TPD4S012
+D four-channel TVS based ESD protection diode array for USB
+$ENDCMP
+#
+$CMP TPS2051B
+D Single, Current-Limited, Power-Distribution Switch
+$ENDCMP
+#
+$CMP TVH431
+D Low-Voltage Adjustable Precision Shunt Regulators
+K Regulator
+$ENDCMP
+#
+$CMP Test_Point
+D point
+K point tp
+$ENDCMP
+#
+$CMP USB_B_2Shield
+D USB Type B connector
+K connector USB USB_B
+$ENDCMP
+#
+$CMP USB_DC
+K POWER, PWR
+$ENDCMP
+#
+$CMP USB_OTG_5_SHIELD_PINS
+D USB micro/mini connector
+K connector USB USB_OTG USB_mini USB_micro
+$ENDCMP
+#
+$CMP VDD_1V8
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_3V3A
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_3V3AUX
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_3V3B
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_5V
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_CORE
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_DDR
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_MPU
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_PHYA
+K PHY, POWER, PWR
+$ENDCMP
+#
+$CMP VDD_PLL
+K POWER, PWR
+$ENDCMP
+#
+$CMP VDD_RTC
+K POWER, PWR
+$ENDCMP
+#
+#End Doc Library

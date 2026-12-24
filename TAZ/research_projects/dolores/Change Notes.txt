@@ -1,0 +1,7 @@
+Change notes 
+
+
+Rev 3 JMS 1-4-17
+- Change nozzle to match v6 nozzle cone angle
+- Change heat break retention method from drilled points to turned grooves
+- 

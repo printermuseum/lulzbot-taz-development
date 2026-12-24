@@ -1,0 +1,296 @@
+EESchema Schematic File Version 2
+LIBS:KiMBo-rescue
+LIBS:power
+LIBS:device
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:KiMBo
+LIBS:KiMBo-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 9 25
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L C C39
+U 1 1 589C8DA1
+P 6900 2750
+F 0 "C39" H 7015 2796 50  0000 L CNN
+F 1 "10μF" H 7015 2705 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0603" H 6900 2750 50  0001 C CNN
+F 3 "" H 6900 2750 50  0000 C CNN
+	1    6900 2750
+	-1   0    0    -1  
+$EndComp
+$Comp
+L C C40
+U 1 1 589C8DE9
+P 7100 2750
+F 0 "C40" H 7215 2796 50  0000 L CNN
+F 1 "10μF" H 7215 2705 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0603" H 7100 2750 50  0001 C CNN
+F 3 "" H 7100 2750 50  0000 C CNN
+	1    7100 2750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7100 2550 7100 2600
+Wire Wire Line
+	6900 2550 7100 2550
+Wire Wire Line
+	6900 2550 6900 2600
+Wire Wire Line
+	7000 2550 7000 2500
+Connection ~ 7000 2550
+Wire Wire Line
+	7100 2950 7100 2900
+Wire Wire Line
+	6900 2950 7100 2950
+Wire Wire Line
+	6900 2950 6900 2900
+Wire Wire Line
+	7000 2950 7000 3000
+Connection ~ 7000 2950
+$Comp
+L GND #PWR0138
+U 1 1 589C8FE8
+P 7000 3000
+F 0 "#PWR0138" H 7000 2750 50  0001 C CNN
+F 1 "GND" H 7005 2827 50  0000 C CNN
+F 2 "" H 7000 3000 50  0000 C CNN
+F 3 "" H 7000 3000 50  0000 C CNN
+	1    7000 3000
+	1    0    0    -1  
+$EndComp
+Text HLabel 6600 3500 2    60   BiDi ~ 0
+SD.D2
+Text HLabel 6600 3400 2    60   BiDi ~ 0
+SD.D3
+Text HLabel 6600 3800 2    60   BiDi ~ 0
+SD.CMD
+Text HLabel 6600 3900 2    60   Output ~ 0
+SD.CLK
+Text HLabel 6600 3700 2    60   BiDi ~ 0
+SD.D0
+Text HLabel 6600 3600 2    60   BiDi ~ 0
+SD.D1
+Wire Wire Line
+	4800 3400 6600 3400
+Wire Wire Line
+	4800 3500 6600 3500
+Wire Wire Line
+	4800 3600 6600 3600
+Wire Wire Line
+	4800 3700 6600 3700
+Wire Wire Line
+	4800 3800 6600 3800
+Wire Wire Line
+	4800 3900 6600 3900
+$Comp
+L R R83
+U 1 1 58F3951D
+P 5300 3100
+F 0 "R83" H 5350 3150 50  0000 L CNN
+F 1 "10kΩ" H 5300 2950 50  0000 L CNN
+F 2 "Resistors_SMD:R_0603" V 5230 3100 50  0001 C CNN
+F 3 "" H 5300 3100 50  0000 C CNN
+	1    5300 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R84
+U 1 1 58F3959D
+P 5550 3100
+F 0 "R84" H 5600 3150 50  0000 L CNN
+F 1 "10kΩ" H 5550 2950 50  0000 L CNN
+F 2 "Resistors_SMD:R_0603" V 5480 3100 50  0001 C CNN
+F 3 "" H 5550 3100 50  0000 C CNN
+	1    5550 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R85
+U 1 1 58F395D9
+P 5800 3100
+F 0 "R85" H 5850 3150 50  0000 L CNN
+F 1 "10kΩ" H 5800 2950 50  0000 L CNN
+F 2 "Resistors_SMD:R_0603" V 5730 3100 50  0001 C CNN
+F 3 "" H 5800 3100 50  0000 C CNN
+	1    5800 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R86
+U 1 1 58F39A19
+P 6050 3100
+F 0 "R86" H 6100 3150 50  0000 L CNN
+F 1 "10kΩ" H 6050 2950 50  0000 L CNN
+F 2 "Resistors_SMD:R_0603" V 5980 3100 50  0001 C CNN
+F 3 "" H 6050 3100 50  0000 C CNN
+	1    6050 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R87
+U 1 1 58F39B2F
+P 6300 3100
+F 0 "R87" H 6350 3150 50  0000 L CNN
+F 1 "10kΩ" H 6300 2950 50  0000 L CNN
+F 2 "Resistors_SMD:R_0603" V 6230 3100 50  0001 C CNN
+F 3 "" H 6300 3100 50  0000 C CNN
+	1    6300 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R88
+U 1 1 58F39B72
+P 6550 3100
+F 0 "R88" H 6620 3146 50  0000 L CNN
+F 1 "10kΩ" H 6620 3055 50  0000 L CNN
+F 2 "Resistors_SMD:R_0603" V 6480 3100 50  0001 C CNN
+F 3 "" H 6550 3100 50  0000 C CNN
+	1    6550 3100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5300 3250 5300 3400
+Connection ~ 5300 3400
+Wire Wire Line
+	5550 3250 5550 3500
+Connection ~ 5550 3500
+Wire Wire Line
+	5800 3250 5800 3600
+Connection ~ 5800 3600
+Wire Wire Line
+	6050 3250 6050 3700
+Connection ~ 6050 3700
+Wire Wire Line
+	6300 3250 6300 3800
+Connection ~ 6300 3800
+Wire Wire Line
+	6550 3250 6550 3900
+Connection ~ 6550 3900
+Text HLabel 4800 3300 0    60   Input ~ 0
+SPI0_CS1
+$Comp
+L R R82
+U 1 1 58F3C883
+P 5050 3100
+F 0 "R82" H 5100 3150 50  0000 L CNN
+F 1 "10kΩ" H 5050 2950 50  0000 L CNN
+F 2 "Resistors_SMD:R_0603" V 4980 3100 50  0001 C CNN
+F 3 "" H 5050 3100 50  0000 C CNN
+	1    5050 3100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4800 3300 6600 3300
+Wire Wire Line
+	5050 3250 5050 3300
+Connection ~ 5050 3300
+Wire Wire Line
+	5050 2950 5050 2900
+Wire Wire Line
+	5050 2900 6550 2900
+Wire Wire Line
+	6550 2900 6550 2950
+Wire Wire Line
+	6300 2950 6300 2900
+Connection ~ 6300 2900
+Wire Wire Line
+	6050 2950 6050 2900
+Connection ~ 6050 2900
+Wire Wire Line
+	5800 2850 5800 2950
+Connection ~ 5800 2900
+Wire Wire Line
+	5550 2950 5550 2900
+Connection ~ 5550 2900
+Wire Wire Line
+	5300 2950 5300 2900
+Connection ~ 5300 2900
+Text HLabel 6600 3300 2    60   Output ~ 0
+SD.CD
+Text Notes 4800 3300 0    60   ~ 0
+C15
+Text HLabel 4800 3700 0    60   BiDi ~ 0
+MMC0_DAT0
+Text HLabel 4800 3600 0    60   BiDi ~ 0
+MMC0_DAT1
+Text HLabel 4800 3500 0    60   BiDi ~ 0
+MMC0_DAT2
+Text HLabel 4800 3400 0    60   BiDi ~ 0
+MMC0_DAT3
+Text HLabel 4800 3800 0    60   BiDi ~ 0
+MMC0_CMD
+Text HLabel 4800 3900 0    60   Input ~ 0
+MMC0_CLK
+Text Notes 4800 3400 0    60   ~ 0
+F17
+Text Notes 4800 3500 0    60   ~ 0
+F18
+Text Notes 4800 3600 0    60   ~ 0
+G15
+Text Notes 4800 3700 0    60   ~ 0
+G16
+Text Notes 4800 3800 0    60   ~ 0
+G18
+Text Notes 4800 3900 0    60   ~ 0
+G17
+$Comp
+L VDD_3V3B #PWR0139
+U 1 1 5A066650
+P 5800 2850
+F 0 "#PWR0139" H 5800 2700 50  0001 C CNN
+F 1 "VDD_3V3B" H 5815 3023 50  0000 C CNN
+F 2 "" H 5800 2850 50  0000 C CNN
+F 3 "" H 5800 2850 50  0000 C CNN
+	1    5800 2850
+	1    0    0    -1  
+$EndComp
+$Comp
+L VDD_3V3B #PWR0140
+U 1 1 5A066680
+P 7000 2500
+F 0 "#PWR0140" H 7000 2350 50  0001 C CNN
+F 1 "VDD_3V3B" H 7015 2673 50  0000 C CNN
+F 2 "" H 7000 2500 50  0000 C CNN
+F 3 "" H 7000 2500 50  0000 C CNN
+	1    7000 2500
+	1    0    0    -1  
+$EndComp
+$EndSCHEMATC
