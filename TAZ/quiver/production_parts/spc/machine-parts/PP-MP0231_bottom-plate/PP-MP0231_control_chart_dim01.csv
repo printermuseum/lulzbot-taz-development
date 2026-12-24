@@ -1,0 +1,26 @@
+,Config,ucl,lcl,dim01
+Chart Title,"PP-MP0131 Bottom Plate, Quiver Dim01",35.25,33.75,34.48
+X-axis,,,,34.52
+Y-axis 1,dim01,,,34.49
+Y-axis 2,,,,34.52
+Y-axis 3,,,,34.49
+Y-axis 4,,,,34.64
+UCL,ucl,,,34.52
+LCL,lcl,,,34.54
+X label,Index,,,34.49
+Y label,Dimension (mm),,,34.49
+hist1,dim01,,,34.5
+hist2,,,,34.49
+hist3,,,,34.49
+hist4,,,,34.49
+change index,,,,34.53
+change,,,,34.48
+,,,,34.49
+,,,,34.48
+,,,,34.5
+,,,,34.47
+,,,,34.5
+,,,,34.55
+,,,,34.51
+,,,,34.49
+,,,,34.49

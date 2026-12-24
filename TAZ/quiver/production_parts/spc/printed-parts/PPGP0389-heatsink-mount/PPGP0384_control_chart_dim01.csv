@@ -1,0 +1,17 @@
+,Config,dim01,dim01b,ucl,lcl
+Chart Title,PP-GP0384: Heatsink Fan Mount Dim01,9.118,9.227,9.25,8.75
+X-axis,,9.027,9.128,,
+Y-axis 1,dim01,8.979,8.991,,
+Y-axis 2,dim01b,9.055,9.064,,
+Y-axis 3,,9.058,9.063,,
+Y-axis 4,,8.905,8.939,,
+UCL,ucl,8.905,8.928,,
+LCL,lcl,8.96,8.977,,
+X label,,8.962,8.973,,
+Y label,,,,,
+hist1,dim01,,,,
+hist2,dim01b,,,,
+hist3,,,,,
+hist4,,,,,
+change index,,,,,
+change,,,,,
