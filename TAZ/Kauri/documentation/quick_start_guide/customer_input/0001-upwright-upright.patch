@@ -1,0 +1,24 @@
+From fb93262f5c706ffce865bf1102d7d82e6f782e12 Mon Sep 17 00:00:00 2001
+From: Jason Felice <jason.m.felice@gmail.com>
+Date: Fri, 6 Mar 2015 18:48:04 -0500
+Subject: [PATCH 1/5] upwright -> upright
+
+---
+ quick_start_guide.sla | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/quick_start_guide.sla b/quick_start_guide.sla
+index fee10b2..7c2f5d9 100644
+--- a/quick_start_guide.sla
++++ b/quick_start_guide.sla
+@@ -208,7 +208,7 @@
+         <PAGEOBJECT OwnPage="0" PTYPE="4" XPOS="755.84455" YPOS="585.0016" WIDTH="238.59375" HEIGHT="53" RADRECT="0" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="None" PCOLOR2="None" COLUMNS="1" COLGAP="0" NAMEDLST="" SHADE="100" SHADE2="100" GRTYP="0" ROT="0" PLINEART="1" PLINEEND="0" PLINEJOIN="0" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" PICART="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" FLIPPEDH="0" FLIPPEDV="0" SCALETYPE="1" RATIO="1" PRINTABLE="1" ANNOTATION="0" ANNAME="" TEXTFLOWMODE="1" TEXTFLOW="1" TEXTFLOW2="0" TEXTFLOW3="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" FLOP="0" PFILE="" PFILE2="" PFILE3="" PRFILE="" EPROF="" IRENDER="1" EMBEDDED="1" LOCK="0" LOCKR="0" REVERS="0" TransValue="0" TransValueS="0" TransBlend="0" TransBlendS="0" isTableItem="0" TopLine="0" LeftLine="0" RightLine="0" BottomLine="0" isGroupControl="0" NUMDASH="0" DASHS="" DASHOFF="0" NUMPO="16" POCOOR="0 0 0 0 238.594 0 238.594 0 238.594 0 238.594 0 238.594 53 238.594 53 238.594 53 238.594 53 0 53 0 53 0 53 0 53 0 0 0 0 " NUMCO="16" COCOOR="0 0 0 0 238.594 0 238.594 0 238.594 0 238.594 0 238.594 53 238.594 53 238.594 53 238.594 53 0 53 0 53 0 53 0 53 0 0 0 0 " NUMGROUP="0" GROUPS="" startArrowIndex="0" endArrowIndex="0" OnMasterPage="" ImageClip="" ImageRes="1" Pagenumber="0" isInline="0" fillRule="1" doOverprint="0" gXpos="0" gYpos="0" gWidth="0" gHeight="0" LAYER="1" BOOKMARK="0" NEXTITEM="-1" BACKITEM="-1">
+             <ITEXT FONT="Outage Regular" FONTSIZE="11" CH="A"/>
+             <ITEXT CH=" "/>
+-            <ITEXT FONT="Museo 300" FONTSIZE="9" CH="While keeping the printer in the box, pick up by the black aluminum frame and rotate the printer and foam 90 degrees - setting it upwright within the box. Make sure name plate at top is UP. Remove top foam. "/>
++            <ITEXT FONT="Museo 300" FONTSIZE="9" CH="While keeping the printer in the box, pick up by the black aluminum frame and rotate the printer and foam 90 degrees - setting it upright within the box. Make sure name plate at top is UP. Remove top foam. "/>
+             <trail LINESP="10"/>
+             <PageItemAttributes/>
+         </PAGEOBJECT>
+-- 
+1.9.3

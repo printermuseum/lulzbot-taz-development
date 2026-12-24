@@ -1,0 +1,123 @@
+/***** menu CSS *****/
+@media print {
+	.menu, .menua, .ssmenu, .ssmenua {
+		visibility:hidden;
+	}
+}
+
+.menu, .menua, .ssmenu, .ssmenua {
+/*menu設定*/
+	background-color:#0F0F0F;
+	color:black;
+	font-size:11px;
+	border:0px solid #9F7F85;
+	padding:-1px;
+	width:350px;
+	margin:-1em;
+}
+.menu, .menua
+{
+	border:0px solid #9F7F85;
+	text-align:center; 	 /*menu字體置中*/
+	FILTER: progid:DXImageTransform.Microsoft.Shadow(direction=135,color=#c7c4e3,strength=5);	
+}
+.ssmenu, .ssmenua 
+{
+	/*
+	background-image: url('lookxpback.gif');
+	background-attachment:left;
+	background-repeat:repeat-y;
+	*/
+	FILTER: progid:DXImageTransform.Microsoft.Shadow(direction=135,color=#c7c4e3,strength=5);
+}
+
+.menu span, .menua span, .ssmenu span, .ssmenua span {
+	display:none;
+}
+
+.ssmenu ul, .ssmenu li, .ssmenua ul, .ssmenua li {
+/* Les items (les <li>) des sous-menus, notamment pour enlever les puces des liste */
+	padding:0;
+	list-style-type:none;
+}
+
+.menu a, .ssmenu a, .menu a:visited, .ssmenu a:visited {
+/* Les liens qui ne sont pas sous le curseur.
+	Un width:100% fait planter Mozilla, sans le width:100% c'est IE et Opera...
+	La combinaison aucun width et height:100% marche sur tous, donc ne pas toucher */
+	font-size:11px;
+	font-family:Verdana;
+	text-decoration:none;
+	color:white;
+	padding:3px 2px;
+/* Ne pas modifier le block */
+	display:block;
+/*	Un width:100% fait planter Mozilla, sans le width:100% c'est IE et Opera... La combinaison
+	aucun width et height:100% marche sur tous, donc ne pas toucher ces 2 lignes */
+/*	height:100%;
+	margin:0px;*/
+	margin:0px;
+	width:102%;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+}
+
+.menua a, .menua a:visited, .ssmenua a, .ssmenua a:visited {
+/* Les liens qui ne sont pas sous le curseur.
+	Un width:100% fait planter Mozilla, sans le width:100% c'est IE et Opera...
+	La combinaison aucun width et height:100% marche sur tous, donc ne pas toucher */
+	background-color:#d10406;
+	font-family:Verdana;
+	text-decoration:none;
+	color:white;
+	padding:3px 2px;
+	font-weight:	700;
+/* Ne pas modifier le block */
+	display:block;
+/*	Un width:100% fait planter Mozilla, sans le width:100% c'est IE et Opera... La combinaison
+	aucun width et height:100% marche sur tous, donc ne pas toucher ces 2 lignes */
+/*	height:100%;
+	margin:0px;*/
+	margin:0px;
+	width:100%;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+}
+
+html>body .menu a, html>body .menu a:visited, html>body .menu a:hover, html>body .menu a:active,
+html>body .menua a, html>body .menua a:visited, html>body .menua a:hover, html>body .menua a:active,
+html>body .ssmenu a, html>body .ssmenu a:visited, html>body .ssmenu a:hover, html>body .ssmenu a:active,
+html>body .ssmenua a, html>body .ssmenua a:visited, html>body .ssmenua a:hover, html>body .ssmenua a:active {
+	width :auto;
+}
+
+
+.ssmenu ul:hover, .ssmenu a:hover, .ssmenu a:focus,
+.ssmenua ul:hover, .ssmenua a:hover, .ssmenua a:focus,
+.menua a:hover, .menua a:focus,
+.menu a:hover, .menu a:focus {
+	border:1px solid #ffffff;
+	background-color: red ;
+	color:white;
+	text-decoration:none;
+	padding:2px 1px;
+	font-weight:	500;
+}
+
+img {
+	border:none;
+}
+
+.ssmenu img, .ssmenua img {
+	margin-right:8px;
+}
+
+.ssmenu img.hr, .ssmenua img.hr {
+	margin-top:1px;
+	margin-bottom:1px;
+	margin-left:0;
+	margin-right:0;
+	width:100%;
+	height:1;
+	display:block;
+}

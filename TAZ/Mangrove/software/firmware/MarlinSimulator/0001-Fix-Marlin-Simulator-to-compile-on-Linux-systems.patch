@@ -1,0 +1,216 @@
+From a1d42d63040814bab0f3c52ae6552b41e798de5f Mon Sep 17 00:00:00 2001
+From: Youness Alaoui <kakaroto@kakaroto.homelinux.net>
+Date: Tue, 17 Nov 2015 13:01:58 -0500
+Subject: [PATCH] Fix Marlin Simulator to compile on Linux systems
+
+---
+ MarlinSimulator/UltiLCD2_Sim.cbp               |  2 +-
+ MarlinSimulator/arduino_sim/HardwareSerial.cpp |  2 +-
+ MarlinSimulator/arduino_sim/WString.cpp        | 13 +++++------
+ MarlinSimulator/avr_sim/avr/pgmspace.h         | 31 ++++++++++++++++++++++++++
+ MarlinSimulator/avr_sim/avr/sim_io.cpp         | 14 ++++++------
+ 5 files changed, 46 insertions(+), 16 deletions(-)
+
+diff --git a/MarlinSimulator/UltiLCD2_Sim.cbp b/MarlinSimulator/UltiLCD2_Sim.cbp
+index 800c3fa..88a7df7 100644
+--- a/MarlinSimulator/UltiLCD2_Sim.cbp
++++ b/MarlinSimulator/UltiLCD2_Sim.cbp
+@@ -12,6 +12,7 @@
+ 				<Option type="1" />
+ 				<Option compiler="gcc" />
+ 				<Compiler>
++					<Add option="-fpermissive" />
+ 					<Add option="-g" />
+ 				</Compiler>
+ 			</Target>
+@@ -39,7 +40,6 @@
+ 			<Add directory="C:/Software/SecretMarlin/UltiLCD2_Sim/" />
+ 		</Compiler>
+ 		<Linker>
+-			<Add library="SDLmain" />
+ 			<Add library="SDL" />
+ 		</Linker>
+ 		<Unit filename="../Marlin/Configuration.h" />
+diff --git a/MarlinSimulator/arduino_sim/HardwareSerial.cpp b/MarlinSimulator/arduino_sim/HardwareSerial.cpp
+index b8d65d8..f0a231d 100644
+--- a/MarlinSimulator/arduino_sim/HardwareSerial.cpp
++++ b/MarlinSimulator/arduino_sim/HardwareSerial.cpp
+@@ -15,7 +15,7 @@
+   You should have received a copy of the GNU Lesser General Public
+   License along with this library; if not, write to the Free Software
+   Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+-  
++
+   Modified 23 November 2006 by David A. Mellis
+   Modified 28 September 2010 by Mark Sproul
+ */
+diff --git a/MarlinSimulator/arduino_sim/WString.cpp b/MarlinSimulator/arduino_sim/WString.cpp
+index c6839fc..d270179 100644
+--- a/MarlinSimulator/arduino_sim/WString.cpp
++++ b/MarlinSimulator/arduino_sim/WString.cpp
+@@ -21,7 +21,6 @@
+ 
+ #include "WString.h"
+ 
+-
+ /*********************************************/
+ /*  Constructors                             */
+ /*********************************************/
+@@ -185,10 +184,10 @@ void String::move(String &rhs)
+ String & String::operator = (const String &rhs)
+ {
+ 	if (this == &rhs) return *this;
+-	
++
+ 	if (rhs.buffer) copy(rhs.buffer, rhs.len);
+ 	else invalidate();
+-	
++
+ 	return *this;
+ }
+ 
+@@ -210,7 +209,7 @@ String & String::operator = (const char *cstr)
+ {
+ 	if (cstr) copy(cstr, strlen(cstr));
+ 	else invalidate();
+-	
++
+ 	return *this;
+ }
+ 
+@@ -398,7 +397,7 @@ unsigned char String::equalsIgnoreCase( const String &s2 ) const
+ 	const char *p2 = s2.buffer;
+ 	while (*p1) {
+ 		if (tolower(*p1++) != tolower(*p2++)) return 0;
+-	} 
++	}
+ 	return 1;
+ }
+ 
+@@ -429,7 +428,7 @@ char String::charAt(unsigned int loc) const
+ 	return operator[](loc);
+ }
+ 
+-void String::setCharAt(unsigned int loc, char c) 
++void String::setCharAt(unsigned int loc, char c)
+ {
+ 	if (loc < len) buffer[loc] = c;
+ }
+@@ -543,7 +542,7 @@ String String::substring(unsigned int left, unsigned int right) const
+ 	if (left > len) return out;
+ 	if (right > len) right = len;
+ 	char temp = buffer[right];  // save the replaced character
+-	buffer[right] = '\0';	
++	buffer[right] = '\0';
+ 	out = buffer + left;  // pointer arithmetic
+ 	buffer[right] = temp;  //restore character
+ 	return out;
+diff --git a/MarlinSimulator/avr_sim/avr/pgmspace.h b/MarlinSimulator/avr_sim/avr/pgmspace.h
+index bba9219..d78500f 100644
+--- a/MarlinSimulator/avr_sim/avr/pgmspace.h
++++ b/MarlinSimulator/avr_sim/avr/pgmspace.h
+@@ -63,6 +63,37 @@ inline static char * 	utoa (unsigned int __val, char *__s, int __radix)
+     return ultoa(__val, __s, __radix);
+ }
+ 
++/* Cheating some none-standard C functions in here (normally provided by avr-libc), so WString.h of Arduino sees this function */
++inline static char * 	ltoa (long int __val, char *__s, int __radix)
++{
++    char* c = __s;
++    long n = __radix;
++    if (__val < 0) {
++        __val = -__val;
++        *c++ = '-';
++    }
++
++    while(n < __val)
++        n *= __radix;
++    n /= __radix;
++    while(n)
++    {
++        int v = (__val / n) % __radix;
++        if (v < 10)
++            *c++ = '0' + v;
++        else
++            *c++ = 'a' + v - 10;
++        n /= __radix;
++    }
++    *c = '\0';
++    return __s;
++}
++
++inline static char * 	itoa (int __val, char *__s, int __radix)
++{
++    return ltoa(__val, __s, __radix);
++}
++
+ 
+ inline static double square(double __x) { return __x * __x; }
+ 
+diff --git a/MarlinSimulator/avr_sim/avr/sim_io.cpp b/MarlinSimulator/avr_sim/avr/sim_io.cpp
+index 504ec6e..7366304 100644
+--- a/MarlinSimulator/avr_sim/avr/sim_io.cpp
++++ b/MarlinSimulator/avr_sim/avr/sim_io.cpp
+@@ -3,7 +3,7 @@
+ #include <stdio.h>
+ #include <SDL/SDL.h>
+ 
+-#include "../../Marlin/configuration.h"
++#include "../../Marlin/Configuration.h"
+ #include "../../Marlin/pins.h"
+ #include "../../Marlin/fastio.h"
+ 
+@@ -31,7 +31,7 @@ void sim_check_interrupts()
+     unsigned int ticks = SDL_GetTicks();
+     int tickDiff = ticks - prevTicks;
+     prevTicks = ticks;
+-    
++
+     if (!(SREG & _BV(SREG_I)))
+         return;
+ 
+@@ -53,13 +53,13 @@ void sim_check_interrupts()
+         twiIntStart = 0;
+     }
+ #endif
+-    
++
+     //if (tickDiff > 1)
+     //    printf("Ticks slow! %i\n", tickDiff);
+     if (tickDiff > 0)
+     {
+         ms_callback();
+-    
++
+         cli();
+         for(int n=0;n<tickDiff;n++)
+         {
+@@ -68,7 +68,7 @@ void sim_check_interrupts()
+             if (TIMSK0 & _BV(TOIE0))
+                 TIMER0_OVF_vect();
+         }
+-        
++
+         //Timer1 runs at 16Mhz / 8 ticks per second.
+         unsigned int waveformMode = ((TCCR1B & (_BV(WGM13) | _BV(WGM12))) >> 1) | (TCCR1A & (_BV(WGM11) | _BV(WGM10)));
+         unsigned int clockSource = TCCR1B & (_BV(CS12) | _BV(CS11) | _BV(CS10));
+@@ -86,7 +86,7 @@ void sim_check_interrupts()
+         case 7: tickCount = 0; break;
+         }
+         tickCount *= 4;//For some reason the stepper speed is to slow, so cheat the timer routine.
+-        
++
+         if (tickCount > 0 && OCR1A > 0)
+         {
+             ticks += tickCount;
+@@ -124,6 +124,6 @@ void sim_setup(sim_ms_callback_t callback)
+         fclose(f);
+     }
+     ms_callback = callback;
+-        
++
+     UCSR0A = 0;
+ }
+-- 
+2.4.3
+
