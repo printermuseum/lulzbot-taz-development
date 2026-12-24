@@ -1,0 +1,94 @@
+\begin{theglossary}
+\glossitem {\memgloterm{.gcode}}{\memglodesc{The file extension for G-Code files}} {\memgloref{}}{\memglonum{
+		\memjustarg{14}}}
+\glossitem {\memgloterm{3D Printer}}{\memglodesc{Also referred to as additive manufacturing, is the process of fabricating objects from 3D model data, through the deposition of a material in accumulative layers.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{ABS}}{\memglodesc{Acrylonitrile butadiene styrene thermoplastic. Usually extrudes at 230C with the Budaschnozzle and 245C with the LulzBot\textsuperscript {\relax \fontsize  {7}{8}\selectfont  {\texttrademark }} Hexagon Hot End.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{Acetone}}{\memglodesc{A colorless, volatile, flammable liquid ketone, (CH3)2CO, used as a solvent for ABS.}} {\memgloref{}}{\memglonum{
+		\memjustarg{155}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{Baud Rate}}{\memglodesc{Refers to the speed at which the host controller communicates with the 3d Printer electronics.}} {\memgloref{}}{\memglonum{
+		\memjustarg{54}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{CAD}}{\memglodesc{Computer Aided Design}} {\memgloref{}}{\memglonum{
+		\memjustarg{14}}}
+\glossitem {\memgloterm{Cura}}{\memglodesc{Cura is a cross-platform software package that combines a slicing engine with a printer host interface.}} {\memgloref{}}{\memglonum{
+		\memjustarg{15}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{Filament}}{\memglodesc{Plastic material in a ``string'' like form, as it is fed to the printer.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{free/libre}}{\memglodesc{Free/Libre hardware and software can be thought of as ``free as in free speech, not just free as in free beer'', although most free/libre software is available for no cost. Libre hardware designs can be copied, modified and are usually available for download. Free/Libre software can be used in a similar fashion.}} {\memgloref{}}{\memglonum{
+		\memjustarg{14}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{GCODE}}{\memglodesc{The common name for the most widely used CNC programming language.}} {\memgloref{}}{\memglonum{
+		\memjustarg{14}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{HDPE}}{\memglodesc{High-density polyethylene.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{Heater block}}{\memglodesc{Machined from aluminum, the heater block generates heat with a heater resistor and uses a thermistor to measure the temperature.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{Heater resistor}}{\memglodesc{A special type of resistor that is used to apply heat in a small area.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{HIPS}}{\memglodesc{High-impact polystyrene. Usually extrudes at \texttt  {230°C} with the Budaschnozzle and \texttt  {230°C} with the LulzBot\textsuperscript {\relax \fontsize  {7}{8}\selectfont  {\texttrademark }} Hexagon Hot End}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{Hot end}}{\memglodesc{The hot end is the whole part where the plastic melts, including the nozzle, heater block, thermistor, and heat sink. The LulzBot\textsuperscript {\relax \fontsize  {7}{8}\selectfont  {\texttrademark }} Hexagon Hot End comes standard on the TAZ 5.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{Layer height}}{\memglodesc{The thickness of each individual deposited layer of the three-dimensional model when cut with a slicing program.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{Laywoo-D3}}{\memglodesc{Wooden filament similar to PLA. Forty percent of its content consists of recycled wood. Usually prints at ~\texttt  {180°C} to \texttt  {210°C}. Color can be changed by varying the extrusion temperature.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{Nozzle}}{\memglodesc{The metal tip at the bottom of the hot end. It has a small hole where the plastic filament comes out of the printer.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{PLA}}{\memglodesc{Polylactic acid is a corn-based biodegradable polymer. Usually extrudes at \texttt  {185°C} with the Budaschnozzle and \texttt  {205°C} with the LulzBot\textsuperscript {\relax \fontsize  {7}{8}\selectfont  {\texttrademark }} Hexagon Hot End.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{Polycarbonate}}{\memglodesc{A strong and impact-resistant thermoplastic. Usually extrudes at ~\texttt  {300°C}.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{PTFE}}{\memglodesc{Polytetrafluoroethylene is a synthetic fluoropolymer used in the Budaschnozzle for it's low coefficient of friction. This limits the Budaschnozzle top extrusion temperature to 250C. The LulzBot\textsuperscript {\relax \fontsize  {7}{8}\selectfont  {\texttrademark }} TAZ 5 does not use a hot end with a PTFE insert and can reach a \texttt  {300°C} extrusion temperatuere.}} {\memgloref{}}{\memglonum{
+		\memjustarg{155}}}
+\glossitem {\memgloterm{PVA}}{\memglodesc{Polyvinyl acetate is the main ingrediant in white glue, wood glue and the common school glue stick.}} {\memgloref{}}{\memglonum{
+		\memjustarg{155}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{RAMBo}}{\memglodesc{[R]epRap [A)]duino-[M]ega compatible [M]other [Bo]ard. Designed by Joynnyr of UltiMachine.}} {\memgloref{}}{\memglonum{
+		\memjustarg{151}}}
+\glossitem {\memgloterm{Resolution}}{\memglodesc{In general terms, the resolution you print at can be determined by the layer height you use. The LulzBot\textsuperscript {\relax \fontsize  {7}{8}\selectfont  {\texttrademark }} TAZ can print at a layer height of 0.05mm to 0.50mm.}} {\memgloref{}}{\memglonum{
+		\memjustarg{17}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{Slic3r}}{\memglodesc{Slic3r is a cross-platform 3D model slicing engine. It's used to process the 3 dimensional model into the Gcode (tool path) needed to physically generate the print.}} {\memgloref{}}{\memglonum{
+		\memjustarg{15}}}
+\glossitem {\memgloterm{Spool}}{\memglodesc{Plastic filament coiled and stored on a plastic reel. Preferred over 1.75mm filament due to improved feeding and better mounting options.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+
+  \indexspace
+
+\glossitem {\memgloterm{Thermistor}}{\memglodesc{A special type of resistor that changes resistance based on temperature. It is used to measure temperature on the nozzle and the heated bed.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\glossitem {\memgloterm{Threaded extension}}{\memglodesc{Used to separate the heater block and nozzle from the PEEK insulator. The plastic filament passes through the threaded extension into the melting chamber.}} {\memgloref{}}{\memglonum{
+		\memjustarg{154}}}
+\end{theglossary}

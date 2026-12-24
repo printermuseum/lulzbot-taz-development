@@ -1,0 +1,1350 @@
+[    0.000000] Initializing cgroup subsys cpuset
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Initializing cgroup subsys cpuacct
+[    0.000000] Linux version 3.16.0-4-amd64 (debian-kernel@lists.debian.org) (gcc version 4.8.4 (Debian 4.8.4-1) ) #1 SMP Debian 3.16.7-ckt20-1+deb8u3 (2016-01-17)
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-3.16.0-4-amd64 root=UUID=4061182e-f9d9-482e-9a05-d387ab9763d9 ro quiet
+[    0.000000] e820: BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009d7ff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009d800-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000e0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x00000000c62ecfff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000c62ed000-0x00000000c62f3fff] ACPI NVS
+[    0.000000] BIOS-e820: [mem 0x00000000c62f4000-0x00000000c673efff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000c673f000-0x00000000c6ba7fff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000c6ba8000-0x00000000d870bfff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000d870c000-0x00000000d8913fff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000d8914000-0x00000000d8929fff] ACPI data
+[    0.000000] BIOS-e820: [mem 0x00000000d892a000-0x00000000d8e65fff] ACPI NVS
+[    0.000000] BIOS-e820: [mem 0x00000000d8e66000-0x00000000d9ffefff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000d9fff000-0x00000000d9ffffff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000dc000000-0x00000000de1fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000f8000000-0x00000000fbffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fec00000-0x00000000fec00fff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fed00000-0x00000000fed03fff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fed1c000-0x00000000fed1ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fee00000-0x00000000fee00fff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000ff000000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000100000000-0x000000021fdfffff] usable
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 2.7 present.
+[    0.000000] DMI: System76, Inc. Sable Touch/Q87T, BIOS 0605 12/18/2013
+[    0.000000] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[    0.000000] e820: remove [mem 0x000a0000-0x000fffff] usable
+[    0.000000] AGP: No AGP bridge found
+[    0.000000] e820: last_pfn = 0x21fe00 max_arch_pfn = 0x400000000
+[    0.000000] MTRR default type: uncachable
+[    0.000000] MTRR fixed ranges enabled:
+[    0.000000]   00000-9FFFF write-back
+[    0.000000]   A0000-BFFFF uncachable
+[    0.000000]   C0000-D3FFF write-protect
+[    0.000000]   D4000-E7FFF uncachable
+[    0.000000]   E8000-FFFFF write-protect
+[    0.000000] MTRR variable ranges enabled:
+[    0.000000]   0 base 0000000000 mask 7E00000000 write-back
+[    0.000000]   1 base 0200000000 mask 7FE0000000 write-back
+[    0.000000]   2 base 00E0000000 mask 7FE0000000 uncachable
+[    0.000000]   3 base 00DC000000 mask 7FFC000000 uncachable
+[    0.000000]   4 base 021FE00000 mask 7FFFE00000 uncachable
+[    0.000000]   5 disabled
+[    0.000000]   6 disabled
+[    0.000000]   7 disabled
+[    0.000000]   8 disabled
+[    0.000000]   9 disabled
+[    0.000000] x86 PAT enabled: cpu 0, old 0x7040600070406, new 0x7010600070106
+[    0.000000] e820: update [mem 0xdc000000-0xffffffff] usable ==> reserved
+[    0.000000] e820: last_pfn = 0xda000 max_arch_pfn = 0x400000000
+[    0.000000] found SMP MP-table at [mem 0x000fd780-0x000fd78f] mapped at [ffff8800000fd780]
+[    0.000000] Base memory trampoline at [ffff880000097000] 97000 size 24576
+[    0.000000] Using GB pages for direct mapping
+[    0.000000] init_memory_mapping: [mem 0x00000000-0x000fffff]
+[    0.000000]  [mem 0x00000000-0x000fffff] page 4k
+[    0.000000] BRK [0x01af4000, 0x01af4fff] PGTABLE
+[    0.000000] BRK [0x01af5000, 0x01af5fff] PGTABLE
+[    0.000000] BRK [0x01af6000, 0x01af6fff] PGTABLE
+[    0.000000] init_memory_mapping: [mem 0x21fc00000-0x21fdfffff]
+[    0.000000]  [mem 0x21fc00000-0x21fdfffff] page 2M
+[    0.000000] BRK [0x01af7000, 0x01af7fff] PGTABLE
+[    0.000000] init_memory_mapping: [mem 0x21c000000-0x21fbfffff]
+[    0.000000]  [mem 0x21c000000-0x21fbfffff] page 2M
+[    0.000000] init_memory_mapping: [mem 0x200000000-0x21bffffff]
+[    0.000000]  [mem 0x200000000-0x21bffffff] page 2M
+[    0.000000] init_memory_mapping: [mem 0x00100000-0xc62ecfff]
+[    0.000000]  [mem 0x00100000-0x001fffff] page 4k
+[    0.000000]  [mem 0x00200000-0x3fffffff] page 2M
+[    0.000000]  [mem 0x40000000-0xbfffffff] page 1G
+[    0.000000]  [mem 0xc0000000-0xc61fffff] page 2M
+[    0.000000]  [mem 0xc6200000-0xc62ecfff] page 4k
+[    0.000000] init_memory_mapping: [mem 0xc62f4000-0xc673efff]
+[    0.000000]  [mem 0xc62f4000-0xc63fffff] page 4k
+[    0.000000]  [mem 0xc6400000-0xc65fffff] page 2M
+[    0.000000]  [mem 0xc6600000-0xc673efff] page 4k
+[    0.000000] BRK [0x01af8000, 0x01af8fff] PGTABLE
+[    0.000000] init_memory_mapping: [mem 0xc6ba8000-0xd870bfff]
+[    0.000000]  [mem 0xc6ba8000-0xc6bfffff] page 4k
+[    0.000000]  [mem 0xc6c00000-0xd85fffff] page 2M
+[    0.000000]  [mem 0xd8600000-0xd870bfff] page 4k
+[    0.000000] BRK [0x01af9000, 0x01af9fff] PGTABLE
+[    0.000000] init_memory_mapping: [mem 0xd9fff000-0xd9ffffff]
+[    0.000000]  [mem 0xd9fff000-0xd9ffffff] page 4k
+[    0.000000] init_memory_mapping: [mem 0x100000000-0x1ffffffff]
+[    0.000000]  [mem 0x100000000-0x1ffffffff] page 1G
+[    0.000000] RAMDISK: [mem 0x36372000-0x371b0fff]
+[    0.000000] ACPI: Early table checksum verification disabled
+[    0.000000] ACPI: RSDP 0x00000000000F0490 000024 (v02 ALASKA)
+[    0.000000] ACPI: XSDT 0x00000000D8918080 00007C (v01 ALASKA A M I    01072009 AMI  00010013)
+[    0.000000] ACPI: FACP 0x00000000D89250B8 00010C (v05 ALASKA A M I    01072009 AMI  00010013)
+[    0.000000] ACPI: DSDT 0x00000000D8918198 00CF1F (v02 ALASKA A M I    00000024 INTL 20091112)
+[    0.000000] ACPI: FACS 0x00000000D8E64080 000040
+[    0.000000] ACPI: APIC 0x00000000D89251C8 000072 (v03 ALASKA A M I    01072009 AMI  00010013)
+[    0.000000] ACPI: FPDT 0x00000000D8925240 000044 (v01 ALASKA A M I    01072009 AMI  00010013)
+[    0.000000] ACPI: SSDT 0x00000000D8925288 000539 (v01 PmRef  Cpu0Ist  00003000 INTL 20051117)
+[    0.000000] ACPI: SSDT 0x00000000D89257C8 000AD8 (v01 PmRef  CpuPm    00003000 INTL 20051117)
+[    0.000000] ACPI: MCFG 0x00000000D89262A0 00003C (v01 ALASKA A M I    01072009 MSFT 00000097)
+[    0.000000] ACPI: HPET 0x00000000D89262E0 000038 (v01 ALASKA A M I    01072009 AMI. 00000005)
+[    0.000000] ACPI: SSDT 0x00000000D8926318 00036D (v01 SataRe SataTabl 00001000 INTL 20091112)
+[    0.000000] ACPI: SSDT 0x00000000D8926688 0034A9 (v01 SaSsdt SaSsdt   00003000 INTL 20091112)
+[    0.000000] ACPI: BGRT 0x00000000D8929C38 000038 (v00 ALASKA A M I    01072009 AMI  00010013)
+[    0.000000] ACPI: ASF! 0x00000000D8929B90 0000A5 (v32 INTEL   HCG     00000001 TFSM 000F4240)
+[    0.000000] ACPI: Local APIC address 0xfee00000
+[    0.000000] No NUMA configuration found
+[    0.000000] Faking a node at [mem 0x0000000000000000-0x000000021fdfffff]
+[    0.000000] Initmem setup node 0 [mem 0x00000000-0x21fdfffff]
+[    0.000000]   NODE_DATA [mem 0x21fdf7000-0x21fdfbfff]
+[    0.000000]  [ffffea0000000000-ffffea00077fffff] PMD -> [ffff880217400000-ffff88021e5fffff] on node 0
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x00001000-0x00ffffff]
+[    0.000000]   DMA32    [mem 0x01000000-0xffffffff]
+[    0.000000]   Normal   [mem 0x100000000-0x21fdfffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x00001000-0x0009cfff]
+[    0.000000]   node   0: [mem 0x00100000-0xc62ecfff]
+[    0.000000]   node   0: [mem 0xc62f4000-0xc673efff]
+[    0.000000]   node   0: [mem 0xc6ba8000-0xd870bfff]
+[    0.000000]   node   0: [mem 0xd9fff000-0xd9ffffff]
+[    0.000000]   node   0: [mem 0x100000000-0x21fdfffff]
+[    0.000000] On node 0 totalpages: 2064441
+[    0.000000]   DMA zone: 56 pages used for memmap
+[    0.000000]   DMA zone: 21 pages reserved
+[    0.000000]   DMA zone: 3996 pages, LIFO batch:0
+[    0.000000]   DMA32 zone: 12050 pages used for memmap
+[    0.000000]   DMA32 zone: 881309 pages, LIFO batch:31
+[    0.000000]   Normal zone: 16121 pages used for memmap
+[    0.000000]   Normal zone: 1179136 pages, LIFO batch:31
+[    0.000000] Reserving Intel graphics stolen memory at 0xdc200000-0xde1fffff
+[    0.000000] ACPI: PM-Timer IO Port: 0x1808
+[    0.000000] ACPI: Local APIC address 0xfee00000
+[    0.000000] ACPI: LAPIC (acpi_id[0x01] lapic_id[0x00] enabled)
+[    0.000000] ACPI: LAPIC (acpi_id[0x02] lapic_id[0x02] enabled)
+[    0.000000] ACPI: LAPIC (acpi_id[0x03] lapic_id[0x04] enabled)
+[    0.000000] ACPI: LAPIC (acpi_id[0x04] lapic_id[0x06] enabled)
+[    0.000000] ACPI: LAPIC_NMI (acpi_id[0xff] high edge lint[0x1])
+[    0.000000] ACPI: IOAPIC (id[0x02] address[0xfec00000] gsi_base[0])
+[    0.000000] IOAPIC[0]: apic_id 2, version 32, address 0xfec00000, GSI 0-23
+[    0.000000] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.000000] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.000000] ACPI: IRQ0 used by override.
+[    0.000000] ACPI: IRQ2 used by override.
+[    0.000000] ACPI: IRQ9 used by override.
+[    0.000000] Using ACPI (MADT) for SMP configuration information
+[    0.000000] ACPI: HPET id: 0x8086a701 base: 0xfed00000
+[    0.000000] smpboot: Allowing 4 CPUs, 0 hotplug CPUs
+[    0.000000] nr_irqs_gsi: 40
+[    0.000000] PM: Registered nosave memory: [mem 0x0009d000-0x0009dfff]
+[    0.000000] PM: Registered nosave memory: [mem 0x0009e000-0x0009ffff]
+[    0.000000] PM: Registered nosave memory: [mem 0x000a0000-0x000dffff]
+[    0.000000] PM: Registered nosave memory: [mem 0x000e0000-0x000fffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xc62ed000-0xc62f3fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xc673f000-0xc6ba7fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xd870c000-0xd8913fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xd8914000-0xd8929fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xd892a000-0xd8e65fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xd8e66000-0xd9ffefff]
+[    0.000000] PM: Registered nosave memory: [mem 0xda000000-0xdbffffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xdc000000-0xde1fffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xde200000-0xf7ffffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xf8000000-0xfbffffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfc000000-0xfebfffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfec00000-0xfec00fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfec01000-0xfecfffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfed00000-0xfed03fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfed04000-0xfed1bfff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfed1c000-0xfed1ffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfed20000-0xfedfffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfee00000-0xfee00fff]
+[    0.000000] PM: Registered nosave memory: [mem 0xfee01000-0xfeffffff]
+[    0.000000] PM: Registered nosave memory: [mem 0xff000000-0xffffffff]
+[    0.000000] e820: [mem 0xde200000-0xf7ffffff] available for PCI devices
+[    0.000000] Booting paravirtualized kernel on bare hardware
+[    0.000000] setup_percpu: NR_CPUS:512 nr_cpumask_bits:512 nr_cpu_ids:4 nr_node_ids:1
+[    0.000000] PERCPU: Embedded 27 pages/cpu @ffff88021fa00000 s80896 r8192 d21504 u524288
+[    0.000000] pcpu-alloc: s80896 r8192 d21504 u524288 alloc=1*2097152
+[    0.000000] pcpu-alloc: [0] 0 1 2 3 
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 2036193
+[    0.000000] Policy zone: Normal
+[    0.000000] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-3.16.0-4-amd64 root=UUID=4061182e-f9d9-482e-9a05-d387ab9763d9 ro quiet
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] xsave: enabled xstate_bv 0x7, cntxt size 0x340
+[    0.000000] AGP: Checking aperture...
+[    0.000000] AGP: No AGP bridge found
+[    0.000000] Calgary: detecting Calgary via BIOS EBDA area
+[    0.000000] Calgary: Unable to locate Rio Grande table in EBDA - bailing!
+[    0.000000] Memory: 8048344K/8257764K available (5219K kernel code, 947K rwdata, 1836K rodata, 1204K init, 840K bss, 209420K reserved)
+[    0.000000] Hierarchical RCU implementation.
+[    0.000000] 	RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=4.
+[    0.000000] RCU: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS:33024 nr_irqs:712 16
+[    0.000000] Console: colour VGA+ 80x25
+[    0.000000] console [tty0] enabled
+[    0.000000] hpet clockevent registered
+[    0.000000] tsc: Fast TSC calibration using PIT
+[    0.000000] tsc: Detected 2793.558 MHz processor
+[    0.000023] Calibrating delay loop (skipped), value calculated using timer frequency.. 5587.11 BogoMIPS (lpj=11174232)
+[    0.000025] pid_max: default: 32768 minimum: 301
+[    0.000031] ACPI: Core revision 20140424
+[    0.008572] ACPI: All ACPI Tables successfully acquired
+[    0.008593] Security Framework initialized
+[    0.008600] AppArmor: AppArmor disabled by boot time parameter
+[    0.008601] Yama: disabled by default; enable with sysctl kernel.yama.*
+[    0.008977] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes)
+[    0.010200] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[    0.010744] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.010751] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.010927] Initializing cgroup subsys memory
+[    0.010930] Initializing cgroup subsys devices
+[    0.010935] Initializing cgroup subsys freezer
+[    0.010937] Initializing cgroup subsys net_cls
+[    0.010940] Initializing cgroup subsys blkio
+[    0.010943] Initializing cgroup subsys perf_event
+[    0.010944] Initializing cgroup subsys net_prio
+[    0.010964] CPU: Physical Processor ID: 0
+[    0.010965] CPU: Processor Core ID: 0
+[    0.010968] ENERGY_PERF_BIAS: Set to 'normal', was 'performance'
+ENERGY_PERF_BIAS: View and update with x86_energy_perf_policy(8)
+[    0.011788] mce: CPU supports 9 MCE banks
+[    0.011800] CPU0: Thermal monitoring enabled (TM1)
+[    0.011808] process: using mwait in idle threads
+[    0.011811] Last level iTLB entries: 4KB 1024, 2MB 1024, 4MB 1024
+Last level dTLB entries: 4KB 1024, 2MB 1024, 4MB 1024, 1GB 4
+tlb_flushall_shift: 6
+[    0.011891] Freeing SMP alternatives memory: 20K (ffffffff81a1b000 - ffffffff81a20000)
+[    0.038171] ftrace: allocating 21679 entries in 85 pages
+[    0.045042] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.084774] smpboot: CPU0: Intel(R) Core(TM) i5-4440S CPU @ 2.80GHz (fam: 06, model: 3c, stepping: 03)
+[    0.084779] TSC deadline timer enabled
+[    0.084796] Performance Events: PEBS fmt2+, 16-deep LBR, Haswell events, full-width counters, Intel PMU driver.
+[    0.084812] ... version:                3
+[    0.084813] ... bit width:              48
+[    0.084814] ... generic registers:      8
+[    0.084814] ... value mask:             0000ffffffffffff
+[    0.084815] ... max period:             0000ffffffffffff
+[    0.084816] ... fixed-purpose events:   3
+[    0.084816] ... event mask:             00000007000000ff
+[    0.086003] x86: Booting SMP configuration:
+[    0.086005] .... node  #0, CPUs:      #1
+[    0.099982] NMI watchdog: enabled on all CPUs, permanently consumes one hw-PMU counter.
+[    0.100056]  #2 #3
+[    0.128120] x86: Booted up 1 node, 4 CPUs
+[    0.128122] smpboot: Total of 4 processors activated (22348.46 BogoMIPS)
+[    0.130969] devtmpfs: initialized
+[    0.133042] PM: Registering ACPI NVS region [mem 0xc62ed000-0xc62f3fff] (28672 bytes)
+[    0.133044] PM: Registering ACPI NVS region [mem 0xd892a000-0xd8e65fff] (5488640 bytes)
+[    0.133723] pinctrl core: initialized pinctrl subsystem
+[    0.133776] NET: Registered protocol family 16
+[    0.133863] cpuidle: using governor ladder
+[    0.133865] cpuidle: using governor menu
+[    0.133898] ACPI FADT declares the system doesn't support PCIe ASPM, so disable it
+[    0.133899] ACPI: bus type PCI registered
+[    0.133900] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.133962] PCI: MMCONFIG for domain 0000 [bus 00-3f] at [mem 0xf8000000-0xfbffffff] (base 0xf8000000)
+[    0.133964] PCI: MMCONFIG at [mem 0xf8000000-0xfbffffff] reserved in E820
+[    0.134025] PCI: Using configuration type 1 for base access
+[    0.143188] ACPI: Added _OSI(Module Device)
+[    0.143189] ACPI: Added _OSI(Processor Device)
+[    0.143190] ACPI: Added _OSI(3.0 _SCP Extensions)
+[    0.143191] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.146134] ACPI: Executed 1 blocks of module-level executable AML code
+[    0.148168] [Firmware Bug]: ACPI: BIOS _OSI(Linux) query ignored
+[    0.159000] ACPI: Dynamic OEM Table Load:
+[    0.159004] ACPI: SSDT 0xFFFF88021687B400 0003D3 (v01 PmRef  Cpu0Cst  00003001 INTL 20051117)
+[    0.171117] ACPI: Dynamic OEM Table Load:
+[    0.171121] ACPI: SSDT 0xFFFF880216836000 0005AA (v01 PmRef  ApIst    00003000 INTL 20051117)
+[    0.187045] ACPI: Dynamic OEM Table Load:
+[    0.187049] ACPI: SSDT 0xFFFF880216E84C00 000119 (v01 PmRef  ApCst    00003000 INTL 20051117)
+[    0.200645] ACPI: Interpreter enabled
+[    0.200651] ACPI Exception: AE_NOT_FOUND, While evaluating Sleep State [\_S1_] (20140424/hwxface-580)
+[    0.200655] ACPI Exception: AE_NOT_FOUND, While evaluating Sleep State [\_S2_] (20140424/hwxface-580)
+[    0.200669] ACPI: (supports S0 S3 S4 S5)
+[    0.200670] ACPI: Using IOAPIC for interrupt routing
+[    0.200693] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    0.207196] ACPI: Power Resource [FN00] (off)
+[    0.207256] ACPI: Power Resource [FN01] (off)
+[    0.207313] ACPI: Power Resource [FN02] (off)
+[    0.207369] ACPI: Power Resource [FN03] (off)
+[    0.207425] ACPI: Power Resource [FN04] (off)
+[    0.208072] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-3e])
+[    0.208076] acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI]
+[    0.208253] acpi PNP0A08:00: _OSC: platform does not support [PCIeHotplug PME]
+[    0.208353] acpi PNP0A08:00: _OSC: OS now controls [AER PCIeCapability]
+[    0.208803] PCI host bridge to bus 0000:00
+[    0.208805] pci_bus 0000:00: root bus resource [bus 00-3e]
+[    0.208806] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7]
+[    0.208808] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff]
+[    0.208809] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff]
+[    0.208810] pci_bus 0000:00: root bus resource [mem 0x000d4000-0x000d7fff]
+[    0.208811] pci_bus 0000:00: root bus resource [mem 0x000d8000-0x000dbfff]
+[    0.208812] pci_bus 0000:00: root bus resource [mem 0x000dc000-0x000dffff]
+[    0.208813] pci_bus 0000:00: root bus resource [mem 0x000e0000-0x000e3fff]
+[    0.208814] pci_bus 0000:00: root bus resource [mem 0x000e4000-0x000e7fff]
+[    0.208815] pci_bus 0000:00: root bus resource [mem 0xde200000-0xfeafffff]
+[    0.208821] pci 0000:00:00.0: [8086:0c00] type 00 class 0x060000
+[    0.208890] pci 0000:00:01.0: [8086:0c01] type 01 class 0x060400
+[    0.208919] pci 0000:00:01.0: PME# supported from D0 D3hot D3cold
+[    0.208959] pci 0000:00:01.0: System wakeup disabled by ACPI
+[    0.208992] pci 0000:00:02.0: [8086:0412] type 00 class 0x030000
+[    0.209001] pci 0000:00:02.0: reg 0x10: [mem 0xf7800000-0xf7bfffff 64bit]
+[    0.209006] pci 0000:00:02.0: reg 0x18: [mem 0xe0000000-0xefffffff 64bit pref]
+[    0.209010] pci 0000:00:02.0: reg 0x20: [io  0xf000-0xf03f]
+[    0.209074] pci 0000:00:03.0: [8086:0c0c] type 00 class 0x040300
+[    0.209080] pci 0000:00:03.0: reg 0x10: [mem 0xf7d34000-0xf7d37fff 64bit]
+[    0.209166] pci 0000:00:14.0: [8086:8c31] type 00 class 0x0c0330
+[    0.209182] pci 0000:00:14.0: reg 0x10: [mem 0xf7d20000-0xf7d2ffff 64bit]
+[    0.209235] pci 0000:00:14.0: PME# supported from D3hot D3cold
+[    0.209265] pci 0000:00:14.0: System wakeup disabled by ACPI
+[    0.209296] pci 0000:00:16.0: [8086:8c3a] type 00 class 0x078000
+[    0.209313] pci 0000:00:16.0: reg 0x10: [mem 0xf7d40000-0xf7d4000f 64bit]
+[    0.209369] pci 0000:00:16.0: PME# supported from D0 D3hot D3cold
+[    0.209427] pci 0000:00:16.3: [8086:8c3d] type 00 class 0x070002
+[    0.209441] pci 0000:00:16.3: reg 0x10: [io  0xf0e0-0xf0e7]
+[    0.209448] pci 0000:00:16.3: reg 0x14: [mem 0xf7d3e000-0xf7d3efff]
+[    0.209559] pci 0000:00:19.0: [8086:153a] type 00 class 0x020000
+[    0.209574] pci 0000:00:19.0: reg 0x10: [mem 0xf7d00000-0xf7d1ffff]
+[    0.209581] pci 0000:00:19.0: reg 0x14: [mem 0xf7d3d000-0xf7d3dfff]
+[    0.209588] pci 0000:00:19.0: reg 0x18: [io  0xf080-0xf09f]
+[    0.209640] pci 0000:00:19.0: PME# supported from D0 D3hot D3cold
+[    0.209671] pci 0000:00:19.0: System wakeup disabled by ACPI
+[    0.209705] pci 0000:00:1a.0: [8086:8c2d] type 00 class 0x0c0320
+[    0.209722] pci 0000:00:1a.0: reg 0x10: [mem 0xf7d3c000-0xf7d3c3ff]
+[    0.209802] pci 0000:00:1a.0: PME# supported from D0 D3hot D3cold
+[    0.209843] pci 0000:00:1a.0: System wakeup disabled by ACPI
+[    0.209875] pci 0000:00:1b.0: [8086:8c20] type 00 class 0x040300
+[    0.209888] pci 0000:00:1b.0: reg 0x10: [mem 0xf7d30000-0xf7d33fff 64bit]
+[    0.209949] pci 0000:00:1b.0: PME# supported from D0 D3hot D3cold
+[    0.209981] pci 0000:00:1b.0: System wakeup disabled by ACPI
+[    0.210011] pci 0000:00:1c.0: [8086:8c10] type 01 class 0x060400
+[    0.210069] pci 0000:00:1c.0: PME# supported from D0 D3hot D3cold
+[    0.210103] pci 0000:00:1c.0: System wakeup disabled by ACPI
+[    0.210132] pci 0000:00:1c.2: [8086:8c14] type 01 class 0x060400
+[    0.210191] pci 0000:00:1c.2: PME# supported from D0 D3hot D3cold
+[    0.210224] pci 0000:00:1c.2: System wakeup disabled by ACPI
+[    0.210262] pci 0000:00:1d.0: [8086:8c26] type 00 class 0x0c0320
+[    0.210279] pci 0000:00:1d.0: reg 0x10: [mem 0xf7d3b000-0xf7d3b3ff]
+[    0.210359] pci 0000:00:1d.0: PME# supported from D0 D3hot D3cold
+[    0.210400] pci 0000:00:1d.0: System wakeup disabled by ACPI
+[    0.210432] pci 0000:00:1f.0: [8086:8c4e] type 00 class 0x060100
+[    0.210577] pci 0000:00:1f.2: [8086:8c02] type 00 class 0x010601
+[    0.210590] pci 0000:00:1f.2: reg 0x10: [io  0xf0d0-0xf0d7]
+[    0.210596] pci 0000:00:1f.2: reg 0x14: [io  0xf0c0-0xf0c3]
+[    0.210602] pci 0000:00:1f.2: reg 0x18: [io  0xf0b0-0xf0b7]
+[    0.210608] pci 0000:00:1f.2: reg 0x1c: [io  0xf0a0-0xf0a3]
+[    0.210614] pci 0000:00:1f.2: reg 0x20: [io  0xf060-0xf07f]
+[    0.210621] pci 0000:00:1f.2: reg 0x24: [mem 0xf7d3a000-0xf7d3a7ff]
+[    0.210653] pci 0000:00:1f.2: PME# supported from D3hot
+[    0.210707] pci 0000:00:1f.3: [8086:8c22] type 00 class 0x0c0500
+[    0.210719] pci 0000:00:1f.3: reg 0x10: [mem 0xf7d39000-0xf7d390ff 64bit]
+[    0.210737] pci 0000:00:1f.3: reg 0x20: [io  0xf040-0xf05f]
+[    0.210827] pci 0000:00:01.0: PCI bridge to [bus 01]
+[    0.210886] acpiphp: Slot [1] registered
+[    0.210889] pci 0000:00:1c.0: PCI bridge to [bus 02]
+[    0.210961] pci 0000:03:00.0: [10ec:8168] type 00 class 0x020000
+[    0.210979] pci 0000:03:00.0: reg 0x10: [io  0xe000-0xe0ff]
+[    0.211005] pci 0000:03:00.0: reg 0x18: [mem 0xf7c00000-0xf7c00fff 64bit]
+[    0.211024] pci 0000:03:00.0: reg 0x20: [mem 0xf0000000-0xf0003fff 64bit pref]
+[    0.211112] pci 0000:03:00.0: supports D1 D2
+[    0.211114] pci 0000:03:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[    0.211296] pci 0000:03:00.0: System wakeup disabled by ACPI
+[    0.219041] pci 0000:00:1c.2: PCI bridge to [bus 03]
+[    0.219044] pci 0000:00:1c.2:   bridge window [io  0xe000-0xefff]
+[    0.219047] pci 0000:00:1c.2:   bridge window [mem 0xf7c00000-0xf7cfffff]
+[    0.219051] pci 0000:00:1c.2:   bridge window [mem 0xf0000000-0xf00fffff 64bit pref]
+[    0.219064] acpi PNP0A08:00: Disabling ASPM (FADT indicates it is unsupported)
+[    0.219591] ACPI: PCI Interrupt Link [LNKA] (IRQs 3 4 5 6 7 10 *11 12 14 15)
+[    0.219627] ACPI: PCI Interrupt Link [LNKB] (IRQs 3 4 5 6 7 10 11 12 14 15) *0, disabled.
+[    0.219662] ACPI: PCI Interrupt Link [LNKC] (IRQs 3 4 5 6 *7 10 11 12 14 15)
+[    0.219696] ACPI: PCI Interrupt Link [LNKD] (IRQs 3 4 5 6 7 10 11 12 14 *15)
+[    0.219729] ACPI: PCI Interrupt Link [LNKE] (IRQs 3 4 *5 6 7 10 11 12 14 15)
+[    0.219763] ACPI: PCI Interrupt Link [LNKF] (IRQs 3 4 5 6 7 *10 11 12 14 15)
+[    0.219796] ACPI: PCI Interrupt Link [LNKG] (IRQs *3 4 5 6 7 10 11 12 14 15)
+[    0.219830] ACPI: PCI Interrupt Link [LNKH] (IRQs 3 4 5 6 7 10 11 12 *14 15)
+[    0.220109] ACPI: Enabled 8 GPEs in block 00 to 3F
+[    0.220317] vgaarb: setting as boot device: PCI:0000:00:02.0
+[    0.220318] vgaarb: device added: PCI:0000:00:02.0,decodes=io+mem,owns=io+mem,locks=none
+[    0.220320] vgaarb: loaded
+[    0.220321] vgaarb: bridge control possible 0000:00:02.0
+[    0.220364] PCI: Using ACPI for IRQ routing
+[    0.221602] PCI: pci_cache_line_size set to 64 bytes
+[    0.221636] e820: reserve RAM buffer [mem 0x0009d800-0x0009ffff]
+[    0.221637] e820: reserve RAM buffer [mem 0xc62ed000-0xc7ffffff]
+[    0.221638] e820: reserve RAM buffer [mem 0xc673f000-0xc7ffffff]
+[    0.221639] e820: reserve RAM buffer [mem 0xd870c000-0xdbffffff]
+[    0.221640] e820: reserve RAM buffer [mem 0xda000000-0xdbffffff]
+[    0.221641] e820: reserve RAM buffer [mem 0x21fe00000-0x21fffffff]
+[    0.221732] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0, 0, 0, 0, 0, 0
+[    0.221736] hpet0: 8 comparators, 64-bit 14.318180 MHz counter
+[    0.223758] Switched to clocksource hpet
+[    0.227610] pnp: PnP ACPI init
+[    0.227617] ACPI: bus type PNP registered
+[    0.227665] system 00:00: [mem 0xfed40000-0xfed44fff] has been reserved
+[    0.227667] system 00:00: Plug and Play ACPI device, IDs PNP0c01 (active)
+[    0.227807] system 00:01: [io  0x0680-0x069f] has been reserved
+[    0.227809] system 00:01: [io  0xffff] has been reserved
+[    0.227810] system 00:01: [io  0xffff] has been reserved
+[    0.227812] system 00:01: [io  0xffff] has been reserved
+[    0.227813] system 00:01: [io  0x1c00-0x1cfe] has been reserved
+[    0.227814] system 00:01: [io  0x1d00-0x1dfe] has been reserved
+[    0.227815] system 00:01: [io  0x1e00-0x1efe] has been reserved
+[    0.227817] system 00:01: [io  0x1f00-0x1ffe] has been reserved
+[    0.227818] system 00:01: [io  0x1800-0x18fe] could not be reserved
+[    0.227819] system 00:01: [io  0x164e-0x164f] has been reserved
+[    0.227821] system 00:01: Plug and Play ACPI device, IDs PNP0c02 (active)
+[    0.227842] pnp 00:02: Plug and Play ACPI device, IDs PNP0b00 (active)
+[    0.227877] system 00:03: [io  0x1854-0x1857] has been reserved
+[    0.227878] system 00:03: Plug and Play ACPI device, IDs INT3f0d PNP0c02 (active)
+[    0.227939] system 00:04: [io  0x0290-0x029f] has been reserved
+[    0.227940] system 00:04: Plug and Play ACPI device, IDs PNP0c02 (active)
+[    0.227977] system 00:05: [io  0x04d0-0x04d1] has been reserved
+[    0.227979] system 00:05: Plug and Play ACPI device, IDs PNP0c02 (active)
+[    0.228120] pnp 00:06: [dma 0 disabled]
+[    0.228156] pnp 00:06: Plug and Play ACPI device, IDs PNP0501 (active)
+[    0.228461] system 00:07: [mem 0xfed1c000-0xfed1ffff] has been reserved
+[    0.228462] system 00:07: [mem 0xfed10000-0xfed17fff] has been reserved
+[    0.228464] system 00:07: [mem 0xfed18000-0xfed18fff] has been reserved
+[    0.228465] system 00:07: [mem 0xfed19000-0xfed19fff] has been reserved
+[    0.228466] system 00:07: [mem 0xf8000000-0xfbffffff] has been reserved
+[    0.228468] system 00:07: [mem 0xfed20000-0xfed3ffff] has been reserved
+[    0.228469] system 00:07: [mem 0xfed90000-0xfed93fff] has been reserved
+[    0.228470] system 00:07: [mem 0xfed45000-0xfed8ffff] has been reserved
+[    0.228472] system 00:07: [mem 0xff000000-0xffffffff] has been reserved
+[    0.228473] system 00:07: [mem 0xfee00000-0xfeefffff] could not be reserved
+[    0.228474] system 00:07: [mem 0xf7fef000-0xf7feffff] has been reserved
+[    0.228476] system 00:07: [mem 0xf7ff0000-0xf7ff0fff] has been reserved
+[    0.228477] system 00:07: Plug and Play ACPI device, IDs PNP0c02 (active)
+[    0.228668] pnp: PnP ACPI: found 8 devices
+[    0.228669] ACPI: bus type PNP unregistered
+[    0.234745] pci 0000:00:01.0: PCI bridge to [bus 01]
+[    0.234751] pci 0000:00:1c.0: PCI bridge to [bus 02]
+[    0.234760] pci 0000:00:1c.2: PCI bridge to [bus 03]
+[    0.234762] pci 0000:00:1c.2:   bridge window [io  0xe000-0xefff]
+[    0.234765] pci 0000:00:1c.2:   bridge window [mem 0xf7c00000-0xf7cfffff]
+[    0.234768] pci 0000:00:1c.2:   bridge window [mem 0xf0000000-0xf00fffff 64bit pref]
+[    0.234773] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7]
+[    0.234774] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff]
+[    0.234776] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff]
+[    0.234777] pci_bus 0000:00: resource 7 [mem 0x000d4000-0x000d7fff]
+[    0.234778] pci_bus 0000:00: resource 8 [mem 0x000d8000-0x000dbfff]
+[    0.234779] pci_bus 0000:00: resource 9 [mem 0x000dc000-0x000dffff]
+[    0.234780] pci_bus 0000:00: resource 10 [mem 0x000e0000-0x000e3fff]
+[    0.234781] pci_bus 0000:00: resource 11 [mem 0x000e4000-0x000e7fff]
+[    0.234782] pci_bus 0000:00: resource 12 [mem 0xde200000-0xfeafffff]
+[    0.234783] pci_bus 0000:03: resource 0 [io  0xe000-0xefff]
+[    0.234784] pci_bus 0000:03: resource 1 [mem 0xf7c00000-0xf7cfffff]
+[    0.234786] pci_bus 0000:03: resource 2 [mem 0xf0000000-0xf00fffff 64bit pref]
+[    0.234827] NET: Registered protocol family 2
+[    0.235001] TCP established hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.235105] TCP bind hash table entries: 65536 (order: 8, 1048576 bytes)
+[    0.235343] TCP: Hash tables configured (established 65536 bind 65536)
+[    0.235356] TCP: reno registered
+[    0.235363] UDP hash table entries: 4096 (order: 5, 131072 bytes)
+[    0.235383] UDP-Lite hash table entries: 4096 (order: 5, 131072 bytes)
+[    0.235440] NET: Registered protocol family 1
+[    0.235452] pci 0000:00:02.0: Video device with shadowed ROM
+[    0.275893] PCI: CLS 64 bytes, default 64
+[    0.275927] Unpacking initramfs...
+[    0.482319] Freeing initrd memory: 14588K (ffff880036372000 - ffff8800371b1000)
+[    0.482326] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[    0.482328] software IO TLB [mem 0xd470c000-0xd870c000] (64MB) mapped at [ffff8800d470c000-ffff8800d870bfff]
+[    0.482514] RAPL PMU detected, hw unit 2^-14 Joules, API unit is 2^-32 Joules, 4 fixed counters 655360 ms ovfl timer
+[    0.482550] microcode: CPU0 sig=0x306c3, pf=0x2, revision=0x9
+[    0.482556] microcode: CPU1 sig=0x306c3, pf=0x2, revision=0x9
+[    0.482560] microcode: CPU2 sig=0x306c3, pf=0x2, revision=0x9
+[    0.482565] microcode: CPU3 sig=0x306c3, pf=0x2, revision=0x9
+[    0.482597] microcode: Microcode Update Driver: v2.00 <tigran@aivazian.fsnet.co.uk>, Peter Oruba
+[    0.482793] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.482819] audit: initializing netlink subsys (disabled)
+[    0.482831] audit: type=2000 audit(1453991646.460:1): initialized
+[    0.483079] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[    0.483095] zbud: loaded
+[    0.483237] VFS: Disk quotas dquot_6.5.2
+[    0.483249] Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.483288] msgmni has been set to 15747
+[    0.483501] alg: No test for stdrng (krng)
+[    0.483519] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 252)
+[    0.483550] io scheduler noop registered
+[    0.483552] io scheduler deadline registered
+[    0.483578] io scheduler cfq registered (default)
+[    0.483711] pcieport 0000:00:01.0: irq 40 for MSI/MSI-X
+[    0.483918] pci_hotplug: PCI Hot Plug PCI Core version: 0.5
+[    0.483929] pciehp: PCI Express Hot Plug Controller Driver version: 0.4
+[    0.483947] intel_idle: MWAIT substates: 0x42120
+[    0.483948] intel_idle: v0.4 model 0x3C
+[    0.483948] intel_idle: lapic_timer_reliable_states 0xffffffff
+[    0.484114] GHES: HEST is not enabled!
+[    0.484163] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    0.504549] 00:06: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    0.525029] 0000:00:16.3: ttyS1 at I/O 0xf0e0 (irq = 19, base_baud = 115200) is a 16550A
+[    0.525210] Linux agpgart interface v0.103
+[    0.525288] i8042: PNP: No PS/2 controller found. Probing ports directly.
+[    0.527772] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    0.527775] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    0.527897] mousedev: PS/2 mouse device common for all mice
+[    0.527930] rtc_cmos 00:02: RTC can wake from S4
+[    0.528049] rtc_cmos 00:02: rtc core: registered rtc_cmos as rtc0
+[    0.528072] rtc_cmos 00:02: alarms up to one month, y3k, 242 bytes nvram, hpet irqs
+[    0.528080] Intel P-state driver initializing.
+[    0.528100] Intel pstate controlling: cpu 0
+[    0.528130] Intel pstate controlling: cpu 1
+[    0.528141] Intel pstate controlling: cpu 2
+[    0.528168] Intel pstate controlling: cpu 3
+[    0.528244] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.529074] AMD IOMMUv2 driver by Joerg Roedel <joerg.roedel@amd.com>
+[    0.529077] AMD IOMMUv2 functionality not available on this system
+[    0.529273] TCP: cubic registered
+[    0.529412] NET: Registered protocol family 10
+[    0.529859] mip6: Mobile IPv6
+[    0.529869] NET: Registered protocol family 17
+[    0.529887] mpls_gso: MPLS GSO support
+[    0.530687] registered taskstats version 1
+[    0.531870] rtc_cmos 00:02: setting system clock to 2016-01-28 14:34:07 UTC (1453991647)
+[    0.532088] PM: Hibernation image not present or could not be loaded.
+[    0.532688] Freeing unused kernel memory: 1204K (ffffffff818ee000 - ffffffff81a1b000)
+[    0.532689] Write protecting the kernel read-only data: 8192k
+[    0.532923] Freeing unused kernel memory: 912K (ffff88000151c000 - ffff880001600000)
+[    0.533285] Freeing unused kernel memory: 212K (ffff8800017cb000 - ffff880001800000)
+[    0.539934] systemd-udevd[72]: starting version 215
+[    0.540105] random: systemd-udevd urandom read with 2 bits of entropy available
+[    0.548865] ACPI: Fan [FAN0] (off)
+[    0.548893] ACPI: Fan [FAN1] (off)
+[    0.548916] ACPI: Fan [FAN2] (off)
+[    0.548937] ACPI: Fan [FAN3] (off)
+[    0.548955] ACPI: Fan [FAN4] (off)
+[    0.549243] thermal LNXTHERM:00: registered as thermal_zone0
+[    0.549245] ACPI: Thermal Zone [TZ00] (28 C)
+[    0.549386] thermal LNXTHERM:01: registered as thermal_zone1
+[    0.549387] ACPI: Thermal Zone [TZ01] (30 C)
+[    0.550095] ACPI: bus type USB registered
+[    0.550113] usbcore: registered new interface driver usbfs
+[    0.550120] usbcore: registered new interface driver hub
+[    0.550229] r8169 Gigabit Ethernet driver 2.3LK-NAPI loaded
+[    0.550235] r8169 0000:03:00.0: can't disable ASPM; OS doesn't have ASPM control
+[    0.550328] pps_core: LinuxPPS API ver. 1 registered
+[    0.550329] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.550508] PTP clock support registered
+[    0.550968] SCSI subsystem initialized
+[    0.551093] e1000e: Intel(R) PRO/1000 Network Driver - 2.3.2-k
+[    0.551094] e1000e: Copyright(c) 1999 - 2014 Intel Corporation.
+[    0.551203] e1000e 0000:00:19.0: Interrupt Throttling Rate (ints/sec) set to dynamic conservative mode
+[    0.551215] e1000e 0000:00:19.0: irq 41 for MSI/MSI-X
+[    0.551752] libata version 3.00 loaded.
+[    0.552176] usbcore: registered new device driver usb
+[    0.552466] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    0.552567] ehci-pci: EHCI PCI platform driver
+[    0.556543] r8169 0000:03:00.0: irq 42 for MSI/MSI-X
+[    0.556698] r8169 0000:03:00.0 eth0: RTL8168g/8111g at 0xffffc90000c74000, bc:ee:7b:98:e1:0a, XID 0c000800 IRQ 42
+[    0.556700] r8169 0000:03:00.0 eth0: jumbo features [frames: 9200 bytes, tx checksumming: ko]
+[    0.818422] e1000e 0000:00:19.0 eth1: registered PHC clock
+[    0.818425] e1000e 0000:00:19.0 eth1: (PCI Express:2.5GT/s:Width x1) bc:ee:7b:98:e3:0e
+[    0.818426] e1000e 0000:00:19.0 eth1: Intel(R) PRO/1000 Network Connection
+[    0.818451] e1000e 0000:00:19.0 eth1: MAC: 11, PHY: 12, PBA No: FFFFFF-0FF
+[    0.818602] ehci-pci 0000:00:1a.0: EHCI Host Controller
+[    0.818607] ehci-pci 0000:00:1a.0: new USB bus registered, assigned bus number 1
+[    0.818618] ehci-pci 0000:00:1a.0: debug port 2
+[    0.822511] ehci-pci 0000:00:1a.0: cache line size of 64 is not supported
+[    0.822522] ehci-pci 0000:00:1a.0: irq 16, io mem 0xf7d3c000
+[    0.832522] ehci-pci 0000:00:1a.0: USB 2.0 started, EHCI 1.00
+[    0.832573] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+[    0.832575] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    0.832576] usb usb1: Product: EHCI Host Controller
+[    0.832577] usb usb1: Manufacturer: Linux 3.16.0-4-amd64 ehci_hcd
+[    0.832578] usb usb1: SerialNumber: 0000:00:1a.0
+[    0.832700] hub 1-0:1.0: USB hub found
+[    0.832705] hub 1-0:1.0: 3 ports detected
+[    0.832871] ehci-pci 0000:00:1d.0: EHCI Host Controller
+[    0.832874] ehci-pci 0000:00:1d.0: new USB bus registered, assigned bus number 2
+[    0.832884] ehci-pci 0000:00:1d.0: debug port 2
+[    0.836779] ehci-pci 0000:00:1d.0: cache line size of 64 is not supported
+[    0.836788] ehci-pci 0000:00:1d.0: irq 23, io mem 0xf7d3b000
+[    0.848592] ehci-pci 0000:00:1d.0: USB 2.0 started, EHCI 1.00
+[    0.848644] usb usb2: New USB device found, idVendor=1d6b, idProduct=0002
+[    0.848645] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    0.848647] usb usb2: Product: EHCI Host Controller
+[    0.848648] usb usb2: Manufacturer: Linux 3.16.0-4-amd64 ehci_hcd
+[    0.848649] usb usb2: SerialNumber: 0000:00:1d.0
+[    0.848831] hub 2-0:1.0: USB hub found
+[    0.848836] hub 2-0:1.0: 3 ports detected
+[    0.849051] xhci_hcd 0000:00:14.0: xHCI Host Controller
+[    0.849056] xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 3
+[    0.849144] xhci_hcd 0000:00:14.0: cache line size of 64 is not supported
+[    0.849159] xhci_hcd 0000:00:14.0: irq 43 for MSI/MSI-X
+[    0.849334] usb usb3: New USB device found, idVendor=1d6b, idProduct=0002
+[    0.849336] usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    0.849337] usb usb3: Product: xHCI Host Controller
+[    0.849338] usb usb3: Manufacturer: Linux 3.16.0-4-amd64 xhci_hcd
+[    0.849339] usb usb3: SerialNumber: 0000:00:14.0
+[    0.849436] hub 3-0:1.0: USB hub found
+[    0.849461] hub 3-0:1.0: 15 ports detected
+[    0.852173] xhci_hcd 0000:00:14.0: xHCI Host Controller
+[    0.852177] xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 4
+[    0.852205] usb usb4: New USB device found, idVendor=1d6b, idProduct=0003
+[    0.852207] usb usb4: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    0.852208] usb usb4: Product: xHCI Host Controller
+[    0.852208] usb usb4: Manufacturer: Linux 3.16.0-4-amd64 xhci_hcd
+[    0.852209] usb usb4: SerialNumber: 0000:00:14.0
+[    0.852287] hub 4-0:1.0: USB hub found
+[    0.852298] hub 4-0:1.0: 6 ports detected
+[    0.853109] ahci 0000:00:1f.2: version 3.0
+[    0.853195] ahci 0000:00:1f.2: irq 44 for MSI/MSI-X
+[    0.853229] ahci 0000:00:1f.2: AHCI 0001.0300 32 slots 6 ports 6 Gbps 0x1 impl SATA mode
+[    0.853231] ahci 0000:00:1f.2: flags: 64bit ncq pm led clo pio slum part ems apst 
+[    0.853767] scsi0 : ahci
+[    0.853865] scsi1 : ahci
+[    0.853941] scsi2 : ahci
+[    0.854017] scsi3 : ahci
+[    0.854095] scsi4 : ahci
+[    0.854172] scsi5 : ahci
+[    0.854204] ata1: SATA max UDMA/133 abar m2048@0xf7d3a000 port 0xf7d3a100 irq 44
+[    0.854204] ata2: DUMMY
+[    0.854205] ata3: DUMMY
+[    0.854206] ata4: DUMMY
+[    0.854206] ata5: DUMMY
+[    0.854207] ata6: DUMMY
+[    1.144941] usb 1-1: new high-speed USB device number 2 using ehci-pci
+[    1.172993] ata1: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[    1.174776] ata1.00: ATA-8: WDC WD2500BEKX-00B7WT0, 01.01A01, max UDMA/133
+[    1.174780] ata1.00: 488397168 sectors, multi 16: LBA48 NCQ (depth 31/32), AA
+[    1.176729] ata1.00: configured for UDMA/133
+[    1.176919] scsi 0:0:0:0: Direct-Access     ATA      WDC WD2500BEKX-0 1A01 PQ: 0 ANSI: 5
+[    1.179460] sd 0:0:0:0: [sda] 488397168 512-byte logical blocks: (250 GB/232 GiB)
+[    1.179485] sd 0:0:0:0: [sda] Write Protect is off
+[    1.179487] sd 0:0:0:0: [sda] Mode Sense: 00 3a 00 00
+[    1.179497] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[    1.242944]  sda: sda1 sda2 < sda5 >
+[    1.243356] sd 0:0:0:0: [sda] Attached SCSI disk
+[    1.243758] sd 0:0:0:0: Attached scsi generic sg0 type 0
+[    1.277669] usb 1-1: New USB device found, idVendor=8087, idProduct=8008
+[    1.277683] usb 1-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+[    1.278025] hub 1-1:1.0: USB hub found
+[    1.278137] hub 1-1:1.0: 6 ports detected
+[    1.445253] usb 3-3: new full-speed USB device number 2 using xhci_hcd
+[    1.445496] PM: Starting manual resume from disk
+[    1.445499] PM: Hibernation image partition 8:5 present
+[    1.445499] PM: Looking for hibernation image.
+[    1.445633] PM: Image not found (code -22)
+[    1.445635] PM: Hibernation image not present or could not be loaded.
+[    1.481333] tsc: Refined TSC clocksource calibration: 2793.529 MHz
+[    1.576387] usb 3-3: New USB device found, idVendor=046d, idProduct=c52b
+[    1.576390] usb 3-3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[    1.576392] usb 3-3: Product: USB Receiver
+[    1.576394] usb 3-3: Manufacturer: Logitech
+[    1.578557] hidraw: raw HID events driver (C) Jiri Kosina
+[    1.582219] usbcore: registered new interface driver usbhid
+[    1.582221] usbhid: USB HID core driver
+[    1.583742] logitech-djreceiver 0003:046D:C52B.0003: hiddev0,hidraw0: USB HID v1.11 Device [Logitech USB Receiver] on usb-0000:00:14.0-3/input2
+[    1.608340] EXT4-fs (sda1): mounted filesystem with ordered data mode. Opts: (null)
+[    1.643970] input: Logitech Unifying Device. Wireless PID:400a as /devices/pci0000:00/0000:00:14.0/usb3/3-3/3-3:1.2/0003:046D:C52B.0003/0003:046D:C52B.0004/input/input2
+[    1.644079] logitech-djdevice 0003:046D:C52B.0004: input,hidraw1: USB HID v1.11 Mouse [Logitech Unifying Device. Wireless PID:400a] on usb-0000:00:14.0-3:1
+[    1.689586] usb 3-4: new low-speed USB device number 3 using xhci_hcd
+[    1.823200] usb 3-4: New USB device found, idVendor=046d, idProduct=c31c
+[    1.823202] usb 3-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[    1.823204] usb 3-4: Product: USB Keyboard
+[    1.823205] usb 3-4: Manufacturer: Logitech
+[    1.823349] usb 3-4: ep 0x81 - rounding interval to 64 microframes, ep desc says 80 microframes
+[    1.823352] usb 3-4: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[    1.997955] usb 3-12: new full-speed USB device number 4 using xhci_hcd
+[    2.127614] usb 3-12: New USB device found, idVendor=22b9, idProduct=0011
+[    2.127616] usb 3-12: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[    2.127618] usb 3-12: Product: LP2150 215 SP12008 Touch Panel
+[    2.127619] usb 3-12: Manufacturer: eTurboTouch Technology Inc.
+[    2.242247] usb 3-13: new high-speed USB device number 5 using xhci_hcd
+[    2.371667] usb 3-13: New USB device found, idVendor=058f, idProduct=6366
+[    2.371670] usb 3-13: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    2.371682] usb 3-13: Product: Flash Card Reader/Writer
+[    2.371683] usb 3-13: Manufacturer: Generic
+[    2.371684] usb 3-13: SerialNumber: 058F63666438
+[    2.482574] Switched to clocksource tsc
+[    2.538548] usb 3-14: new high-speed USB device number 6 using xhci_hcd
+[    2.856473] random: nonblocking pool is initialized
+[    2.866679] usb 3-14: New USB device found, idVendor=058f, idProduct=3821
+[    2.866682] usb 3-14: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    2.866684] usb 3-14: Product: USB HD Camera
+[    2.866685] usb 3-14: Manufacturer: Unison
+[    2.866696] usb 3-14: SerialNumber: 0x0001
+[    2.979132] usb 2-1: new high-speed USB device number 2 using ehci-pci
+[    3.111583] usb 2-1: New USB device found, idVendor=8087, idProduct=8000
+[    3.111586] usb 2-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+[    3.111856] hub 2-1:1.0: USB hub found
+[    3.111949] hub 2-1:1.0: 8 ports detected
+[    5.283012] lp: driver loaded but no devices found
+[    5.315659] ppdev: user-space parallel port driver
+[    5.475407] fuse init (API version 7.23)
+[    5.756739] systemd-udevd[198]: starting version 215
+[    7.879037] input: Power Button as /devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0C:00/input/input3
+[    7.879042] ACPI: Power Button [PWRB]
+[    7.879076] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input4
+[    7.879077] ACPI: Power Button [PWRF]
+[    8.035984] wmi: Mapper loaded
+[    8.040611] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    8.157679] mei_me 0000:00:16.0: irq 45 for MSI/MSI-X
+[    8.244042] ACPI Warning: SystemIO range 0x000000000000F040-0x000000000000F05F conflicts with OpRegion 0x000000000000F040-0x000000000000F04F (\_SB_.PCI0.SBUS.SMBI) (20140424/utaddress-254)
+[    8.244047] ACPI: If an ACPI driver is available for this device, you should use it instead of the native driver
+[    8.417716] input: PC Speaker as /devices/platform/pcspkr/input/input5
+[    8.457770] EXT4-fs (sda1): re-mounted. Opts: errors=remount-ro
+[    8.590065] systemd-journald[192]: Received request to flush runtime journal from PID 1
+[    8.624335] [drm] Initialized drm 1.1.0 20060810
+[    8.766995] snd_hda_intel 0000:00:1b.0: irq 46 for MSI/MSI-X
+[    9.046298] sound hdaudioC1D0: autoconfig: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:line
+[    9.046301] sound hdaudioC1D0:    speaker_outs=1 (0x1a/0x0/0x0/0x0/0x0)
+[    9.046307] sound hdaudioC1D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+[    9.046308] sound hdaudioC1D0:    mono: mono_out=0x0
+[    9.046309] sound hdaudioC1D0:    inputs:
+[    9.046310] sound hdaudioC1D0:      Rear Mic=0x18
+[    9.046311] sound hdaudioC1D0:      Front Mic=0x19
+[    9.046312] sound hdaudioC1D0:      Internal Mic=0x12
+[    9.053320] input: HDA Intel PCH Rear Mic as /devices/pci0000:00/0000:00:1b.0/sound/card1/input7
+[    9.053362] input: HDA Intel PCH Front Mic as /devices/pci0000:00/0000:00:1b.0/sound/card1/input8
+[    9.053408] input: HDA Intel PCH Line Out as /devices/pci0000:00/0000:00:1b.0/sound/card1/input9
+[    9.053473] input: HDA Intel PCH Front Headphone as /devices/pci0000:00/0000:00:1b.0/sound/card1/input10
+[    9.062500] iTCO_vendor_support: vendor-support=0
+[    9.062784] iTCO_wdt: Intel TCO WatchDog Timer Driver v1.11
+[    9.062809] iTCO_wdt: Found a Lynx Point TCO device (Version=2, TCOBASE=0x1860)
+[    9.062852] iTCO_wdt: initialized. heartbeat=30 sec (nowayout=0)
+[    9.130951] AVX2 version of gcm_enc/dec engaged.
+[    9.132003] alg: No test for __gcm-aes-aesni (__driver-gcm-aes-aesni)
+[    9.171447] [drm] Memory usable by graphics device = 2048M
+[    9.171450] [drm] Replacing VGA console driver
+[    9.172453] Console: switching to colour dummy device 80x25
+[    9.194562] i915 0000:00:02.0: irq 47 for MSI/MSI-X
+[    9.194570] [drm] Supports vblank timestamp caching Rev 2 (21.10.2013).
+[    9.194571] [drm] Driver supports precise vblank timestamp query.
+[    9.194585] vgaarb: device changed decodes: PCI:0000:00:02.0,olddecodes=io+mem,decodes=io+mem:owns=io+mem
+[    9.387841] asus_wmi: ASUS WMI generic driver loaded
+[    9.432923] asus_wmi: Initialization: 0x0
+[    9.432939] asus_wmi: BIOS WMI version: 0.9
+[    9.432968] asus_wmi: SFUN value: 0x0
+[    9.433208] input: Eee PC WMI hotkeys as /devices/platform/eeepc-wmi/input/input11
+[    9.433970] asus_wmi: Backlight controlled by ACPI video driver
+[    9.468100] alg: No test for crc32 (crc32-pclmul)
+[    9.562966] [drm] GMBUS [i915 gmbus vga] timed out, falling back to bit banging on pin 2
+[    9.570707] input: eTurboTouch Technology Inc. LP2150 215 SP12008 Touch Panel as /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12:1.0/0003:22B9:0011.0007/input/input12
+[    9.570869] hid-multitouch 0003:22B9:0011.0007: input,hidraw2: USB HID v1.10 Device [eTurboTouch Technology Inc. LP2150 215 SP12008 Touch Panel] on usb-0000:00:14.0-12/input0
+[    9.580206] fbcon: inteldrmfb (fb0) is primary device
+[    9.703820] usb-storage 3-13:1.0: USB Mass Storage device detected
+[    9.703878] scsi6 : usb-storage 3-13:1.0
+[    9.703929] usbcore: registered new interface driver usb-storage
+[    9.852285] media: Linux media interface: v0.10
+[    9.861050] input: Logitech USB Keyboard as /devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.0/0003:046D:C31C.0005/input/input14
+[    9.861122] hid-generic 0003:046D:C31C.0005: input,hidraw3: USB HID v1.10 Keyboard [Logitech USB Keyboard] on usb-0000:00:14.0-4/input0
+[    9.862514] input: Logitech USB Keyboard as /devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.1/0003:046D:C31C.0006/input/input15
+[    9.862556] hid-generic 0003:046D:C31C.0006: input,hidraw4: USB HID v1.10 Device [Logitech USB Keyboard] on usb-0000:00:14.0-4/input1
+[    9.862733] hid-generic 0003:22B9:0011.0008: hiddev0,hidraw5: USB HID v1.10 Device [eTurboTouch Technology Inc. LP2150 215 SP12008 Touch Panel] on usb-0000:00:14.0-12/input1
+[    9.904597] Linux video capture interface: v2.00
+[   10.085458] uvcvideo: Found UVC 1.00 device USB HD Camera (058f:3821)
+[   10.090608] input: USB HD Camera as /devices/pci0000:00/0000:00:14.0/usb3/3-14/3-14:1.0/input/input16
+[   10.090654] usbcore: registered new interface driver uvcvideo
+[   10.090655] USB Video Class driver (1.1.1)
+[   10.169157] intel_rapl: Found RAPL domain package
+[   10.169159] intel_rapl: Found RAPL domain core
+[   10.169161] intel_rapl: Found RAPL domain uncore
+[   10.169163] intel_rapl: Found RAPL domain dram
+[   10.604477] Console: switching to colour frame buffer device 240x67
+[   10.607809] i915 0000:00:02.0: fb0: inteldrmfb frame buffer device
+[   10.607810] i915 0000:00:02.0: registered panic notifier
+[   10.653204] ACPI: Video Device [GFX0] (multi-head: yes  rom: no  post: no)
+[   10.653337] input: Video Bus as /devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/LNXVIDEO:00/input/input17
+[   10.653420] [drm] Initialized i915 1.6.0 20080730 for 0000:00:02.0 on minor 0
+[   10.653744] snd_hda_intel 0000:00:03.0: irq 48 for MSI/MSI-X
+[   10.704815] scsi 6:0:0:0: Direct-Access     Multiple Card  Reader     1.00 PQ: 0 ANSI: 0
+[   10.705031] sd 6:0:0:0: Attached scsi generic sg1 type 0
+[   10.705667] sd 6:0:0:0: [sdb] Attached SCSI removable disk
+[   10.814184] input: HDA Intel HDMI HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:03.0/sound/card0/input18
+[   10.814241] input: HDA Intel HDMI HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:03.0/sound/card0/input19
+[   10.814285] input: HDA Intel HDMI HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:03.0/sound/card0/input20
+[   10.820527] [drm] Enabling RC6 states: RC6 on, RC6p off, RC6pp off
+[   11.583576] Adding 9920508k swap on /dev/sda5.  Priority:-1 extents:1 across:9920508k FS
+[   13.953616] r8169 0000:03:00.0: firmware: failed to load rtl_nic/rtl8168g-2.fw (-2)
+[   13.953643] r8169 0000:03:00.0: Direct firmware load failed with error -2
+[   13.953644] r8169 0000:03:00.0: Falling back to user helper
+[   13.954033] r8169 0000:03:00.0 eth0: unable to load firmware patch rtl_nic/rtl8168g-2.fw (-12)
+[   13.962315] r8169 0000:03:00.0 eth0: link down
+[   13.962334] r8169 0000:03:00.0 eth0: link down
+[   13.962355] IPv6: ADDRCONF(NETDEV_UP): eth0: link is not ready
+[   14.065608] e1000e 0000:00:19.0: irq 41 for MSI/MSI-X
+[   14.168522] e1000e 0000:00:19.0: irq 41 for MSI/MSI-X
+[   14.168608] IPv6: ADDRCONF(NETDEV_UP): eth1: link is not ready
+[   15.565406] r8169 0000:03:00.0 eth0: link up
+[   15.565414] IPv6: ADDRCONF(NETDEV_CHANGE): eth0: link becomes ready
+[   20.395715] cfg80211: Calling CRDA to update world regulatory domain
+[   21.030357] cfg80211: World regulatory domain updated:
+[   21.030359] cfg80211:  DFS Master region: unset
+[   21.030360] cfg80211:   (start_freq - end_freq @ bandwidth), (max_antenna_gain, max_eirp), (dfs_cac_time)
+[   21.030362] cfg80211:   (2402000 KHz - 2472000 KHz @ 40000 KHz), (N/A, 2000 mBm), (N/A)
+[   21.030363] cfg80211:   (2457000 KHz - 2482000 KHz @ 40000 KHz), (N/A, 2000 mBm), (N/A)
+[   21.030364] cfg80211:   (2474000 KHz - 2494000 KHz @ 20000 KHz), (N/A, 2000 mBm), (N/A)
+[   21.030366] cfg80211:   (5170000 KHz - 5250000 KHz @ 80000 KHz, 160000 KHz AUTO), (N/A, 2000 mBm), (N/A)
+[   21.030367] cfg80211:   (5250000 KHz - 5330000 KHz @ 80000 KHz, 160000 KHz AUTO), (N/A, 2000 mBm), (0 s)
+[   21.030368] cfg80211:   (5490000 KHz - 5730000 KHz @ 160000 KHz), (N/A, 2000 mBm), (0 s)
+[   21.030369] cfg80211:   (5735000 KHz - 5835000 KHz @ 80000 KHz), (N/A, 2000 mBm), (N/A)
+[   21.030370] cfg80211:   (57240000 KHz - 63720000 KHz @ 2160000 KHz), (N/A, 0 mBm), (N/A)
+[   59.929082] pool[1224]: segfault at ea0 ip 00007f1e359367ae sp 00007f1e0caea168 error 6 in libfreetype.so.6.11.1[7f1e358d2000+a4000]
+[15398.104702] [drm:drm_edid_block_valid] *ERROR* EDID checksum is invalid, remainder is 164
+[15398.104709] Raw EDID:
+[15398.104713]  	00 ff ff ff ff ff ff 00 00 00 1f ff ff ff ff ff
+[15398.104716]  	ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[15398.104718]  	ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[15398.104721]  	ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[15398.104723]  	ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[15398.104725]  	ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[15398.104728]  	ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[15398.104730]  	ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+[15836.826661] usb 3-10: new full-speed USB device number 7 using xhci_hcd
+[15836.956990] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[15836.956997] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[15836.957000] usb 3-10: Product: RAMBo
+[15836.957003] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[15836.957006] usb 3-10: SerialNumber: 7403734333635130D180
+[15836.957254] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[15836.991515] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[15836.991710] usbcore: registered new interface driver cdc_acm
+[15836.991712] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[23374.707819] usb 3-10: USB disconnect, device number 7
+[23381.028441] usb 3-10: new full-speed USB device number 8 using xhci_hcd
+[23381.158701] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[23381.158705] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[23381.158706] usb 3-10: Product: RAMBo
+[23381.158708] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[23381.158709] usb 3-10: SerialNumber: 55539333937351416110
+[23381.158895] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[23381.159300] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[25027.875818] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[25027.878243]  sdb: sdb1
+[25028.251043] FAT-fs (sdb1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[25028.298905] FAT-fs (sdb1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[26179.209743] usb 3-10: USB disconnect, device number 8
+[26198.110644] usb 3-10: new full-speed USB device number 9 using xhci_hcd
+[26198.240607] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[26198.240608] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[26198.240610] usb 3-10: Product: RAMBo
+[26198.240611] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[26198.240611] usb 3-10: SerialNumber: 7403734333635130D180
+[26198.240758] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[26198.241182] cdc_acm 3-10:1.0: ttyACM1: USB ACM device
+[26713.587857] usb 3-10: USB disconnect, device number 9
+[89826.343743] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[89826.346122]  sdb: sdb1
+[89826.614087] FAT-fs (sdb1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[89826.635484] FAT-fs (sdb1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[103028.770730] usb 3-10: new full-speed USB device number 10 using xhci_hcd
+[103028.900711] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[103028.900713] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[103028.900715] usb 3-10: Product: RAMBo
+[103028.900716] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[103028.900716] usb 3-10: SerialNumber: 7403333303735110F1A0
+[103028.900861] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[103028.901283] cdc_acm 3-10:1.0: ttyACM1: USB ACM device
+[104400.115362] usb 3-10: USB disconnect, device number 10
+[107768.275818] usb 3-10: new full-speed USB device number 11 using xhci_hcd
+[107768.405786] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[107768.405788] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[107768.405789] usb 3-10: Product: RAMBo
+[107768.405790] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[107768.405791] usb 3-10: SerialNumber: 7403333303735110F1A0
+[107768.405936] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[107768.406357] cdc_acm 3-10:1.0: ttyACM1: USB ACM device
+[350348.047165] usb 3-5: new high-speed USB device number 12 using xhci_hcd
+[350348.175761] usb 3-5: New USB device found, idVendor=1908, idProduct=1320
+[350348.175763] usb 3-5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[350348.175764] usb 3-5: Product: Mass storage
+[350348.175765] usb 3-5: Manufacturer: Generic
+[350348.175766] usb 3-5: SerialNumber: SN3187139440
+[350348.176268] usb-storage 3-5:1.0: USB Mass Storage device detected
+[350348.176333] scsi7 : usb-storage 3-5:1.0
+[350349.176856] scsi 7:0:0:0: Direct-Access     Generic  Flash Disk       1.68 PQ: 0 ANSI: 2
+[350349.177341] sd 7:0:0:0: Attached scsi generic sg2 type 0
+[350349.177633] sd 7:0:0:0: [sdc] 15976448 512-byte logical blocks: (8.17 GB/7.61 GiB)
+[350349.177963] sd 7:0:0:0: [sdc] Write Protect is off
+[350349.177966] sd 7:0:0:0: [sdc] Mode Sense: 03 00 00 00
+[350349.178258] sd 7:0:0:0: [sdc] No Caching mode page found
+[350349.178260] sd 7:0:0:0: [sdc] Assuming drive cache: write through
+[350349.180286]  sdc: sdc1
+[350349.181084] sd 7:0:0:0: [sdc] Attached SCSI removable disk
+[350349.391847] FAT-fs (sdc1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[350388.876334] usb 3-5: USB disconnect, device number 12
+[358873.399022] nautilus[1190]: segfault at 6a2d6465 ip 0000000000476019 sp 00007ffc95dbed50 error 4 in nautilus[400000+14a000]
+[359806.525667] perf interrupt took too long (2501 > 2500), lowering kernel.perf_event_max_sample_rate to 50000
+[531339.811134] usb 3-5: new high-speed USB device number 14 using xhci_hcd
+[531339.939624] usb 3-5: New USB device found, idVendor=1908, idProduct=1320
+[531339.939626] usb 3-5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[531339.939627] usb 3-5: Product: Mass storage
+[531339.939628] usb 3-5: Manufacturer: Generic
+[531339.939628] usb 3-5: SerialNumber: SN3187139440
+[531339.940086] usb-storage 3-5:1.0: USB Mass Storage device detected
+[531339.940155] scsi8 : usb-storage 3-5:1.0
+[531340.940820] scsi 8:0:0:0: Direct-Access     Generic  Flash Disk       1.68 PQ: 0 ANSI: 2
+[531340.941070] sd 8:0:0:0: Attached scsi generic sg2 type 0
+[531340.941378] sd 8:0:0:0: [sdc] 15976448 512-byte logical blocks: (8.17 GB/7.61 GiB)
+[531340.941637] sd 8:0:0:0: [sdc] Write Protect is off
+[531340.941639] sd 8:0:0:0: [sdc] Mode Sense: 03 00 00 00
+[531340.941841] sd 8:0:0:0: [sdc] No Caching mode page found
+[531340.941843] sd 8:0:0:0: [sdc] Assuming drive cache: write through
+[531340.943700]  sdc: sdc1
+[531340.944455] sd 8:0:0:0: [sdc] Attached SCSI removable disk
+[531341.134242] FAT-fs (sdc1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[533704.490918] usb 3-5: USB disconnect, device number 14
+[533704.519750] FAT-fs (sdc1): unable to read boot sector to mark fs as dirty
+[533855.175228] usb 3-5: new high-speed USB device number 15 using xhci_hcd
+[533855.303812] usb 3-5: New USB device found, idVendor=1908, idProduct=1320
+[533855.303813] usb 3-5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[533855.303815] usb 3-5: Product: Mass storage
+[533855.303816] usb 3-5: Manufacturer: Generic
+[533855.303816] usb 3-5: SerialNumber: SN3187139440
+[533855.304318] usb-storage 3-5:1.0: USB Mass Storage device detected
+[533855.304499] scsi9 : usb-storage 3-5:1.0
+[533856.304894] scsi 9:0:0:0: Direct-Access     Generic  Flash Disk       1.68 PQ: 0 ANSI: 2
+[533856.305348] sd 9:0:0:0: [sdc] 15976448 512-byte logical blocks: (8.17 GB/7.61 GiB)
+[533856.305416] sd 9:0:0:0: Attached scsi generic sg2 type 0
+[533856.305595] sd 9:0:0:0: [sdc] Write Protect is off
+[533856.305596] sd 9:0:0:0: [sdc] Mode Sense: 03 00 00 00
+[533856.305912] sd 9:0:0:0: [sdc] No Caching mode page found
+[533856.305914] sd 9:0:0:0: [sdc] Assuming drive cache: write through
+[533856.308062]  sdc: sdc1
+[533856.308970] sd 9:0:0:0: [sdc] Attached SCSI removable disk
+[533856.493300] FAT-fs (sdc1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[533856.495628] FAT-fs (sdc1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[535510.870931] usb 3-5: USB disconnect, device number 15
+[535556.661598] usb 3-5: new high-speed USB device number 16 using xhci_hcd
+[535556.790235] usb 3-5: New USB device found, idVendor=1908, idProduct=1320
+[535556.790237] usb 3-5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[535556.790238] usb 3-5: Product: Mass storage
+[535556.790239] usb 3-5: Manufacturer: Generic
+[535556.790240] usb 3-5: SerialNumber: SN3187139440
+[535556.790783] usb-storage 3-5:1.0: USB Mass Storage device detected
+[535556.790830] scsi10 : usb-storage 3-5:1.0
+[535557.791278] scsi 10:0:0:0: Direct-Access     Generic  Flash Disk       1.68 PQ: 0 ANSI: 2
+[535557.791502] sd 10:0:0:0: Attached scsi generic sg2 type 0
+[535557.791786] sd 10:0:0:0: [sdc] 15976448 512-byte logical blocks: (8.17 GB/7.61 GiB)
+[535557.792005] sd 10:0:0:0: [sdc] Write Protect is off
+[535557.792007] sd 10:0:0:0: [sdc] Mode Sense: 03 00 00 00
+[535557.792242] sd 10:0:0:0: [sdc] No Caching mode page found
+[535557.792245] sd 10:0:0:0: [sdc] Assuming drive cache: write through
+[535557.794648]  sdc: sdc1
+[535557.795434] sd 10:0:0:0: [sdc] Attached SCSI removable disk
+[535557.981081] FAT-fs (sdc1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[535557.983278] FAT-fs (sdc1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[535861.069476] usb 3-5: USB disconnect, device number 16
+[535896.370148] usb 3-5: new high-speed USB device number 17 using xhci_hcd
+[535896.498785] usb 3-5: New USB device found, idVendor=1908, idProduct=1320
+[535896.498787] usb 3-5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[535896.498789] usb 3-5: Product: Mass storage
+[535896.498790] usb 3-5: Manufacturer: Generic
+[535896.498790] usb 3-5: SerialNumber: SN3187139440
+[535896.499237] usb-storage 3-5:1.0: USB Mass Storage device detected
+[535896.499312] scsi11 : usb-storage 3-5:1.0
+[535897.499854] scsi 11:0:0:0: Direct-Access     Generic  Flash Disk       1.68 PQ: 0 ANSI: 2
+[535897.500064] sd 11:0:0:0: Attached scsi generic sg2 type 0
+[535897.500359] sd 11:0:0:0: [sdc] 15976448 512-byte logical blocks: (8.17 GB/7.61 GiB)
+[535897.500571] sd 11:0:0:0: [sdc] Write Protect is off
+[535897.500573] sd 11:0:0:0: [sdc] Mode Sense: 03 00 00 00
+[535897.500773] sd 11:0:0:0: [sdc] No Caching mode page found
+[535897.500775] sd 11:0:0:0: [sdc] Assuming drive cache: write through
+[535897.502654]  sdc: sdc1
+[535897.503594] sd 11:0:0:0: [sdc] Attached SCSI removable disk
+[535897.689039] FAT-fs (sdc1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[535897.691351] FAT-fs (sdc1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[536865.809139] usb 3-5: USB disconnect, device number 17
+[536977.042654] usb 3-5: new high-speed USB device number 18 using xhci_hcd
+[536977.171175] usb 3-5: New USB device found, idVendor=1908, idProduct=1320
+[536977.171177] usb 3-5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[536977.171178] usb 3-5: Product: Mass storage
+[536977.171179] usb 3-5: Manufacturer: Generic
+[536977.171180] usb 3-5: SerialNumber: SN3187139440
+[536977.171678] usb-storage 3-5:1.0: USB Mass Storage device detected
+[536977.171768] scsi12 : usb-storage 3-5:1.0
+[536978.172271] scsi 12:0:0:0: Direct-Access     Generic  Flash Disk       1.68 PQ: 0 ANSI: 2
+[536978.172561] sd 12:0:0:0: Attached scsi generic sg2 type 0
+[536978.172765] sd 12:0:0:0: [sdc] 15976448 512-byte logical blocks: (8.17 GB/7.61 GiB)
+[536978.172964] sd 12:0:0:0: [sdc] Write Protect is off
+[536978.172967] sd 12:0:0:0: [sdc] Mode Sense: 03 00 00 00
+[536978.173396] sd 12:0:0:0: [sdc] No Caching mode page found
+[536978.173398] sd 12:0:0:0: [sdc] Assuming drive cache: write through
+[536978.175391]  sdc: sdc1
+[536978.176709] sd 12:0:0:0: [sdc] Attached SCSI removable disk
+[536978.364474] FAT-fs (sdc1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[536978.366649] FAT-fs (sdc1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[539019.319286] usb 3-5: USB disconnect, device number 18
+[541031.396183] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[541031.398382]  sdb: sdb1
+[541031.664951] FAT-fs (sdb1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[541031.686230] FAT-fs (sdb1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[541046.779359] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[541046.781700]  sdb: sdb1
+[541047.060920] FAT-fs (sdb1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[541047.082432] FAT-fs (sdb1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[551191.331550] nautilus[30589]: segfault at 20 ip 00007fd40e888620 sp 00007ffc14e58dc0 error 4 in libgobject-2.0.so.0.4200.1[7fd40e855000+51000]
+[614686.750688] usb 3-10: USB disconnect, device number 11
+[614741.158839] usb 3-10: new full-speed USB device number 19 using xhci_hcd
+[614741.289252] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[614741.289260] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[614741.289265] usb 3-10: Product: RAMBo
+[614741.289268] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[614741.289272] usb 3-10: SerialNumber: 7403333303735110F1A0
+[614741.289588] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[614741.290161] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[676892.313925] systemd-udevd[14825]: starting version 215
+[703485.108876] Bluetooth: Core ver 2.19
+[703485.108903] NET: Registered protocol family 31
+[703485.108905] Bluetooth: HCI device and connection manager initialized
+[703485.108913] Bluetooth: HCI socket layer initialized
+[703485.108916] Bluetooth: L2CAP socket layer initialized
+[703485.108928] Bluetooth: SCO socket layer initialized
+[703485.454307] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[703485.454311] Bluetooth: BNEP filters: protocol multicast
+[703485.454319] Bluetooth: BNEP socket layer initialized
+[705867.033012] ld[6010]: segfault at 8 ip 0000000000453b2e sp 00007fffa5eb8140 error 4 in avr-ld[400000+dc000]
+[972420.697412] usb 3-10: USB disconnect, device number 19
+[972429.684933] usb 3-10: new full-speed USB device number 20 using xhci_hcd
+[972429.815123] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[972429.815127] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[972429.815129] usb 3-10: Product: RAMBo
+[972429.815131] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[972429.815133] usb 3-10: SerialNumber: 7403734333635130D180
+[972429.815345] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[972429.815776] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[972517.082803] usb 3-10: USB disconnect, device number 20
+[979280.977867] usb 3-10: new full-speed USB device number 21 using xhci_hcd
+[979281.108083] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[979281.108086] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[979281.108087] usb 3-10: Product: RAMBo
+[979281.108088] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[979281.108089] usb 3-10: SerialNumber: 555393339373514172B0
+[979281.108262] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[979281.108663] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[979943.062671] usb 3-10: USB disconnect, device number 21
+[979970.860276] usb 3-10: new full-speed USB device number 22 using xhci_hcd
+[979970.990633] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[979970.990641] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[979970.990645] usb 3-10: Product: RAMBo
+[979970.990649] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[979970.990652] usb 3-10: SerialNumber: 55539333937351414250
+[979970.990947] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[979970.991491] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[980479.853997] usb 3-10: USB disconnect, device number 22
+[980551.504550] usb 3-10: new full-speed USB device number 23 using xhci_hcd
+[980551.634715] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[980551.634718] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[980551.634719] usb 3-10: Product: RAMBo
+[980551.634720] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[980551.634721] usb 3-10: SerialNumber: 74037343336351505281
+[980551.634889] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[980551.635276] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[980660.093512] usb 3-10: USB disconnect, device number 23
+[1042849.153946] usb 3-10: new full-speed USB device number 24 using xhci_hcd
+[1042849.283885] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1042849.283889] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1042849.283892] usb 3-10: Product: RAMBo
+[1042849.283894] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1042849.283895] usb 3-10: SerialNumber: 55539333937351411160
+[1042849.284076] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1042849.284493] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1043110.361620] usb 3-10: USB disconnect, device number 24
+[1045596.837316] usb 3-10: new full-speed USB device number 25 using xhci_hcd
+[1045596.967516] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1045596.967519] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1045596.967521] usb 3-10: Product: RAMBo
+[1045596.967522] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1045596.967523] usb 3-10: SerialNumber: 74035303430351219291
+[1045596.967687] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1045596.968065] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1049502.561543] usb 3-10: USB disconnect, device number 25
+[1058736.822627] usb 3-10: new full-speed USB device number 26 using xhci_hcd
+[1058736.952795] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1058736.952798] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1058736.952799] usb 3-10: Product: RAMBo
+[1058736.952800] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1058736.952801] usb 3-10: SerialNumber: 55539333937351413270
+[1058736.952975] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1058736.953376] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1058834.049994] usb 3-10: USB disconnect, device number 26
+[1066921.945342] usb 3-10: new full-speed USB device number 27 using xhci_hcd
+[1066922.075760] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1066922.075770] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1066922.075774] usb 3-10: Product: RAMBo
+[1066922.075779] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1066922.075782] usb 3-10: SerialNumber: 74034313938351D022D0
+[1066922.076102] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1066922.076682] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1067063.104472] usb 3-10: USB disconnect, device number 27
+[1067608.251000] usb 3-10: new full-speed USB device number 28 using xhci_hcd
+[1067608.381189] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1067608.381192] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1067608.381194] usb 3-10: Product: RAMBo
+[1067608.381195] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1067608.381196] usb 3-10: SerialNumber: 74037343336351505281
+[1067608.381319] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1067608.381710] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1068314.858100] usb 3-10: USB disconnect, device number 28
+[1125412.597094] usb 3-10: new full-speed USB device number 29 using xhci_hcd
+[1125412.727365] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1125412.727369] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1125412.727372] usb 3-10: Product: RAMBo
+[1125412.727374] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1125412.727376] usb 3-10: SerialNumber: 5553933393735141F070
+[1125412.727617] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1125412.728170] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1125489.261604] usb 3-10: USB disconnect, device number 29
+[1125497.605446] usb 3-10: new full-speed USB device number 30 using xhci_hcd
+[1125497.735376] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1125497.735381] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1125497.735383] usb 3-10: Product: RAMBo
+[1125497.735384] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1125497.735386] usb 3-10: SerialNumber: 7403333303735110F1A0
+[1125497.735552] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1125497.735985] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1125923.252929] usb 3-10: USB disconnect, device number 30
+[1125948.126331] usb 3-10: new full-speed USB device number 31 using xhci_hcd
+[1125948.256194] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1125948.256196] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1125948.256198] usb 3-10: Product: RAMBo
+[1125948.256199] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1125948.256199] usb 3-10: SerialNumber: 5553933393735141F070
+[1125948.256357] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1125948.256784] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1130277.827594] usb 3-10: USB disconnect, device number 31
+[1130576.621888] usb 3-10: new full-speed USB device number 32 using xhci_hcd
+[1130576.752331] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1130576.752340] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1130576.752345] usb 3-10: Product: RAMBo
+[1130576.752349] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1130576.752353] usb 3-10: SerialNumber: 740333330373511012F1
+[1130576.752680] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1130576.753257] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1130706.188190] usb 3-10: USB disconnect, device number 32
+[1130768.084687] usb 3-10: new full-speed USB device number 33 using xhci_hcd
+[1130768.215042] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1130768.215047] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1130768.215050] usb 3-10: Product: RAMBo
+[1130768.215052] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1130768.215054] usb 3-10: SerialNumber: 74034313938351D022D0
+[1130768.215309] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1130768.215760] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1130865.370076] usb 3-10: USB disconnect, device number 33
+[1136742.073065] usb 3-10: new full-speed USB device number 34 using xhci_hcd
+[1136742.203451] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1136742.203459] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1136742.203463] usb 3-10: Product: RAMBo
+[1136742.203466] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1136742.203469] usb 3-10: SerialNumber: 555393339373514172B0
+[1136742.203737] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1136742.204250] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1137298.492680] usb 3-10: USB disconnect, device number 34
+[1137662.846587] usb 3-10: new full-speed USB device number 35 using xhci_hcd
+[1137662.976783] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1137662.976786] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1137662.976787] usb 3-10: Product: RAMBo
+[1137662.976789] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1137662.976790] usb 3-10: SerialNumber: 555393339373514172B0
+[1137662.976965] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1137662.977360] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1138852.002479] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[1138852.004817]  sdb: sdb1
+[1138853.914932] FAT-fs (sdb1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[1138853.936663] FAT-fs (sdb1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[1142566.929706] usb 3-10: USB disconnect, device number 35
+[1142582.954051] usb 3-10: new full-speed USB device number 36 using xhci_hcd
+[1142583.084476] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1142583.084484] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1142583.084488] usb 3-10: Product: RAMBo
+[1142583.084492] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1142583.084495] usb 3-10: SerialNumber: 7403333303735110A190
+[1142583.084785] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1142583.085323] cdc_acm 3-10:1.0: ttyACM0: USB ACM device
+[1143339.776298] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[1143339.778915] sd 6:0:0:0: [sdb] Device not ready
+[1143339.778919] sd 6:0:0:0: [sdb]  
+[1143339.778920] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.778922] sd 6:0:0:0: [sdb]  
+[1143339.778924] Sense Key : Not Ready [current] 
+[1143339.778927] Info fld=0x0
+[1143339.778928] sd 6:0:0:0: [sdb]  
+[1143339.778931] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.778934] sd 6:0:0:0: [sdb] CDB: 
+[1143339.778935] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.778941] end_request: I/O error, dev sdb, sector 0
+[1143339.778945] Buffer I/O error on device sdb, logical block 0
+[1143339.780040] sd 6:0:0:0: [sdb] Device not ready
+[1143339.780042] sd 6:0:0:0: [sdb]  
+[1143339.780043] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.780044] sd 6:0:0:0: [sdb]  
+[1143339.780045] Sense Key : Not Ready [current] 
+[1143339.780047] Info fld=0x0
+[1143339.780048] sd 6:0:0:0: [sdb]  
+[1143339.780050] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.780052] sd 6:0:0:0: [sdb] CDB: 
+[1143339.780053] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.780058] end_request: I/O error, dev sdb, sector 0
+[1143339.780060] Buffer I/O error on device sdb, logical block 0
+[1143339.781212] sd 6:0:0:0: [sdb] Device not ready
+[1143339.781214] sd 6:0:0:0: [sdb]  
+[1143339.781215] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.781216] sd 6:0:0:0: [sdb]  
+[1143339.781217] Sense Key : Not Ready [current] 
+[1143339.781219] Info fld=0x0
+[1143339.781220] sd 6:0:0:0: [sdb]  
+[1143339.781222] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.781224] sd 6:0:0:0: [sdb] CDB: 
+[1143339.781225] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.781230] end_request: I/O error, dev sdb, sector 0
+[1143339.781232] Buffer I/O error on device sdb, logical block 0
+[1143339.782806] sd 6:0:0:0: [sdb] Device not ready
+[1143339.782809] sd 6:0:0:0: [sdb]  
+[1143339.782811] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.782813] sd 6:0:0:0: [sdb]  
+[1143339.782814] Sense Key : Not Ready [current] 
+[1143339.782816] Info fld=0x0
+[1143339.782817] sd 6:0:0:0: [sdb]  
+[1143339.782820] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.782822] sd 6:0:0:0: [sdb] CDB: 
+[1143339.782823] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.782830] end_request: I/O error, dev sdb, sector 0
+[1143339.782832] Buffer I/O error on device sdb, logical block 0
+[1143339.782850] ldm_validate_partition_table(): Disk read failed.
+[1143339.785303] sd 6:0:0:0: [sdb] Device not ready
+[1143339.785305] sd 6:0:0:0: [sdb]  
+[1143339.785307] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.785308] sd 6:0:0:0: [sdb]  
+[1143339.785309] Sense Key : Not Ready [current] 
+[1143339.785311] Info fld=0x0
+[1143339.785313] sd 6:0:0:0: [sdb]  
+[1143339.785315] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.785318] sd 6:0:0:0: [sdb] CDB: 
+[1143339.785319] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.785325] end_request: I/O error, dev sdb, sector 0
+[1143339.785326] Buffer I/O error on device sdb, logical block 0
+[1143339.789298] sd 6:0:0:0: [sdb] Device not ready
+[1143339.789302] sd 6:0:0:0: [sdb]  
+[1143339.789303] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.789305] sd 6:0:0:0: [sdb]  
+[1143339.789306] Sense Key : Not Ready [current] 
+[1143339.789308] Info fld=0x0
+[1143339.789310] sd 6:0:0:0: [sdb]  
+[1143339.789312] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.789315] sd 6:0:0:0: [sdb] CDB: 
+[1143339.789316] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.789322] end_request: I/O error, dev sdb, sector 0
+[1143339.789324] Buffer I/O error on device sdb, logical block 0
+[1143339.793274] sd 6:0:0:0: [sdb] Device not ready
+[1143339.793276] sd 6:0:0:0: [sdb]  
+[1143339.793276] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.793277] sd 6:0:0:0: [sdb]  
+[1143339.793278] Sense Key : Not Ready [current] 
+[1143339.793279] Info fld=0x0
+[1143339.793280] sd 6:0:0:0: [sdb]  
+[1143339.793281] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.793282] sd 6:0:0:0: [sdb] CDB: 
+[1143339.793283] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.793287] end_request: I/O error, dev sdb, sector 0
+[1143339.793288] Buffer I/O error on device sdb, logical block 0
+[1143339.797298] sd 6:0:0:0: [sdb] Device not ready
+[1143339.797299] sd 6:0:0:0: [sdb]  
+[1143339.797300] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.797301] sd 6:0:0:0: [sdb]  
+[1143339.797301] Sense Key : Not Ready [current] 
+[1143339.797303] Info fld=0x0
+[1143339.797303] sd 6:0:0:0: [sdb]  
+[1143339.797305] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.797306] sd 6:0:0:0: [sdb] CDB: 
+[1143339.797307] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.797310] end_request: I/O error, dev sdb, sector 0
+[1143339.797311] Buffer I/O error on device sdb, logical block 0
+[1143339.797326] Dev sdb: unable to read RDB block 0
+[1143339.801301] sd 6:0:0:0: [sdb] Device not ready
+[1143339.801302] sd 6:0:0:0: [sdb]  
+[1143339.801303] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.801304] sd 6:0:0:0: [sdb]  
+[1143339.801304] Sense Key : Not Ready [current] 
+[1143339.801305] Info fld=0x0
+[1143339.801306] sd 6:0:0:0: [sdb]  
+[1143339.801307] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.801309] sd 6:0:0:0: [sdb] CDB: 
+[1143339.801309] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.801312] end_request: I/O error, dev sdb, sector 0
+[1143339.801313] Buffer I/O error on device sdb, logical block 0
+[1143339.805286] sd 6:0:0:0: [sdb] Device not ready
+[1143339.805287] sd 6:0:0:0: [sdb]  
+[1143339.805288] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.805289] sd 6:0:0:0: [sdb]  
+[1143339.805289] Sense Key : Not Ready [current] 
+[1143339.805290] Info fld=0x0
+[1143339.805291] sd 6:0:0:0: [sdb]  
+[1143339.805292] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.805294] sd 6:0:0:0: [sdb] CDB: 
+[1143339.805294] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.805297] end_request: I/O error, dev sdb, sector 0
+[1143339.805298] Buffer I/O error on device sdb, logical block 0
+[1143339.808843] sd 6:0:0:0: [sdb] Device not ready
+[1143339.808844] sd 6:0:0:0: [sdb]  
+[1143339.808845] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.808845] sd 6:0:0:0: [sdb]  
+[1143339.808846] Sense Key : Not Ready [current] 
+[1143339.808847] Info fld=0x0
+[1143339.808848] sd 6:0:0:0: [sdb]  
+[1143339.808849] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.808850] sd 6:0:0:0: [sdb] CDB: 
+[1143339.808851] Read(10): 28 00 00 00 00 18 00 00 08 00
+[1143339.812775] sd 6:0:0:0: [sdb] Device not ready
+[1143339.812776] sd 6:0:0:0: [sdb]  
+[1143339.812776] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.812777] sd 6:0:0:0: [sdb]  
+[1143339.812778] Sense Key : Not Ready [current] 
+[1143339.812779] Info fld=0x0
+[1143339.812780] sd 6:0:0:0: [sdb]  
+[1143339.812781] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.812782] sd 6:0:0:0: [sdb] CDB: 
+[1143339.812783] Read(10): 28 00 00 00 00 00 00 00 08 00
+[1143339.812801]  sdb: unable to read partition table
+[1143339.817632] sd 6:0:0:0: [sdb] Device not ready
+[1143339.817635] sd 6:0:0:0: [sdb]  
+[1143339.817636] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.817637] sd 6:0:0:0: [sdb]  
+[1143339.817638] Sense Key : Not Ready [current] 
+[1143339.817640] Info fld=0x0
+[1143339.817641] sd 6:0:0:0: [sdb]  
+[1143339.817643] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.817644] sd 6:0:0:0: [sdb] CDB: 
+[1143339.817645] Read(10): 28 00 00 eb 77 80 00 00 08 00
+[1143339.821709] sd 6:0:0:0: [sdb] Device not ready
+[1143339.821711] sd 6:0:0:0: [sdb]  
+[1143339.821712] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+[1143339.821713] sd 6:0:0:0: [sdb]  
+[1143339.821714] Sense Key : Not Ready [current] 
+[1143339.821716] Info fld=0x0
+[1143339.821716] sd 6:0:0:0: [sdb]  
+[1143339.821718] <<vendor>> ASC=0xff ASCQ=0xffASC=0xff <<vendor>> ASCQ=0xff
+[1143339.821720] sd 6:0:0:0: [sdb] CDB: 
+[1143339.821720] Read(10): 28 00 00 eb 77 80 00 00 08 00
+[1143468.575798] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[1143468.578119]  sdb: sdb1
+[1143468.905761] FAT-fs (sdb1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[1143468.926815] FAT-fs (sdb1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[1149377.560738] sd 6:0:0:0: [sdb] 15431680 512-byte logical blocks: (7.90 GB/7.35 GiB)
+[1149377.563899]  sdb: sdb1
+[1149377.719943] FAT-fs (sdb1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[1149377.723604] FAT-fs (sdb1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[1153171.765012] usb 3-10: USB disconnect, device number 36
+[1153188.669167] usb 3-10: new full-speed USB device number 37 using xhci_hcd
+[1153188.799420] usb 3-10: New USB device found, idVendor=27b1, idProduct=0001
+[1153188.799423] usb 3-10: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+[1153188.799425] usb 3-10: Product: RAMBo
+[1153188.799426] usb 3-10: Manufacturer: UltiMachine (ultimachine.com)
+[1153188.799427] usb 3-10: SerialNumber: 7403333303735110F1A0
+[1153188.799597] usb 3-10: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[1153188.799968] cdc_acm 3-10:1.0: ttyACM0: USB ACM device

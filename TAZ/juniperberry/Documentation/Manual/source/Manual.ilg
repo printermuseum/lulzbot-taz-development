@@ -1,0 +1,47 @@
+This is makeindex, version 2.15 [TeX Live 2015/dev] (kpathsea + Thai support).
+Scanning style file ./Manual.ist...done (3 attributes redefined, 0 ignored).
+Scanning input file Manual.idx....
+!! Input index error (file = Manual.idx, line = 235):
+   -- Extra `!' at position 37 of first argument.
+!! Input index error (file = Manual.idx, line = 236):
+   -- Extra `!' at position 37 of first argument.
+
+!! Input index error (file = Manual.idx, line = 267):
+   -- Extra `!' at position 37 of first argument.
+!! Input index error (file = Manual.idx, line = 268):
+   -- Extra `!' at position 37 of first argument.
+!! Input index error (file = Manual.idx, line = 269):
+   -- Extra `!' at position 37 of first argument.
+!! Input index error (file = Manual.idx, line = 270):
+   -- Extra `!' at position 37 of first argument.
+!! Input index error (file = Manual.idx, line = 271):
+   -- Extra `!' at position 37 of first argument.
+!! Input index error (file = Manual.idx, line = 272):
+   -- Extra `!' at position 37 of first argument.
+!! Input index error (file = Manual.idx, line = 273):
+   -- Extra `!' at position 37 of first argument.
+
+!! Input index error (file = Manual.idx, line = 275):
+   -- Extra `!' at position 46 of first argument.
+!! Input index error (file = Manual.idx, line = 276):
+   -- Extra `!' at position 53 of first argument.
+
+!! Input index error (file = Manual.idx, line = 279):
+   -- Extra `!' at position 36 of first argument.
+!! Input index error (file = Manual.idx, line = 280):
+   -- Extra `!' at position 36 of first argument.
+!! Input index error (file = Manual.idx, line = 281):
+   -- Extra `!' at position 36 of first argument.
+!! Input index error (file = Manual.idx, line = 282):
+   -- Extra `!' at position 36 of first argument.
+
+!! Input index error (file = Manual.idx, line = 302):
+   -- Extra `!' at position 38 of first argument.
+
+!! Input index error (file = Manual.idx, line = 304):
+   -- Extra `!' at position 37 of first argument.
+done (393 entries accepted, 17 rejected).
+Sorting entries......done (3767 comparisons).
+Generating output file Manual.ind....done (421 lines written, 0 warnings).
+Output written in Manual.ind.
+Transcript written in Manual.ilg.
