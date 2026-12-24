@@ -1,0 +1,1550 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  SIGSEGV (0xb) at pc=0x00007fa595c745ad, pid=21899, tid=140349434603488
+#
+# JRE version: 6.0_31-b31
+# Java VM: OpenJDK 64-Bit Server VM (23.25-b01 mixed mode linux-amd64 compressed oops)
+# Problematic frame:
+# C  [libvclplug_gtklo.so+0x525ad]  GtkSalGraphics::getNativeControlRegion(unsigned int, unsigned int, Rectangle const&, unsigned int, ImplControlValue const&, rtl::OUString const&, Rectangle&, Rectangle&)+0xa5d
+#
+# Failed to write core dump. Core dumps have been disabled. To enable core dumping, try "ulimit -c unlimited" before starting Java again
+#
+# If you would like to submit a bug report, please include
+# instructions how to reproduce the bug and visit:
+#   http://icedtea.classpath.org/bugzilla
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread is native thread
+
+siginfo:si_signo=SIGSEGV: si_errno=0, si_code=1 (SEGV_MAPERR), si_addr=0x0000000000000218
+
+Registers:
+RAX=0x0000000000000000, RBX=0x00007fff66079460, RCX=0x00007fff66079460, RDX=0x0000000000000000
+RSP=0x00007fff66079250, RBP=0x00007fff660795b0, RSI=0x00000000000000a0, RDI=0x00007fa548e369e0
+R8 =0x0000000000000000, R9 =0x00007fa5498f2f70, R10=0x00007fa56ab6c9f0, R11=0x000000000000000a
+R12=0x00007fff66079590, R13=0x00000000000000a0, R14=0x0000000000001b58, R15=0x00007fa548e369e0
+RIP=0x00007fa595c745ad, EFLAGS=0x0000000000010246, CSGSFS=0x0000000000000033, ERR=0x0000000000000004
+  TRAPNO=0x000000000000000e
+
+Top of Stack: (sp=0x00007fff66079250)
+0x00007fff66079250:   00007fa568a846e4 00007fa549dff4a4
+0x00007fff66079260:   0000000000000020 0000000000000000
+0x00007fff66079270:   0000000000000001 00007fa5a5957b1c
+0x00007fff66079280:   0000000000000018 00007fa5a1991d17
+0x00007fff66079290:   0000000800000000 0000000000000008
+0x00007fff660792a0:   0000000000000000 0000000000000018
+0x00007fff660792b0:   00007fa568000020 0000000000000018
+0x00007fff660792c0:   00007fa500000000 00007fa5498f2f70
+0x00007fff660792d0:   0000000000000000 00007fa5a5957c00
+0x00007fff660792e0:   00007fff66079320 0000000000000018
+0x00007fff660792f0:   00007fff66079480 00007fa5498f2f70
+0x00007fff66079300:   00007fa56ab6c9f0 00007fa5a501107d
+0x00007fff66079310:   00007fa54c8e84a0 00007fff660795d0
+0x00007fff66079320:   00007fff66079480 00007fa5a17f35dc
+0x00007fff66079330:   0000000000000002 00007fa5a5011797
+0x00007fff66079340:   00007fa5a1d5ad20 00007fa548e369e0
+0x00007fff66079350:   0000000000000000 0000000000001b58
+0x00007fff66079360:   00000000000000a0 00007fff66079460
+0x00007fff66079370:   00007fa56ab6c9f0 00007fa5a1893a86
+0x00007fff66079380:   00007fff66079600 00007fff660795b0
+0x00007fff66079390:   00007fff66079590 00007fa5a500f43d
+0x00007fff660793a0:   00007fa56ab6c9f0 00007fff660793b0
+0x00007fff660793b0:   00007fa56ab6c9f0 0000000000000006
+0x00007fff660793c0:   0000001000000006 00007fa5a1942605
+0x00007fff660793d0:   00007fa56aff9930 00007fa56ab6c9f0
+0x00007fff660793e0:   00007fff66079570 00007fff660795b0
+0x00007fff660793f0:   00007fff66079590 00007fff66079460
+0x00007fff66079400:   0000000000000000 00007fa5a17f41b3
+0x00007fff66079410:   00007fff66079600 00007fff660795b0
+0x00007fff66079420:   00007fff66079590 00007fa56ab6c9f0
+0x00007fff66079430:   00001b58000000a0 00007fff66079480
+0x00007fff66079440:   00007fa56ab6c9f0 00007fff66079450 
+
+Instructions: (pc=0x00007fa595c745ad)
+0x00007fa595c7458d:   41 81 fe 58 1b 00 00 75 7c 41 81 fd a0 00 00 00
+0x00007fa595c7459d:   75 73 49 8b 87 80 01 00 00 48 8b 13 48 8b 40 30
+0x00007fa595c745ad:   8b 88 18 02 00 00 48 89 55 00 48 8b 53 08 48 89
+0x00007fa595c745bd:   55 08 48 8b 53 10 48 89 55 10 48 8b 53 18 48 89 
+
+Register to memory mapping:
+
+RAX=0x0000000000000000 is an unknown value
+RBX=0x00007fff66079460 is an unknown value
+RCX=0x00007fff66079460 is an unknown value
+RDX=0x0000000000000000 is an unknown value
+RSP=0x00007fff66079250 is an unknown value
+RBP=0x00007fff660795b0 is an unknown value
+RSI=0x00000000000000a0 is an unknown value
+RDI=0x00007fa548e369e0 is an unknown value
+R8 =0x0000000000000000 is an unknown value
+R9 =0x00007fa5498f2f70 is an unknown value
+R10=0x00007fa56ab6c9f0 is an unknown value
+R11=0x000000000000000a is an unknown value
+R12=0x00007fff66079590 is an unknown value
+R13=0x00000000000000a0 is an unknown value
+R14=0x0000000000001b58 is an unknown value
+R15=0x00007fa548e369e0 is an unknown value
+
+
+Stack: [0x00007fff65f7d000,0x00007fff6607d000],  sp=0x00007fff66079250,  free space=1008k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [libvclplug_gtklo.so+0x525ad]  GtkSalGraphics::getNativeControlRegion(unsigned int, unsigned int, Rectangle const&, unsigned int, ImplControlValue const&, rtl::OUString const&, Rectangle&, Rectangle&)+0xa5d
+
+
+---------------  P R O C E S S  ---------------
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap
+ PSYoungGen      total 36608K, used 9344K [0x00000007d7200000, 0x00000007d9ad0000, 0x0000000800000000)
+  eden space 31424K, 28% used [0x00000007d7200000,0x00000007d7a98090,0x00000007d90b0000)
+  from space 5184K, 10% used [0x00000007d90b0000,0x00000007d9138000,0x00000007d95c0000)
+  to   space 5184K, 0% used [0x00000007d95c0000,0x00000007d95c0000,0x00000007d9ad0000)
+ ParOldGen       total 83712K, used 8K [0x0000000785600000, 0x000000078a7c0000, 0x00000007d7200000)
+  object space 83712K, 0% used [0x0000000785600000,0x0000000785602000,0x000000078a7c0000)
+ PSPermGen       total 21248K, used 3825K [0x000000077b000000, 0x000000077c4c0000, 0x0000000785600000)
+  object space 21248K, 18% used [0x000000077b000000,0x000000077b3bc4d0,0x000000077c4c0000)
+
+Card table byte_map: [0x00007fa553cea000,0x00007fa554113000] byte_map_base: 0x00007fa550112000
+
+Polling page: 0x00007fa5a6161000
+
+Code Cache  [0x00007fa554113000, 0x00007fa554383000, 0x00007fa557113000)
+ total_blobs=211 nmethods=21 adapters=143 free_code_cache=48725Kb largest_free_block=49879488
+
+Compilation events (10 events):
+Event: 1.204 Thread 0x00007fa563ab3000   16             java.io.DataOutputStream::incCount (20 bytes)
+Event: 1.205 Thread 0x00007fa563ab3000 nmethod 16 0x00007fa554179810 code [0x00007fa554179940, 0x00007fa5541799b8]
+Event: 1.205 Thread 0x00007fa561411800   17             java.util.HashMap::indexFor (6 bytes)
+Event: 1.205 Thread 0x00007fa561411800 nmethod 17 0x00007fa554175f50 code [0x00007fa554176080, 0x00007fa5541760b8]
+Event: 1.229 Thread 0x00007fa563ab3000   19             java.lang.String::length (5 bytes)
+Event: 1.230 Thread 0x00007fa563ab3000 nmethod 19 0x00007fa554179550 code [0x00007fa554179680, 0x00007fa5541796d8]
+Event: 1.230 Thread 0x00007fa561411800   20             java.util.HashMap::hash (23 bytes)
+Event: 1.230 Thread 0x00007fa563ab3000   21             java.util.HashMap::get (79 bytes)
+Event: 1.230 Thread 0x00007fa561411800 nmethod 20 0x00007fa55417a990 code [0x00007fa55417aac0, 0x00007fa55417ab18]
+Event: 1.232 Thread 0x00007fa563ab3000 nmethod 21 0x00007fa55417a510 code [0x00007fa55417a660, 0x00007fa55417a818]
+
+GC Heap History (2 events):
+Event: 3707988.117 GC heap before
+{Heap before GC invocations=1 (full 0):
+ PSYoungGen      total 36608K, used 31424K [0x00000007d7200000, 0x00000007d9ad0000, 0x0000000800000000)
+  eden space 31424K, 100% used [0x00000007d7200000,0x00000007d90b0000,0x00000007d90b0000)
+  from space 5184K, 0% used [0x00000007d95c0000,0x00000007d95c0000,0x00000007d9ad0000)
+  to   space 5184K, 0% used [0x00000007d90b0000,0x00000007d90b0000,0x00000007d95c0000)
+ ParOldGen       total 83712K, used 0K [0x0000000785600000, 0x000000078a7c0000, 0x00000007d7200000)
+  object space 83712K, 0% used [0x0000000785600000,0x0000000785600000,0x000000078a7c0000)
+ PSPermGen       total 21248K, used 3779K [0x000000077b000000, 0x000000077c4c0000, 0x0000000785600000)
+  object space 21248K, 17% used [0x000000077b000000,0x000000077b3b0c38,0x000000077c4c0000)
+Event: 3707988.183 GC heap after
+Heap after GC invocations=1 (full 0):
+ PSYoungGen      total 36608K, used 544K [0x00000007d7200000, 0x00000007d9ad0000, 0x0000000800000000)
+  eden space 31424K, 0% used [0x00000007d7200000,0x00000007d7200000,0x00000007d90b0000)
+  from space 5184K, 10% used [0x00000007d90b0000,0x00000007d9138000,0x00000007d95c0000)
+  to   space 5184K, 0% used [0x00000007d95c0000,0x00000007d95c0000,0x00000007d9ad0000)
+ ParOldGen       total 83712K, used 8K [0x0000000785600000, 0x000000078a7c0000, 0x00000007d7200000)
+  object space 83712K, 0% used [0x0000000785600000,0x0000000785602000,0x000000078a7c0000)
+ PSPermGen       total 21248K, used 3779K [0x000000077b000000, 0x000000077c4c0000, 0x0000000785600000)
+  object space 21248K, 17% used [0x000000077b000000,0x000000077b3b0c38,0x000000077c4c0000)
+}
+
+Deoptimization events (0 events):
+No events
+
+Internal exceptions (10 events):
+Event: 3707988.205 Thread 0x00007fa56349e000 Threw 0x00000007d7476768 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+Event: 3707988.205 Thread 0x00007fa56349e000 Threw 0x00000007d7476ad0 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+Event: 3707988.205 Thread 0x00007fa56349e000 Threw 0x00000007d7478558 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/classfile/systemDictio
+Event: 3707988.205 Thread 0x00007fa56349e000 Threw 0x00000007d74788d0 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+Event: 3707988.206 Thread 0x00007fa56349e000 Threw 0x00000007d7479eb8 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+Event: 3707988.206 Thread 0x00007fa56349e000 Threw 0x00000007d747a230 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+Event: 3707988.206 Thread 0x00007fa56349e000 Threw 0x00000007d747c6b0 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/classfile/systemDictio
+Event: 3707988.206 Thread 0x00007fa56349e000 Threw 0x00000007d747ca30 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+Event: 3707988.208 Thread 0x00007fa56349e000 Threw 0x00000007d747e040 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+Event: 3707988.208 Thread 0x00007fa56349e000 Threw 0x00000007d747e3c0 at /build/openjdk-6-yB9NL0/openjdk-6-6b31-1.13.3/build/openjdk/hotspot/src/share/vm/prims/jvm.cpp:1235
+
+Events (10 events):
+Event: 3972336.405 Thread 0x00007fa585f96800 Thread added: 0x00007fa585f96800
+Event: 3972336.406 Thread 0x00007fa585f96800 Thread exited: 0x00007fa585f96800
+Event: 3972336.408 Thread 0x00007fa585f96800 Thread added: 0x00007fa585f96800
+Event: 3972336.409 Thread 0x00007fa585f96800 Thread exited: 0x00007fa585f96800
+Event: 3972336.410 Thread 0x00007fa585f96800 Thread added: 0x00007fa585f96800
+Event: 3972336.412 Thread 0x00007fa585f96800 Thread exited: 0x00007fa585f96800
+Event: 3972336.413 Thread 0x00007fa585f96800 Thread added: 0x00007fa585f96800
+Event: 3972336.414 Thread 0x00007fa585f96800 Thread exited: 0x00007fa585f96800
+Event: 3972336.416 Thread 0x00007fa585f96800 Thread added: 0x00007fa585f96800
+Event: 3972336.417 Thread 0x00007fa585f96800 Thread exited: 0x00007fa585f96800
+
+
+Dynamic libraries:
+00400000-00401000 r-xp 00000000 08:02 536859                             /opt/libreoffice4.1/program/soffice.bin
+00600000-00601000 rw-p 00000000 08:02 536859                             /opt/libreoffice4.1/program/soffice.bin
+00630000-0ffd0000 rw-p 00000000 00:00 0                                  [heap]
+77b000000-77c4c0000 rw-p 00000000 00:00 0 
+77c4c0000-785600000 rw-p 00000000 00:00 0 
+785600000-78a7c0000 rw-p 00000000 00:00 0 
+78a7c0000-7d7200000 rw-p 00000000 00:00 0 
+7d7200000-7d9ad0000 rw-p 00000000 00:00 0 
+7d9ad0000-800000000 rw-p 00000000 00:00 0 
+7fa52c000000-7fa52f895000 rw-p 00000000 00:00 0 
+7fa52f895000-7fa530000000 ---p 00000000 00:00 0 
+7fa534000000-7fa537f8c000 rw-p 00000000 00:00 0 
+7fa537f8c000-7fa538000000 ---p 00000000 00:00 0 
+7fa53bf70000-7fa53bf80000 rw-p 00000000 00:00 0 
+7fa53bf90000-7fa53bfc0000 rw-p 00000000 00:00 0 
+7fa53c000000-7fa53ff9b000 rw-p 00000000 00:00 0 
+7fa53ff9b000-7fa540000000 ---p 00000000 00:00 0 
+7fa543fa8000-7fa543fa9000 ---p 00000000 00:00 0 
+7fa543fa9000-7fa5447a9000 rw-p 00000000 00:00 0 
+7fa544faa000-7fa544fab000 ---p 00000000 00:00 0 
+7fa544fab000-7fa5457ab000 rw-p 00000000 00:00 0 
+7fa545fac000-7fa545fad000 ---p 00000000 00:00 0 
+7fa545fad000-7fa5467ad000 rw-p 00000000 00:00 0 
+7fa5467ad000-7fa5467ae000 ---p 00000000 00:00 0 
+7fa5467ae000-7fa546ffe000 rw-p 00000000 00:00 0 
+7fa548000000-7fa54c000000 rw-p 00000000 00:00 0 
+7fa54c814000-7fa54c8f4000 rw-p 00000000 00:00 0 
+7fa54c8f4000-7fa54c995000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa54c995000-7fa54c9ea000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa54cc27000-7fa54cfeb000 r--s 00000000 08:02 1456322                    /usr/share/fonts/truetype/vlgothic/VL-PGothic-Regular.ttf
+7fa54cfeb000-7fa54d01b000 rw-p 00000000 00:00 0 
+7fa54d02b000-7fa54d04b000 rw-p 00000000 00:00 0 
+7fa54d07b000-7fa54d0db000 rw-p 00000000 00:00 0 
+7fa54d0eb000-7fa54d10b000 rw-p 00000000 00:00 0 
+7fa54d14b000-7fa54d15b000 rw-p 00000000 00:00 0 
+7fa54d16b000-7fa54d1eb000 rw-p 00000000 00:00 0 
+7fa54d1eb000-7fa54d28c000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa54d28c000-7fa54d32d000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa54d32d000-7fa54d337000 r-xp 00000000 08:02 535978                     /opt/libreoffice4.1/program/libsysshlo.so
+7fa54d337000-7fa54d537000 ---p 0000a000 08:02 535978                     /opt/libreoffice4.1/program/libsysshlo.so
+7fa54d537000-7fa54d538000 rw-p 0000a000 08:02 535978                     /opt/libreoffice4.1/program/libsysshlo.so
+7fa54d538000-7fa54d579000 r-xp 00000000 08:02 535878                     /opt/libreoffice4.1/program/libpdffilterlo.so
+7fa54d579000-7fa54d779000 ---p 00041000 08:02 535878                     /opt/libreoffice4.1/program/libpdffilterlo.so
+7fa54d779000-7fa54d77e000 rw-p 00041000 08:02 535878                     /opt/libreoffice4.1/program/libpdffilterlo.so
+7fa54d77e000-7fa54d799000 r-xp 00000000 08:02 669146                     /opt/libreoffice4.1/ure/lib/libjava_uno.so
+7fa54d799000-7fa54d998000 ---p 0001b000 08:02 669146                     /opt/libreoffice4.1/ure/lib/libjava_uno.so
+7fa54d998000-7fa54d999000 rw-p 0001a000 08:02 669146                     /opt/libreoffice4.1/ure/lib/libjava_uno.so
+7fa54d999000-7fa54d99a000 ---p 00000000 00:00 0 
+7fa54d99a000-7fa54da9a000 rw-p 00000000 00:00 0 
+7fa54da9a000-7fa54da9d000 ---p 00000000 00:00 0 
+7fa54da9d000-7fa54db9b000 rw-p 00000000 00:00 0 
+7fa54db9b000-7fa54db9e000 ---p 00000000 00:00 0 
+7fa54db9e000-7fa54dc9c000 rw-p 00000000 00:00 0 
+7fa54dc9c000-7fa54dc9f000 ---p 00000000 00:00 0 
+7fa54dc9f000-7fa54dd9d000 rw-p 00000000 00:00 0 
+7fa54dd9d000-7fa54dda0000 ---p 00000000 00:00 0 
+7fa54dda0000-7fa54de9e000 rw-p 00000000 00:00 0 
+7fa54de9e000-7fa54dea1000 ---p 00000000 00:00 0 
+7fa54dea1000-7fa54df9f000 rw-p 00000000 00:00 0 
+7fa54df9f000-7fa54dfa2000 ---p 00000000 00:00 0 
+7fa54dfa2000-7fa54e0a0000 rw-p 00000000 00:00 0 
+7fa54e0a0000-7fa54e0a1000 ---p 00000000 00:00 0 
+7fa54e0a1000-7fa54e1a1000 rw-p 00000000 00:00 0 
+7fa54e1a1000-7fa54e338000 r--s 01a14000 08:02 132643                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/rt.jar
+7fa54e338000-7fa553658000 rw-p 00000000 00:00 0 
+7fa553658000-7fa553659000 ---p 00000000 00:00 0 
+7fa553659000-7fa553759000 rw-p 00000000 00:00 0 
+7fa553759000-7fa55375a000 ---p 00000000 00:00 0 
+7fa55375a000-7fa55385a000 rw-p 00000000 00:00 0 
+7fa55385a000-7fa55385b000 ---p 00000000 00:00 0 
+7fa55385b000-7fa55395b000 rw-p 00000000 00:00 0 
+7fa55395b000-7fa55395c000 ---p 00000000 00:00 0 
+7fa55395c000-7fa553a85000 rw-p 00000000 00:00 0 
+7fa553a85000-7fa553cea000 rw-p 00000000 00:00 0 
+7fa553cea000-7fa553cf5000 rw-p 00000000 00:00 0 
+7fa553cf5000-7fa553d3d000 rw-p 00000000 00:00 0 
+7fa553d3d000-7fa553d66000 rw-p 00000000 00:00 0 
+7fa553d66000-7fa553fcb000 rw-p 00000000 00:00 0 
+7fa553fcb000-7fa553fe0000 rw-p 00000000 00:00 0 
+7fa553fe0000-7fa554112000 rw-p 00000000 00:00 0 
+7fa554112000-7fa554113000 rw-p 00000000 00:00 0 
+7fa554113000-7fa554383000 rwxp 00000000 00:00 0 
+7fa554383000-7fa557113000 rw-p 00000000 00:00 0 
+7fa557113000-7fa557141000 r-xp 00000000 08:02 132668                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libjava.so
+7fa557141000-7fa557340000 ---p 0002e000 08:02 132668                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libjava.so
+7fa557340000-7fa557344000 rw-p 0002d000 08:02 132668                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libjava.so
+7fa557344000-7fa557d35000 r-xp 00000000 08:02 132658                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/server/libjvm.so
+7fa557d35000-7fa557f34000 ---p 009f1000 08:02 132658                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/server/libjvm.so
+7fa557f34000-7fa557fd5000 rw-p 009f0000 08:02 132658                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/server/libjvm.so
+7fa557fd5000-7fa558000000 rw-p 00000000 00:00 0 
+7fa558000000-7fa55bec4000 rw-p 00000000 00:00 0 
+7fa55bec4000-7fa55c000000 ---p 00000000 00:00 0 
+7fa55c00d000-7fa55c04d000 rw-p 00000000 00:00 0 
+7fa55c04d000-7fa55c05c000 r-xp 00000000 08:02 132669                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libverify.so
+7fa55c05c000-7fa55c25b000 ---p 0000f000 08:02 132669                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libverify.so
+7fa55c25b000-7fa55c25d000 rw-p 0000e000 08:02 132669                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libverify.so
+7fa55c262000-7fa55c282000 rw-p 00000000 00:00 0 
+7fa55c282000-7fa55c2d7000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa55c2d7000-7fa55c32c000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa55c32c000-7fa55c37c000 rw-p 00000000 00:00 0 
+7fa55c37c000-7fa55c624000 r-xp 00000000 08:02 535951                     /opt/libreoffice4.1/program/libdbalo.so
+7fa55c624000-7fa55c823000 ---p 002a8000 08:02 535951                     /opt/libreoffice4.1/program/libdbalo.so
+7fa55c823000-7fa55c84d000 rw-p 002a7000 08:02 535951                     /opt/libreoffice4.1/program/libdbalo.so
+7fa55c84d000-7fa55c84f000 rw-p 00000000 00:00 0 
+7fa55c84f000-7fa55c85e000 r-xp 00000000 08:02 535918                     /opt/libreoffice4.1/program/libguesslanglo.so
+7fa55c85e000-7fa55ca5d000 ---p 0000f000 08:02 535918                     /opt/libreoffice4.1/program/libguesslanglo.so
+7fa55ca5d000-7fa55ca5e000 rw-p 0000e000 08:02 535918                     /opt/libreoffice4.1/program/libguesslanglo.so
+7fa55ca5e000-7fa55ca8a000 r-xp 00000000 08:02 536140                     /opt/libreoffice4.1/program/libanimcorelo.so
+7fa55ca8a000-7fa55cc89000 ---p 0002c000 08:02 536140                     /opt/libreoffice4.1/program/libanimcorelo.so
+7fa55cc89000-7fa55cc8f000 rw-p 0002b000 08:02 536140                     /opt/libreoffice4.1/program/libanimcorelo.so
+7fa55cc98000-7fa55d208000 rw-p 00000000 00:00 0 
+7fa55d208000-7fa55d2a9000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa55d2a9000-7fa55d2fe000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa55d2fe000-7fa55d30c000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa55d30c000-7fa55d3ad000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa55d3ad000-7fa55d402000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa55d402000-7fa55d410000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa55d410000-7fa55d490000 rw-p 00000000 00:00 0 
+7fa55d490000-7fa55d495000 r-xp 00000000 08:02 1319525                    /usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders/libpixbufloader-png.so
+7fa55d495000-7fa55d694000 ---p 00005000 08:02 1319525                    /usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders/libpixbufloader-png.so
+7fa55d694000-7fa55d695000 r--p 00004000 08:02 1319525                    /usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders/libpixbufloader-png.so
+7fa55d695000-7fa55d696000 rw-p 00005000 08:02 1319525                    /usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders/libpixbufloader-png.so
+7fa55d69b000-7fa55d6a2000 r-xp 00000000 08:02 132662                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libzip.so
+7fa55d6a2000-7fa55d8a1000 ---p 00007000 08:02 132662                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libzip.so
+7fa55d8a1000-7fa55d8a2000 rw-p 00006000 08:02 132662                     /usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/libzip.so
+7fa55d8cd000-7fa55d8dd000 rw-p 00000000 00:00 0 
+7fa55d8ed000-7fa55d8fd000 rw-p 00000000 00:00 0 
+7fa55d8fd000-7fa55d99e000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa55d99e000-7fa55d9f3000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa55d9f3000-7fa55da01000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa55da01000-7fa55dc41000 rw-p 00000000 00:00 0 
+7fa55dc41000-7fa55dc88000 r-xp 00000000 08:02 535879                     /opt/libreoffice4.1/program/libxoflo.so
+7fa55dc88000-7fa55de88000 ---p 00047000 08:02 535879                     /opt/libreoffice4.1/program/libxoflo.so
+7fa55de88000-7fa55de97000 rw-p 00047000 08:02 535879                     /opt/libreoffice4.1/program/libxoflo.so
+7fa55de97000-7fa55e11c000 r-xp 00000000 08:02 535891                     /opt/libreoffice4.1/program/libchartcontrollerlo.so
+7fa55e11c000-7fa55e31b000 ---p 00285000 08:02 535891                     /opt/libreoffice4.1/program/libchartcontrollerlo.so
+7fa55e31b000-7fa55e33e000 rw-p 00284000 08:02 535891                     /opt/libreoffice4.1/program/libchartcontrollerlo.so
+7fa55e33e000-7fa55e340000 rw-p 00000000 00:00 0 
+7fa55e340000-7fa55e67d000 r-xp 00000000 08:02 535942                     /opt/libreoffice4.1/program/libchartcorelo.so
+7fa55e67d000-7fa55e87c000 ---p 0033d000 08:02 535942                     /opt/libreoffice4.1/program/libchartcorelo.so
+7fa55e87c000-7fa55e8a2000 rw-p 0033c000 08:02 535942                     /opt/libreoffice4.1/program/libchartcorelo.so
+7fa55e8a2000-7fa55e8a5000 rw-p 00000000 00:00 0 
+7fa55e8a8000-7fa55e8f8000 rw-p 00000000 00:00 0 
+7fa55e8f8000-7fa55e935000 r-xp 00000000 08:02 536022                     /opt/libreoffice4.1/program/libtvhlp1.so
+7fa55e935000-7fa55eb34000 ---p 0003d000 08:02 536022                     /opt/libreoffice4.1/program/libtvhlp1.so
+7fa55eb34000-7fa55eb38000 rw-p 0003c000 08:02 536022                     /opt/libreoffice4.1/program/libtvhlp1.so
+7fa55eb38000-7fa55eb75000 r-xp 00000000 08:02 536030                     /opt/libreoffice4.1/program/libucphier1.so
+7fa55eb75000-7fa55ed74000 ---p 0003d000 08:02 536030                     /opt/libreoffice4.1/program/libucphier1.so
+7fa55ed74000-7fa55ed77000 rw-p 0003c000 08:02 536030                     /opt/libreoffice4.1/program/libucphier1.so
+7fa55ed77000-7fa55ee97000 r-xp 00000000 08:02 536141                     /opt/libreoffice4.1/program/libPresenterScreenlo.so
+7fa55ee97000-7fa55f097000 ---p 00120000 08:02 536141                     /opt/libreoffice4.1/program/libPresenterScreenlo.so
+7fa55f097000-7fa55f0a6000 rw-p 00120000 08:02 536141                     /opt/libreoffice4.1/program/libPresenterScreenlo.so
+7fa55f0a6000-7fa55fdaf000 r-xp 00000000 08:02 536856                     /opt/libreoffice4.1/program/libwpftwriterlo.so
+7fa55fdaf000-7fa55ffae000 ---p 00d09000 08:02 536856                     /opt/libreoffice4.1/program/libwpftwriterlo.so
+7fa55ffae000-7fa55ffff000 rw-p 00d08000 08:02 536856                     /opt/libreoffice4.1/program/libwpftwriterlo.so
+7fa55ffff000-7fa560000000 rw-p 00000000 00:00 0 
+7fa560000000-7fa563fff000 rw-p 00000000 00:00 0 
+7fa563fff000-7fa564000000 ---p 00000000 00:00 0 
+7fa56400c000-7fa56419c000 rw-p 00000000 00:00 0 
+7fa56419c000-7fa5641b8000 r-xp 00000000 08:02 536019                     /opt/libreoffice4.1/program/libhatchwindowfactorylo.so
+7fa5641b8000-7fa5643b8000 ---p 0001c000 08:02 536019                     /opt/libreoffice4.1/program/libhatchwindowfactorylo.so
+7fa5643b8000-7fa5643ba000 rw-p 0001c000 08:02 536019                     /opt/libreoffice4.1/program/libhatchwindowfactorylo.so
+7fa5643ba000-7fa56441e000 r-xp 00000000 08:02 536032                     /opt/libreoffice4.1/program/libembobj.so
+7fa56441e000-7fa56461d000 ---p 00064000 08:02 536032                     /opt/libreoffice4.1/program/libembobj.so
+7fa56461d000-7fa564622000 rw-p 00063000 08:02 536032                     /opt/libreoffice4.1/program/libembobj.so
+7fa564626000-7fa5647b6000 rw-p 00000000 00:00 0 
+7fa5647e6000-7fa564ae6000 rw-p 00000000 00:00 0 
+7fa564ae6000-7fa564aee000 r-xp 00000000 08:02 669144                     /opt/libreoffice4.1/ure/lib/libproxyfaclo.so
+7fa564aee000-7fa564cee000 ---p 00008000 08:02 669144                     /opt/libreoffice4.1/ure/lib/libproxyfaclo.so
+7fa564cee000-7fa564cef000 rw-p 00008000 08:02 669144                     /opt/libreoffice4.1/ure/lib/libproxyfaclo.so
+7fa564cef000-7fa564d3d000 r-xp 00000000 08:02 535972                     /opt/libreoffice4.1/program/libucptdoc1lo.so
+7fa564d3d000-7fa564f3d000 ---p 0004e000 08:02 535972                     /opt/libreoffice4.1/program/libucptdoc1lo.so
+7fa564f3d000-7fa564f41000 rw-p 0004e000 08:02 535972                     /opt/libreoffice4.1/program/libucptdoc1lo.so
+7fa564f41000-7fa564f42000 rw-p 00000000 00:00 0 
+7fa564f42000-7fa5653ca000 r-xp 00000000 08:02 525623                     /opt/libreoffice4.1/program/libscfiltlo.so
+7fa5653ca000-7fa5655c9000 ---p 00488000 08:02 525623                     /opt/libreoffice4.1/program/libscfiltlo.so
+7fa5655c9000-7fa565621000 rw-p 00487000 08:02 525623                     /opt/libreoffice4.1/program/libscfiltlo.so
+7fa565621000-7fa565624000 rw-p 00000000 00:00 0 
+7fa5656a1000-7fa5659c8000 r--s 00000000 08:02 1445340                    /usr/share/fonts/truetype/freefont/FreeSerif.ttf
+7fa5659c8000-7fa565d54000 r-xp 00000000 08:02 536852                     /opt/libreoffice4.1/program/libwriterfilterlo.so
+7fa565d54000-7fa565f54000 ---p 0038c000 08:02 536852                     /opt/libreoffice4.1/program/libwriterfilterlo.so
+7fa565f54000-7fa565f8b000 rw-p 0038c000 08:02 536852                     /opt/libreoffice4.1/program/libwriterfilterlo.so
+7fa565f8b000-7fa565f90000 rw-p 00000000 00:00 0 
+7fa565f92000-7fa565fa2000 rw-p 00000000 00:00 0 
+7fa56626a000-7fa56660e000 r--s 00000000 08:02 1456323                    /usr/share/fonts/truetype/vlgothic/VL-Gothic-Regular.ttf
+7fa5667ae000-7fa5668ce000 rw-p 00000000 00:00 0 
+7fa5668ce000-7fa566977000 r--s 00000000 08:02 798932                     /opt/libreoffice4.1/share/fonts/truetype/Carlito-Bold.ttf
+7fa566bd9000-7fa566c94000 r--s 00000000 08:02 1445342                    /usr/share/fonts/truetype/freefont/FreeSansOblique.ttf
+7fa566c94000-7fa566ec7000 r-xp 00000000 08:02 536851                     /opt/libreoffice4.1/program/libswuilo.so
+7fa566ec7000-7fa5670c6000 ---p 00233000 08:02 536851                     /opt/libreoffice4.1/program/libswuilo.so
+7fa5670c6000-7fa5670f1000 rw-p 00232000 08:02 536851                     /opt/libreoffice4.1/program/libswuilo.so
+7fa5670f1000-7fa5670f3000 rw-p 00000000 00:00 0 
+7fa5670f3000-7fa56710c000 r--s 00000000 08:02 1446611                    /usr/share/fonts/type1/gsfonts/n021003l.pfb
+7fa56713c000-7fa5671a2000 r--s 00000000 08:02 1445334                    /usr/share/fonts/truetype/freefont/FreeSansBold.ttf
+7fa5671a2000-7fa56723e000 r--s 00000000 08:02 798973                     /opt/libreoffice4.1/share/fonts/truetype/Carlito-Regular.ttf
+7fa56723e000-7fa5675bb000 r-xp 00000000 08:02 535910                     /opt/libreoffice4.1/program/libcuilo.so
+7fa5675bb000-7fa5677bb000 ---p 0037d000 08:02 535910                     /opt/libreoffice4.1/program/libcuilo.so
+7fa5677bb000-7fa5677fd000 rw-p 0037d000 08:02 535910                     /opt/libreoffice4.1/program/libcuilo.so
+7fa5677fd000-7fa5677ff000 rw-p 00000000 00:00 0 
+7fa567819000-7fa56781c000 ---p 00000000 00:00 0 
+7fa56781c000-7fa56791a000 rw-p 00000000 00:00 0 
+7fa56791a000-7fa567924000 r-xp 00000000 08:02 535869                     /opt/libreoffice4.1/program/libxmlfdlo.so
+7fa567924000-7fa567b24000 ---p 0000a000 08:02 535869                     /opt/libreoffice4.1/program/libxmlfdlo.so
+7fa567b24000-7fa567b25000 rw-p 0000a000 08:02 535869                     /opt/libreoffice4.1/program/libxmlfdlo.so
+7fa567b25000-7fa567bb7000 r-xp 00000000 08:02 535899                     /opt/libreoffice4.1/program/libsduilo.so
+7fa567bb7000-7fa567db7000 ---p 00092000 08:02 535899                     /opt/libreoffice4.1/program/libsduilo.so
+7fa567db7000-7fa567dc2000 rw-p 00092000 08:02 535899                     /opt/libreoffice4.1/program/libsduilo.so
+7fa567dc2000-7fa567dc3000 rw-p 00000000 00:00 0 
+7fa567dc3000-7fa567dfd000 r-xp 00000000 08:02 536034                     /opt/libreoffice4.1/program/libfastsaxlo.so
+7fa567dfd000-7fa567ffc000 ---p 0003a000 08:02 536034                     /opt/libreoffice4.1/program/libfastsaxlo.so
+7fa567ffc000-7fa568000000 rw-p 00039000 08:02 536034                     /opt/libreoffice4.1/program/libfastsaxlo.so
+7fa568000000-7fa56c000000 rw-p 00000000 00:00 0 
+7fa56c004000-7fa56c014000 rw-p 00000000 00:00 0 
+7fa56c02d000-7fa56c05d000 rw-p 00000000 00:00 0 
+7fa56c073000-7fa56c0f3000 rw-p 00000000 00:00 0 
+7fa56c0f3000-7fa56c14e000 r--s 00000000 08:02 798944                     /opt/libreoffice4.1/share/fonts/truetype/LiberationSerif-Italic.ttf
+7fa56c14e000-7fa56c1de000 rw-p 00000000 00:00 0 
+7fa56c1de000-7fa56c39a000 r-xp 00000000 08:02 535924                     /opt/libreoffice4.1/program/libdbtoolslo.so
+7fa56c39a000-7fa56c599000 ---p 001bc000 08:02 535924                     /opt/libreoffice4.1/program/libdbtoolslo.so
+7fa56c599000-7fa56c5ad000 rw-p 001bb000 08:02 535924                     /opt/libreoffice4.1/program/libdbtoolslo.so
+7fa56c5ad000-7fa56c5ee000 rw-p 00000000 00:00 0 
+7fa56c5f5000-7fa56c60e000 r--s 00000000 08:02 1446674                    /usr/share/fonts/type1/gsfonts/b018012l.pfb
+7fa56c60e000-7fa56c6ce000 rw-p 00000000 00:00 0 
+7fa56c6d7000-7fa56c6f7000 rw-p 00000000 00:00 0 
+7fa56c6f7000-7fa56c74d000 r--s 00000000 08:02 798972                     /opt/libreoffice4.1/share/fonts/truetype/LiberationSans-BoldItalic.ttf
+7fa56c74d000-7fa56c7a4000 r--s 00000000 08:02 798929                     /opt/libreoffice4.1/share/fonts/truetype/LiberationSans-Italic.ttf
+7fa56c7a4000-7fa56c7ba000 r-xp 00000000 08:02 535902                     /opt/libreoffice4.1/program/libevtattlo.so
+7fa56c7ba000-7fa56c9b9000 ---p 00016000 08:02 535902                     /opt/libreoffice4.1/program/libevtattlo.so
+7fa56c9b9000-7fa56c9bb000 rw-p 00015000 08:02 535902                     /opt/libreoffice4.1/program/libevtattlo.so
+7fa56c9bb000-7fa56cc90000 r-xp 00000000 08:02 535925                     /opt/libreoffice4.1/program/libfrmlo.so
+7fa56cc90000-7fa56ce8f000 ---p 002d5000 08:02 535925                     /opt/libreoffice4.1/program/libfrmlo.so
+7fa56ce8f000-7fa56cecd000 rw-p 002d4000 08:02 535925                     /opt/libreoffice4.1/program/libfrmlo.so
+7fa56cecd000-7fa56cecf000 rw-p 00000000 00:00 0 
+7fa56cecf000-7fa56cf00000 r-xp 00000000 08:02 536006                     /opt/libreoffice4.1/program/libucppkg1.so
+7fa56cf00000-7fa56d0ff000 ---p 00031000 08:02 536006                     /opt/libreoffice4.1/program/libucppkg1.so
+7fa56d0ff000-7fa56d101000 rw-p 00030000 08:02 536006                     /opt/libreoffice4.1/program/libucppkg1.so
+7fa56d10b000-7fa56d2eb000 rw-p 00000000 00:00 0 
+7fa56d2eb000-7fa56d2f0000 r-xp 00000000 08:02 921410                     /lib/x86_64-linux-gnu/libnss_dns-2.13.so
+7fa56d2f0000-7fa56d4ef000 ---p 00005000 08:02 921410                     /lib/x86_64-linux-gnu/libnss_dns-2.13.so
+7fa56d4ef000-7fa56d4f0000 r--p 00004000 08:02 921410                     /lib/x86_64-linux-gnu/libnss_dns-2.13.so
+7fa56d4f0000-7fa56d4f1000 rw-p 00005000 08:02 921410                     /lib/x86_64-linux-gnu/libnss_dns-2.13.so
+7fa56d4f1000-7fa56d4f3000 r-xp 00000000 08:02 921368                     /lib/libnss_mdns4_minimal.so.2
+7fa56d4f3000-7fa56d6f2000 ---p 00002000 08:02 921368                     /lib/libnss_mdns4_minimal.so.2
+7fa56d6f2000-7fa56d6f3000 rw-p 00001000 08:02 921368                     /lib/libnss_mdns4_minimal.so.2
+7fa56d6f3000-7fa56d701000 r-xp 00000000 08:02 535986                     /opt/libreoffice4.1/program/libi18nsearchlo.so
+7fa56d701000-7fa56d901000 ---p 0000e000 08:02 535986                     /opt/libreoffice4.1/program/libi18nsearchlo.so
+7fa56d901000-7fa56d902000 rw-p 0000e000 08:02 535986                     /opt/libreoffice4.1/program/libi18nsearchlo.so
+7fa56d902000-7fa56d962000 rw-s 00000000 00:04 1605647                    /SYSV00000000 (deleted)
+7fa56d962000-7fa56da07000 r--p 00000000 08:02 1445321                    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Bold.ttf
+7fa56da07000-7fa56fe45000 r--p 00000000 08:02 1585368                    /usr/share/icons/hicolor/icon-theme.cache
+7fa56fe45000-7fa575305000 r--p 00000000 08:02 1592833                    /usr/share/icons/gnome/icon-theme.cache
+7fa575305000-7fa575543000 r--p 00000000 08:02 1983598                    /usr/share/icons/Tango/icon-theme.cache
+7fa575543000-7fa575553000 r-xp 00000000 08:02 1330231                    /usr/lib/x86_64-linux-gnu/gio/modules/libgioremote-volume-monitor.so
+7fa575553000-7fa575753000 ---p 00010000 08:02 1330231                    /usr/lib/x86_64-linux-gnu/gio/modules/libgioremote-volume-monitor.so
+7fa575753000-7fa575754000 r--p 00010000 08:02 1330231                    /usr/lib/x86_64-linux-gnu/gio/modules/libgioremote-volume-monitor.so
+7fa575754000-7fa575755000 rw-p 00011000 08:02 1330231                    /usr/lib/x86_64-linux-gnu/gio/modules/libgioremote-volume-monitor.so
+7fa575755000-7fa57575c000 r-xp 00000000 08:02 536027                     /opt/libreoffice4.1/program/libfpickerlo.so
+7fa57575c000-7fa57595c000 ---p 00007000 08:02 536027                     /opt/libreoffice4.1/program/libfpickerlo.so
+7fa57595c000-7fa57595d000 rw-p 00007000 08:02 536027                     /opt/libreoffice4.1/program/libfpickerlo.so
+7fa57595d000-7fa575add000 rw-p 00000000 00:00 0 
+7fa575add000-7fa575b00000 r-xp 00000000 08:02 535890                     /opt/libreoffice4.1/program/libscnlo.so
+7fa575b00000-7fa575cff000 ---p 00023000 08:02 535890                     /opt/libreoffice4.1/program/libscnlo.so
+7fa575cff000-7fa575d02000 rw-p 00022000 08:02 535890                     /opt/libreoffice4.1/program/libscnlo.so
+7fa575d02000-7fa575d72000 rw-p 00000000 00:00 0 
+7fa575d7f000-7fa575e1f000 rw-p 00000000 00:00 0 
+7fa575e29000-7fa575e39000 rw-p 00000000 00:00 0 
+7fa575e39000-7fa575e47000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa575e47000-7fa575e55000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa575e55000-7fa575e65000 rw-p 00000000 00:00 0 
+7fa575e67000-7fa575e75000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa575e75000-7fa575ed5000 rw-p 00000000 00:00 0 
+7fa575ed5000-7fa575ef6000 r--s 00000000 08:02 798963                     /opt/libreoffice4.1/share/fonts/truetype/opens___.ttf
+7fa575ef6000-7fa575fc0000 r-xp 00000000 08:02 525625                     /opt/libreoffice4.1/program/libscuilo.so
+7fa575fc0000-7fa5761c0000 ---p 000ca000 08:02 525625                     /opt/libreoffice4.1/program/libscuilo.so
+7fa5761c0000-7fa5761d7000 rw-p 000ca000 08:02 525625                     /opt/libreoffice4.1/program/libscuilo.so
+7fa5761d7000-7fa5761d8000 rw-p 00000000 00:00 0 
+7fa5761d8000-7fa576352000 r-xp 00000000 08:02 669129                     /opt/libreoffice4.1/ure/lib/libsal_textenclo.so
+7fa576352000-7fa576551000 ---p 0017a000 08:02 669129                     /opt/libreoffice4.1/ure/lib/libsal_textenclo.so
+7fa576551000-7fa576573000 rw-p 00179000 08:02 669129                     /opt/libreoffice4.1/ure/lib/libsal_textenclo.so
+7fa576579000-7fa57661a000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa57661a000-7fa576625000 rw-p 00000000 00:00 0 
+7fa576625000-7fa57666d000 rw-p 00000000 00:00 0 
+7fa57666d000-7fa576677000 rw-p 00000000 00:00 0 
+7fa576677000-7fa57672d000 rw-p 00000000 00:00 0 
+7fa57672d000-7fa5767ad000 rw-p 00000000 00:00 0 
+7fa5767ad000-7fa576802000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa576802000-7fa576810000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa576815000-7fa576835000 rw-p 00000000 00:00 0 
+7fa576835000-7fa5768cb000 r--p 00000000 08:02 1446814                    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Oblique.ttf
+7fa5768cb000-7fa5768d0000 r--s 00032000 08:02 795914                     /opt/libreoffice4.1/share/extensions/wiki-publisher/commons-httpclient-3.1.jar
+7fa5768d0000-7fa5768d4000 r--s 0003b000 08:02 795959                     /opt/libreoffice4.1/share/extensions/wiki-publisher/commons-lang-2.4.jar
+7fa5768d4000-7fa5768da000 r--s 00032000 08:02 797144                     /opt/libreoffice4.1/share/extensions/wiki-publisher/commons-codec-1.6.jar
+7fa5768da000-7fa57691a000 r--s 00158000 08:02 794210                     /opt/libreoffice4.1/program/classes/unoil.jar
+7fa57691a000-7fa576921000 r--s 00054000 08:02 1326523                    /usr/lib/jvm/java-6-openjdk-common/jre/lib/resources.jar
+7fa576921000-7fa57692b000 r--s 00034000 08:02 669173                     /opt/libreoffice4.1/ure/share/java/ridl.jar
+7fa57692b000-7fa57692f000 r--s 0003c000 08:02 1326529                    /usr/lib/jvm/java-6-openjdk-common/jre/lib/jsse.jar
+7fa57692f000-7fa576931000 r--s 00000000 08:02 669176                     /opt/libreoffice4.1/ure/share/java/unoloader.jar
+7fa576931000-7fa576933000 r--s 00001000 08:02 1443742                    /usr/lib/jvm/java-6-openjdk-common/jre/lib/ext/dnsns.jar
+7fa576933000-7fa576936000 r--s 00031000 08:02 1443744                    /usr/lib/jvm/java-6-openjdk-common/jre/lib/ext/sunjce_provider.jar
+7fa576936000-7fa576938000 r--s 0000f000 08:02 1443745                    /usr/lib/jvm/java-6-openjdk-common/jre/lib/ext/pulse-java.jar
+7fa576938000-7fa57693b000 r--s 00077000 08:02 1443741                    /usr/lib/jvm/java-6-openjdk-common/jre/lib/ext/localedata.jar
+7fa57693b000-7fa57693f000 r--s 00039000 08:02 1443743                    /usr/lib/jvm/java-6-openjdk-common/jre/lib/ext/sunpkcs11.jar
+7fa57693f000-7fa576940000 r--s 00007000 08:02 1973232                    /usr/share/java/java-atk-wrapper.jar
+7fa576940000-7fa576966000 r-xp 00000000 08:02 669164                     /opt/libreoffice4.1/ure/lib/libjavavmlo.so
+7fa576966000-7fa576b66000 ---p 00026000 08:02 669164                     /opt/libreoffice4.1/ure/lib/libjavavmlo.so
+7fa576b66000-7fa576b68000 rw-p 00026000 08:02 669164                     /opt/libreoffice4.1/ure/lib/libjavavmlo.so
+7fa576b68000-7fa576b73000 r-xp 00000000 08:02 669166                     /opt/libreoffice4.1/ure/lib/libjavaloaderlo.so
+7fa576b73000-7fa576d73000 ---p 0000b000 08:02 669166                     /opt/libreoffice4.1/ure/lib/libjavaloaderlo.so
+7fa576d73000-7fa576d74000 rw-p 0000b000 08:02 669166                     /opt/libreoffice4.1/ure/lib/libjavaloaderlo.so
+7fa576d74000-7fa577237000 r-xp 00000000 08:02 535964                     /opt/libreoffice4.1/program/libooxlo.so
+7fa577237000-7fa577436000 ---p 004c3000 08:02 535964                     /opt/libreoffice4.1/program/libooxlo.so
+7fa577436000-7fa57776b000 rw-p 004c2000 08:02 535964                     /opt/libreoffice4.1/program/libooxlo.so
+7fa57776b000-7fa57776d000 rw-p 00000000 00:00 0 
+7fa57776d000-7fa577e1c000 r-xp 00000000 08:02 535852                     /opt/libreoffice4.1/program/libsdlo.so
+7fa577e1c000-7fa57801c000 ---p 006af000 08:02 535852                     /opt/libreoffice4.1/program/libsdlo.so
+7fa57801c000-7fa5780b4000 rw-p 006af000 08:02 535852                     /opt/libreoffice4.1/program/libsdlo.so
+7fa5780b4000-7fa5780b8000 rw-p 00000000 00:00 0 
+7fa5780b8000-7fa5780c5000 r-xp 00000000 08:02 535906                     /opt/libreoffice4.1/program/libsddlo.so
+7fa5780c5000-7fa5782c5000 ---p 0000d000 08:02 535906                     /opt/libreoffice4.1/program/libsddlo.so
+7fa5782c5000-7fa5782c6000 rw-p 0000d000 08:02 535906                     /opt/libreoffice4.1/program/libsddlo.so
+7fa5782c6000-7fa57830a000 r-xp 00000000 08:02 535877                     /opt/libreoffice4.1/program/libspalo.so
+7fa57830a000-7fa57850a000 ---p 00044000 08:02 535877                     /opt/libreoffice4.1/program/libspalo.so
+7fa57850a000-7fa578510000 rw-p 00044000 08:02 535877                     /opt/libreoffice4.1/program/libspalo.so
+7fa578510000-7fa57857f000 r-xp 00000000 08:02 535880                     /opt/libreoffice4.1/program/libfwllo.so
+7fa57857f000-7fa57877e000 ---p 0006f000 08:02 535880                     /opt/libreoffice4.1/program/libfwllo.so
+7fa57877e000-7fa578785000 rw-p 0006e000 08:02 535880                     /opt/libreoffice4.1/program/libfwllo.so
+7fa578785000-7fa5789da000 r-xp 00000000 08:02 536007                     /opt/libreoffice4.1/program/liblocaledata_others.so
+7fa5789da000-7fa578bda000 ---p 00255000 08:02 536007                     /opt/libreoffice4.1/program/liblocaledata_others.so
+7fa578bda000-7fa578c5a000 rw-p 00255000 08:02 536007                     /opt/libreoffice4.1/program/liblocaledata_others.so
+7fa578c5a000-7fa578e01000 r-xp 00000000 08:02 536023                     /opt/libreoffice4.1/program/liblocaledata_euro.so
+7fa578e01000-7fa579000000 ---p 001a7000 08:02 536023                     /opt/libreoffice4.1/program/liblocaledata_euro.so
+7fa579000000-7fa579059000 rw-p 001a6000 08:02 536023                     /opt/libreoffice4.1/program/liblocaledata_euro.so
+7fa579059000-7fa579091000 r-xp 00000000 08:02 535983                     /opt/libreoffice4.1/program/liblocaledata_es.so
+7fa579091000-7fa579291000 ---p 00038000 08:02 535983                     /opt/libreoffice4.1/program/liblocaledata_es.so
+7fa579291000-7fa57929b000 rw-p 00038000 08:02 535983                     /opt/libreoffice4.1/program/liblocaledata_es.so
+7fa57929b000-7fa5792b2000 r-xp 00000000 08:02 525630                     /opt/libreoffice4.1/program/libpricinglo.so
+7fa5792b2000-7fa5794b1000 ---p 00017000 08:02 525630                     /opt/libreoffice4.1/program/libpricinglo.so
+7fa5794b1000-7fa5794b3000 rw-p 00016000 08:02 525630                     /opt/libreoffice4.1/program/libpricinglo.so
+7fa5794b3000-7fa5794c5000 r-xp 00000000 08:02 525645                     /opt/libreoffice4.1/program/libdatelo.so
+7fa5794c5000-7fa5796c4000 ---p 00012000 08:02 525645                     /opt/libreoffice4.1/program/libdatelo.so
+7fa5796c4000-7fa5796c6000 rw-p 00011000 08:02 525645                     /opt/libreoffice4.1/program/libdatelo.so
+7fa5796c6000-7fa579710000 r-xp 00000000 08:02 525646                     /opt/libreoffice4.1/program/libanalysislo.so
+7fa579710000-7fa579910000 ---p 0004a000 08:02 525646                     /opt/libreoffice4.1/program/libanalysislo.so
+7fa579910000-7fa579913000 rw-p 0004a000 08:02 525646                     /opt/libreoffice4.1/program/libanalysislo.so
+7fa579913000-7fa579943000 r-xp 00000000 08:02 535901                     /opt/libreoffice4.1/program/libforuilo.so
+7fa579943000-7fa579b43000 ---p 00030000 08:02 535901                     /opt/libreoffice4.1/program/libforuilo.so
+7fa579b43000-7fa579b47000 rw-p 00030000 08:02 535901                     /opt/libreoffice4.1/program/libforuilo.so
+7fa579b47000-7fa57a6b2000 r-xp 00000000 08:02 525622                     /opt/libreoffice4.1/program/libsclo.so
+7fa57a6b2000-7fa57a8b1000 ---p 00b6b000 08:02 525622                     /opt/libreoffice4.1/program/libsclo.so
+7fa57a8b1000-7fa57a95d000 rw-p 00b6a000 08:02 525622                     /opt/libreoffice4.1/program/libsclo.so
+7fa57a95d000-7fa57a969000 rw-p 00000000 00:00 0 
+7fa57a969000-7fa57a9bf000 r--s 00000000 08:02 798898                     /opt/libreoffice4.1/share/fonts/truetype/LiberationSans-Regular.ttf
+7fa57a9c0000-7fa57a9c8000 rw-s 00000000 08:02 1179696                    /tmp/hsperfdata_aleph/21899
+7fa57a9c8000-7fa57a9e8000 rw-p 00000000 00:00 0 
+7fa57a9f7000-7fa57abc7000 rw-p 00000000 00:00 0 
+7fa57abc7000-7fa57ad36000 r-xp 00000000 08:02 535965                     /opt/libreoffice4.1/program/libneon.so
+7fa57ad36000-7fa57af35000 ---p 0016f000 08:02 535965                     /opt/libreoffice4.1/program/libneon.so
+7fa57af35000-7fa57af5e000 rw-p 0016e000 08:02 535965                     /opt/libreoffice4.1/program/libneon.so
+7fa57af5e000-7fa57af61000 rw-p 00000000 00:00 0 
+7fa57af61000-7fa57afbe000 r-xp 00000000 08:02 535985                     /opt/libreoffice4.1/program/libucpdav1.so
+7fa57afbe000-7fa57b1bd000 ---p 0005d000 08:02 535985                     /opt/libreoffice4.1/program/libucpdav1.so
+7fa57b1bd000-7fa57b1c0000 rw-p 0005c000 08:02 535985                     /opt/libreoffice4.1/program/libucpdav1.so
+7fa57b1c0000-7fa57b1cb000 r-xp 00000000 08:02 535923                     /opt/libreoffice4.1/program/libmcnttype.so
+7fa57b1cb000-7fa57b3cb000 ---p 0000b000 08:02 535923                     /opt/libreoffice4.1/program/libmcnttype.so
+7fa57b3cb000-7fa57b3cc000 rw-p 0000b000 08:02 535923                     /opt/libreoffice4.1/program/libmcnttype.so
+7fa57b3cc000-7fa57b59c000 rw-p 00000000 00:00 0 
+7fa57b59c000-7fa57b5f9000 r-xp 00000000 08:02 536008                     /opt/libreoffice4.1/program/libucpchelp1.so
+7fa57b5f9000-7fa57b7f8000 ---p 0005d000 08:02 536008                     /opt/libreoffice4.1/program/libucpchelp1.so
+7fa57b7f8000-7fa57b7fc000 rw-p 0005c000 08:02 536008                     /opt/libreoffice4.1/program/libucpchelp1.so
+7fa57b7fc000-7fa57b804000 r-xp 00000000 08:02 535843                     /opt/libreoffice4.1/program/libucpexpand1lo.so
+7fa57b804000-7fa57ba04000 ---p 00008000 08:02 535843                     /opt/libreoffice4.1/program/libucpexpand1lo.so
+7fa57ba04000-7fa57ba05000 rw-p 00008000 08:02 535843                     /opt/libreoffice4.1/program/libucpexpand1lo.so
+7fa57ba05000-7fa57bad5000 rw-p 00000000 00:00 0 
+7fa57bad5000-7fa57bb2f000 r--s 00000000 08:02 798966                     /opt/libreoffice4.1/share/fonts/truetype/LiberationSerif-Bold.ttf
+7fa57bb2f000-7fa57bb4f000 rw-p 00000000 00:00 0 
+7fa57bb74000-7fa57bc0a000 r--s 00000000 08:02 1446814                    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Oblique.ttf
+7fa57bc0a000-7fa57bde4000 r-xp 00000000 08:02 535979                     /opt/libreoffice4.1/program/libclucene.so
+7fa57bde4000-7fa57bfe3000 ---p 001da000 08:02 535979                     /opt/libreoffice4.1/program/libclucene.so
+7fa57bfe3000-7fa57c010000 rw-p 001d9000 08:02 535979                     /opt/libreoffice4.1/program/libclucene.so
+7fa57c010000-7fa57c051000 r-xp 00000000 08:02 535919                     /opt/libreoffice4.1/program/libhelplinkerlo.so
+7fa57c051000-7fa57c251000 ---p 00041000 08:02 535919                     /opt/libreoffice4.1/program/libhelplinkerlo.so
+7fa57c251000-7fa57c254000 rw-p 00041000 08:02 535919                     /opt/libreoffice4.1/program/libhelplinkerlo.so
+7fa57c254000-7fa57c33c000 r-xp 00000000 08:02 535912                     /opt/libreoffice4.1/program/libdeployment.so
+7fa57c33c000-7fa57c53b000 ---p 000e8000 08:02 535912                     /opt/libreoffice4.1/program/libdeployment.so
+7fa57c53b000-7fa57c548000 rw-p 000e7000 08:02 535912                     /opt/libreoffice4.1/program/libdeployment.so
+7fa57c548000-7fa57c549000 rw-p 00000000 00:00 0 
+7fa57c549000-7fa57c55f000 r-xp 00000000 08:02 535954                     /opt/libreoffice4.1/program/liblnthlo.so
+7fa57c55f000-7fa57c75e000 ---p 00016000 08:02 535954                     /opt/libreoffice4.1/program/liblnthlo.so
+7fa57c75e000-7fa57c760000 rw-p 00015000 08:02 535954                     /opt/libreoffice4.1/program/liblnthlo.so
+7fa57c760000-7fa57c776000 r-xp 00000000 08:02 535921                     /opt/libreoffice4.1/program/libhyphenlo.so
+7fa57c776000-7fa57c976000 ---p 00016000 08:02 535921                     /opt/libreoffice4.1/program/libhyphenlo.so
+7fa57c976000-7fa57c978000 rw-p 00016000 08:02 535921                     /opt/libreoffice4.1/program/libhyphenlo.so
+7fa57c978000-7fa57c982000 r-xp 00000000 08:02 536529                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/array.cpython-33m.so
+7fa57c982000-7fa57cb81000 ---p 0000a000 08:02 536529                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/array.cpython-33m.so
+7fa57cb81000-7fa57cb84000 rw-p 00009000 08:02 536529                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/array.cpython-33m.so
+7fa57cb84000-7fa57cc35000 rw-p 00000000 00:00 0 
+7fa57cc35000-7fa57cc65000 rw-p 00000000 00:00 0 
+7fa57cc65000-7fa57cc74000 r-xp 00000000 08:02 536564                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_socket.cpython-33m.so
+7fa57cc74000-7fa57ce74000 ---p 0000f000 08:02 536564                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_socket.cpython-33m.so
+7fa57ce74000-7fa57ce79000 rw-p 0000f000 08:02 536564                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_socket.cpython-33m.so
+7fa57ce79000-7fa57ce86000 r-xp 00000000 08:02 669126                     /opt/libreoffice4.1/ure/lib/libinvocadaptlo.so
+7fa57ce86000-7fa57d085000 ---p 0000d000 08:02 669126                     /opt/libreoffice4.1/ure/lib/libinvocadaptlo.so
+7fa57d085000-7fa57d086000 rw-p 0000c000 08:02 669126                     /opt/libreoffice4.1/ure/lib/libinvocadaptlo.so
+7fa57d086000-7fa57d0b2000 r-xp 00000000 08:02 669152                     /opt/libreoffice4.1/ure/lib/libintrospectionlo.so
+7fa57d0b2000-7fa57d2b2000 ---p 0002c000 08:02 669152                     /opt/libreoffice4.1/ure/lib/libintrospectionlo.so
+7fa57d2b2000-7fa57d2b4000 rw-p 0002c000 08:02 669152                     /opt/libreoffice4.1/ure/lib/libintrospectionlo.so
+7fa57d2b4000-7fa57d2ce000 r-xp 00000000 08:02 669134                     /opt/libreoffice4.1/ure/lib/libinvocationlo.so
+7fa57d2ce000-7fa57d4ce000 ---p 0001a000 08:02 669134                     /opt/libreoffice4.1/ure/lib/libinvocationlo.so
+7fa57d4ce000-7fa57d4d0000 rw-p 0001a000 08:02 669134                     /opt/libreoffice4.1/ure/lib/libinvocationlo.so
+7fa57d4d0000-7fa57d4d2000 r-xp 00000000 08:02 536547                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_heapq.cpython-33m.so
+7fa57d4d2000-7fa57d6d2000 ---p 00002000 08:02 536547                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_heapq.cpython-33m.so
+7fa57d6d2000-7fa57d6d4000 rw-p 00002000 08:02 536547                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_heapq.cpython-33m.so
+7fa57d6d4000-7fa57d6d6000 r-xp 00000000 08:02 536534                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_bisect.cpython-33m.so
+7fa57d6d6000-7fa57d8d5000 ---p 00002000 08:02 536534                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_bisect.cpython-33m.so
+7fa57d8d5000-7fa57d8d6000 rw-p 00001000 08:02 536534                     /opt/libreoffice4.1/program/python-core-3.3.0/lib/lib-dynload/_bisect.cpython-33m.so
+7fa57d8d6000-7fa57d956000 rw-p 00000000 00:00 0 
+7fa57d95f000-7fa57dabf000 rw-p 00000000 00:00 0 
+7fa57dace000-7fa57db0e000 rw-p 00000000 00:00 0 
+7fa57db17000-7fa57db18000 r-xs 00000000 08:04 6296434                    /home/aleph/.execooo4fqvpt (deleted)
+7fa57db18000-7fa57db19000 rw-s 00000000 08:04 6296434                    /home/aleph/.execooo4fqvpt (deleted)
+7fa57db19000-7fa57db29000 rw-p 00000000 00:00 0 
+7fa57db29000-7fa57db2a000 r-xs 00000000 08:04 6296433                    /home/aleph/.execoooM7gMnF (deleted)
+7fa57db2a000-7fa57db2b000 rw-s 00000000 08:04 6296433                    /home/aleph/.execoooM7gMnF (deleted)
+7fa57db2b000-7fa57db2c000 r-xs 00000000 08:04 6296431                    /home/aleph/.execoooe59LmR (deleted)
+7fa57db2c000-7fa57db2d000 rw-s 00000000 08:04 6296431                    /home/aleph/.execoooe59LmR (deleted)
+7fa57db2d000-7fa57db2e000 r-xs 00000000 08:04 6294303                    /home/aleph/.execoooTztOl3 (deleted)
+7fa57db2e000-7fa57db2f000 rw-s 00000000 08:04 6294303                    /home/aleph/.execoooTztOl3 (deleted)
+7fa57db2f000-7fa57dc3f000 rw-p 00000000 00:00 0 
+7fa57dc3f000-7fa57dc74000 r-xp 00000000 08:02 536839                     /opt/libreoffice4.1/program/libpyuno.so
+7fa57dc74000-7fa57de74000 ---p 00035000 08:02 536839                     /opt/libreoffice4.1/program/libpyuno.so
+7fa57de74000-7fa57de76000 rw-p 00035000 08:02 536839                     /opt/libreoffice4.1/program/libpyuno.so
+7fa57de76000-7fa57e12c000 r-xp 00000000 08:02 536844                     /opt/libreoffice4.1/program/libpython3.3m.so
+7fa57e12c000-7fa57e32b000 ---p 002b6000 08:02 536844                     /opt/libreoffice4.1/program/libpython3.3m.so
+7fa57e32b000-7fa57e3ac000 rw-p 002b5000 08:02 536844                     /opt/libreoffice4.1/program/libpython3.3m.so
+7fa57e3ac000-7fa57e3c8000 rw-p 00000000 00:00 0 
+7fa57e3c8000-7fa57e3cd000 r-xp 00000000 08:02 536164                     /opt/libreoffice4.1/program/libpythonloaderlo.so
+7fa57e3cd000-7fa57e5cd000 ---p 00005000 08:02 536164                     /opt/libreoffice4.1/program/libpythonloaderlo.so
+7fa57e5cd000-7fa57e5ce000 rw-p 00005000 08:02 536164                     /opt/libreoffice4.1/program/libpythonloaderlo.so
+7fa57e5ce000-7fa57e5d2000 rw-p 00000000 00:00 0 
+7fa57e5d2000-7fa57e630000 r-xp 00000000 08:02 536155                     /opt/libreoffice4.1/program/libspelllo.so
+7fa57e630000-7fa57e830000 ---p 0005e000 08:02 536155                     /opt/libreoffice4.1/program/libspelllo.so
+7fa57e830000-7fa57e836000 rw-p 0005e000 08:02 536155                     /opt/libreoffice4.1/program/libspelllo.so
+7fa57e87e000-7fa57e89c000 r--s 00000000 08:02 798927                     /opt/libreoffice4.1/share/fonts/truetype/SourceSansPro-Regular.ttf
+7fa57e89c000-7fa57e8ac000 r-xp 00000000 08:02 535861                     /opt/libreoffice4.1/program/libprotocolhandlerlo.so
+7fa57e8ac000-7fa57eaac000 ---p 00010000 08:02 535861                     /opt/libreoffice4.1/program/libprotocolhandlerlo.so
+7fa57eaac000-7fa57eaad000 rw-p 00010000 08:02 535861                     /opt/libreoffice4.1/program/libprotocolhandlerlo.so
+7fa57eaad000-7fa57ead6000 r-xp 00000000 08:02 535875                     /opt/libreoffice4.1/program/libfsstoragelo.so
+7fa57ead6000-7fa57ecd5000 ---p 00029000 08:02 535875                     /opt/libreoffice4.1/program/libfsstoragelo.so
+7fa57ecd5000-7fa57ecd8000 rw-p 00028000 08:02 535875                     /opt/libreoffice4.1/program/libfsstoragelo.so
+7fa57ecd8000-7fa57ed98000 rw-p 00000000 00:00 0 
+7fa57ed98000-7fa57ef16000 r--s 00000000 08:02 1445344                    /usr/share/fonts/truetype/freefont/FreeSans.ttf
+7fa57ef16000-7fa57ef26000 rw-p 00000000 00:00 0 
+7fa57ef26000-7fa57ef45000 r--s 00000000 08:02 1585366                    /usr/share/mime/mime.cache
+7fa57ef45000-7fa57ef73000 r-xp 00000000 08:02 1326082                    /usr/lib/x86_64-linux-gnu/libbluray.so.1.1.0
+7fa57ef73000-7fa57f173000 ---p 0002e000 08:02 1326082                    /usr/lib/x86_64-linux-gnu/libbluray.so.1.1.0
+7fa57f173000-7fa57f174000 r--p 0002e000 08:02 1326082                    /usr/lib/x86_64-linux-gnu/libbluray.so.1.1.0
+7fa57f174000-7fa57f175000 rw-p 0002f000 08:02 1326082                    /usr/lib/x86_64-linux-gnu/libbluray.so.1.1.0
+7fa57f175000-7fa57f182000 r-xp 00000000 08:02 917832                     /lib/x86_64-linux-gnu/libudev.so.0.13.0
+7fa57f182000-7fa57f382000 ---p 0000d000 08:02 917832                     /lib/x86_64-linux-gnu/libudev.so.0.13.0
+7fa57f382000-7fa57f383000 r--p 0000d000 08:02 917832                     /lib/x86_64-linux-gnu/libudev.so.0.13.0
+7fa57f383000-7fa57f384000 rw-p 0000e000 08:02 917832                     /lib/x86_64-linux-gnu/libudev.so.0.13.0
+7fa57f385000-7fa57f387000 r--s 00015000 08:02 794211                     /opt/libreoffice4.1/program/classes/ScriptFramework.jar
+7fa57f38f000-7fa57f39f000 rw-p 00000000 00:00 0 
+7fa57f39f000-7fa57f3b7000 r-xp 00000000 08:02 1450849                    /usr/lib/x86_64-linux-gnu/gvfs/libgvfscommon.so
+7fa57f3b7000-7fa57f5b6000 ---p 00018000 08:02 1450849                    /usr/lib/x86_64-linux-gnu/gvfs/libgvfscommon.so
+7fa57f5b6000-7fa57f5b7000 r--p 00017000 08:02 1450849                    /usr/lib/x86_64-linux-gnu/gvfs/libgvfscommon.so
+7fa57f5b7000-7fa57f5b8000 rw-p 00018000 08:02 1450849                    /usr/lib/x86_64-linux-gnu/gvfs/libgvfscommon.so
+7fa57f5b8000-7fa57f5e1000 r-xp 00000000 08:02 1330230                    /usr/lib/x86_64-linux-gnu/gio/modules/libgvfsdbus.so
+7fa57f5e1000-7fa57f7e1000 ---p 00029000 08:02 1330230                    /usr/lib/x86_64-linux-gnu/gio/modules/libgvfsdbus.so
+7fa57f7e1000-7fa57f7e2000 r--p 00029000 08:02 1330230                    /usr/lib/x86_64-linux-gnu/gio/modules/libgvfsdbus.so
+7fa57f7e2000-7fa57f7e3000 rw-p 0002a000 08:02 1330230                    /usr/lib/x86_64-linux-gnu/gio/modules/libgvfsdbus.so
+7fa57f7e3000-7fa57f7f7000 r-xp 00000000 08:02 535896                     /opt/libreoffice4.1/program/libfileacc.so
+7fa57f7f7000-7fa57f9f6000 ---p 00014000 08:02 535896                     /opt/libreoffice4.1/program/libfileacc.so
+7fa57f9f6000-7fa57f9f8000 rw-p 00013000 08:02 535896                     /opt/libreoffice4.1/program/libfileacc.so
+7fa57f9f8000-7fa57fa54000 r-xp 00000000 08:02 535981                     /opt/libreoffice4.1/program/libxmlsecurity.so
+7fa57fa54000-7fa57fc54000 ---p 0005c000 08:02 535981                     /opt/libreoffice4.1/program/libxmlsecurity.so
+7fa57fc54000-7fa57fc5b000 rw-p 0005c000 08:02 535981                     /opt/libreoffice4.1/program/libxmlsecurity.so
+7fa57fc5b000-7fa57fd8b000 rw-p 00000000 00:00 0 
+7fa57fd8b000-7fa57fdea000 r--s 00000000 08:02 798897                     /opt/libreoffice4.1/share/fonts/truetype/LiberationSerif-Regular.ttf
+7fa57fdea000-7fa57feaa000 rw-p 00000000 00:00 0 
+7fa57feaa000-7fa57feca000 rw-p 00000000 00:00 0 
+7fa57fed0000-7fa57ff40000 rw-p 00000000 00:00 0 
+7fa57ff41000-7fa57ff70000 r--s 00000000 08:02 1451177                    /usr/share/fonts/truetype/droid/DroidSans.ttf
+7fa57ff70000-7fa580050000 rw-p 00000000 00:00 0 
+7fa580050000-7fa580075000 r-xp 00000000 08:02 535909                     /opt/libreoffice4.1/program/libforlo.so
+7fa580075000-7fa580274000 ---p 00025000 08:02 535909                     /opt/libreoffice4.1/program/libforlo.so
+7fa580274000-7fa580277000 rw-p 00024000 08:02 535909                     /opt/libreoffice4.1/program/libforlo.so
+7fa580277000-7fa58028a000 r-xp 00000000 08:02 525624                     /opt/libreoffice4.1/program/libscdlo.so
+7fa58028a000-7fa58048a000 ---p 00013000 08:02 525624                     /opt/libreoffice4.1/program/libscdlo.so
+7fa58048a000-7fa58048b000 rw-p 00013000 08:02 525624                     /opt/libreoffice4.1/program/libscdlo.so
+7fa58048b000-7fa5804a8000 r-xp 00000000 08:02 535871                     /opt/libreoffice4.1/program/libreslo.so
+7fa5804a8000-7fa5806a7000 ---p 0001d000 08:02 535871                     /opt/libreoffice4.1/program/libreslo.so
+7fa5806a7000-7fa5806aa000 rw-p 0001c000 08:02 535871                     /opt/libreoffice4.1/program/libreslo.so
+7fa5806aa000-7fa5806c1000 r-xp 00000000 08:02 536152                     /opt/libreoffice4.1/program/libupdatecheckuilo.so
+7fa5806c1000-7fa5808c1000 ---p 00017000 08:02 536152                     /opt/libreoffice4.1/program/libupdatecheckuilo.so
+7fa5808c1000-7fa5808c3000 rw-p 00017000 08:02 536152                     /opt/libreoffice4.1/program/libupdatecheckuilo.so
+7fa5808c3000-7fa5808d8000 r-xp 00000000 08:02 535994                     /opt/libreoffice4.1/program/libupdatefeedlo.so
+7fa5808d8000-7fa580ad8000 ---p 00015000 08:02 535994                     /opt/libreoffice4.1/program/libupdatefeedlo.so
+7fa580ad8000-7fa580ada000 rw-p 00015000 08:02 535994                     /opt/libreoffice4.1/program/libupdatefeedlo.so
+7fa580ada000-7fa580b6a000 rw-p 00000000 00:00 0 
+7fa580b6a000-7fa580b6b000 r-xs 00000000 08:04 6297426                    /home/aleph/.execoooRbgkGU (deleted)
+7fa580b7a000-7fa580b8a000 rw-p 00000000 00:00 0 
+7fa580b8a000-7fa580c28000 r-xp 00000000 08:02 535847                     /opt/libreoffice4.1/program/libunoxmllo.so
+7fa580c28000-7fa580e28000 ---p 0009e000 08:02 535847                     /opt/libreoffice4.1/program/libunoxmllo.so
+7fa580e28000-7fa580e38000 rw-p 0009e000 08:02 535847                     /opt/libreoffice4.1/program/libunoxmllo.so
+7fa580e38000-7fa580e58000 rw-p 00000000 00:00 0 
+7fa580e58000-7fa580ede000 r-xp 00000000 08:02 535996                     /opt/libreoffice4.1/program/librasqal-lo.so.3
+7fa580ede000-7fa5810dd000 ---p 00086000 08:02 535996                     /opt/libreoffice4.1/program/librasqal-lo.so.3
+7fa5810dd000-7fa5810e1000 rw-p 00085000 08:02 535996                     /opt/libreoffice4.1/program/librasqal-lo.so.3
+7fa5810e1000-7fa58111c000 r-xp 00000000 08:02 536024                     /opt/libreoffice4.1/program/libxslt.so.1
+7fa58111c000-7fa58131b000 ---p 0003b000 08:02 536024                     /opt/libreoffice4.1/program/libxslt.so.1
+7fa58131b000-7fa58131d000 rw-p 0003a000 08:02 536024                     /opt/libreoffice4.1/program/libxslt.so.1
+7fa58131d000-7fa581360000 r-xp 00000000 08:02 536004                     /opt/libreoffice4.1/program/librdf-lo.so.0
+7fa581360000-7fa58155f000 ---p 00043000 08:02 536004                     /opt/libreoffice4.1/program/librdf-lo.so.0
+7fa58155f000-7fa581561000 rw-p 00042000 08:02 536004                     /opt/libreoffice4.1/program/librdf-lo.so.0
+7fa581561000-7fa5815ac000 r-xp 00000000 08:02 536035                     /opt/libreoffice4.1/program/libraptor2-lo.so.0
+7fa5815ac000-7fa5817ac000 ---p 0004b000 08:02 536035                     /opt/libreoffice4.1/program/libraptor2-lo.so.0
+7fa5817ac000-7fa5817b1000 rw-p 0004b000 08:02 536035                     /opt/libreoffice4.1/program/libraptor2-lo.so.0
+7fa5817b1000-7fa5817e8000 r-xp 00000000 08:02 535897                     /opt/libreoffice4.1/program/libunordflo.so
+7fa5817e8000-7fa5819e7000 ---p 00037000 08:02 535897                     /opt/libreoffice4.1/program/libunordflo.so
+7fa5819e7000-7fa5819eb000 rw-p 00036000 08:02 535897                     /opt/libreoffice4.1/program/libunordflo.so
+7fa5819eb000-7fa581a0b000 rw-p 00000000 00:00 0 
+7fa581a0b000-7fa581a0c000 rw-s 00000000 08:04 6297426                    /home/aleph/.execoooRbgkGU (deleted)
+7fa581a0c000-7fa581b6c000 rw-p 00000000 00:00 0 
+7fa581b6c000-7fa581b7e000 r-xp 00000000 08:02 1451789                    /usr/lib/x86_64-linux-gnu/pkcs11/gnome-keyring-pkcs11.so
+7fa581b7e000-7fa581d7e000 ---p 00012000 08:02 1451789                    /usr/lib/x86_64-linux-gnu/pkcs11/gnome-keyring-pkcs11.so
+7fa581d7e000-7fa581d80000 rw-p 00012000 08:02 1451789                    /usr/lib/x86_64-linux-gnu/pkcs11/gnome-keyring-pkcs11.so
+7fa581d80000-7fa581d81000 r-xs 00000000 08:04 6297401                    /home/aleph/.execoooJk3odL (deleted)
+7fa581d8b000-7fa581dcb000 rw-p 00000000 00:00 0 
+7fa581de4000-7fa581e3b000 r--s 00000000 08:02 798964                     /opt/libreoffice4.1/share/fonts/truetype/LiberationSans-Bold.ttf
+7fa581e3b000-7fa581ee0000 r--s 00000000 08:02 1445321                    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Bold.ttf
+7fa581ee0000-7fa581ee1000 ---p 00000000 00:00 0 
+7fa581ee1000-7fa5826e1000 rw-p 00000000 00:00 0 
+7fa5826e1000-7fa5826e2000 ---p 00000000 00:00 0 
+7fa5826e2000-7fa582ee2000 rw-p 00000000 00:00 0 
+7fa582ee2000-7fa582ee3000 ---p 00000000 00:00 0 
+7fa582ee3000-7fa5836e3000 rw-p 00000000 00:00 0 
+7fa5836e3000-7fa583737000 r-xp 00000000 08:02 535990                     /opt/libreoffice4.1/program/libssl3.so
+7fa583737000-7fa583937000 ---p 00054000 08:02 535990                     /opt/libreoffice4.1/program/libssl3.so
+7fa583937000-7fa58393a000 rw-p 00054000 08:02 535990                     /opt/libreoffice4.1/program/libssl3.so
+7fa58393a000-7fa583987000 r-xp 00000000 08:02 535993                     /opt/libreoffice4.1/program/libcurl.so.4
+7fa583987000-7fa583b87000 ---p 0004d000 08:02 535993                     /opt/libreoffice4.1/program/libcurl.so.4
+7fa583b87000-7fa583b89000 rw-p 0004d000 08:02 535993                     /opt/libreoffice4.1/program/libcurl.so.4
+7fa583b89000-7fa583bd2000 r-xp 00000000 08:02 536151                     /opt/libreoffice4.1/program/libupdchk.so
+7fa583bd2000-7fa583dd2000 ---p 00049000 08:02 536151                     /opt/libreoffice4.1/program/libupdchk.so
+7fa583dd2000-7fa583dd5000 rw-p 00049000 08:02 536151                     /opt/libreoffice4.1/program/libupdchk.so
+7fa583dd5000-7fa583dfe000 r-xp 00000000 08:02 669133                     /opt/libreoffice4.1/ure/lib/libreflectionlo.so
+7fa583dfe000-7fa583ffd000 ---p 00029000 08:02 669133                     /opt/libreoffice4.1/ure/lib/libreflectionlo.so
+7fa583ffd000-7fa584000000 rw-p 00028000 08:02 669133                     /opt/libreoffice4.1/ure/lib/libreflectionlo.so
+7fa584000000-7fa588000000 rw-p 00000000 00:00 0 
+7fa58800c000-7fa5880bc000 rw-p 00000000 00:00 0 
+7fa5880bc000-7fa588176000 r-xp 00000000 08:02 535889                     /opt/libreoffice4.1/program/libmsfilterlo.so
+7fa588176000-7fa588376000 ---p 000ba000 08:02 535889                     /opt/libreoffice4.1/program/libmsfilterlo.so
+7fa588376000-7fa58837c000 rw-p 000ba000 08:02 535889                     /opt/libreoffice4.1/program/libmsfilterlo.so
+7fa58837c000-7fa58845c000 r-xp 00000000 08:02 525662                     /opt/libreoffice4.1/program/libvbahelperlo.so
+7fa58845c000-7fa58865c000 ---p 000e0000 08:02 525662                     /opt/libreoffice4.1/program/libvbahelperlo.so
+7fa58865c000-7fa58866d000 rw-p 000e0000 08:02 525662                     /opt/libreoffice4.1/program/libvbahelperlo.so
+7fa58866d000-7fa588fba000 r-xp 00000000 08:02 535916                     /opt/libreoffice4.1/program/libsvxcorelo.so
+7fa588fba000-7fa5891ba000 ---p 0094d000 08:02 535916                     /opt/libreoffice4.1/program/libsvxcorelo.so
+7fa5891ba000-7fa58925f000 rw-p 0094d000 08:02 535916                     /opt/libreoffice4.1/program/libsvxcorelo.so
+7fa58925f000-7fa589262000 rw-p 00000000 00:00 0 
+7fa589262000-7fa589603000 r-xp 00000000 08:02 535904                     /opt/libreoffice4.1/program/libsvxlo.so
+7fa589603000-7fa589802000 ---p 003a1000 08:02 535904                     /opt/libreoffice4.1/program/libsvxlo.so
+7fa589802000-7fa589846000 rw-p 003a0000 08:02 535904                     /opt/libreoffice4.1/program/libsvxlo.so
+7fa589846000-7fa589847000 rw-p 00000000 00:00 0 
+7fa589847000-7fa5898eb000 r-xp 00000000 08:02 535956                     /opt/libreoffice4.1/program/liblnglo.so
+7fa5898eb000-7fa589aeb000 ---p 000a4000 08:02 535956                     /opt/libreoffice4.1/program/liblnglo.so
+7fa589aeb000-7fa589af4000 rw-p 000a4000 08:02 535956                     /opt/libreoffice4.1/program/liblnglo.so
+7fa589af4000-7fa589af5000 rw-p 00000000 00:00 0 
+7fa589af5000-7fa589d26000 r-xp 00000000 08:02 530914                     /opt/libreoffice4.1/program/libeditenglo.so
+7fa589d26000-7fa589f25000 ---p 00231000 08:02 530914                     /opt/libreoffice4.1/program/libeditenglo.so
+7fa589f25000-7fa589f41000 rw-p 00230000 08:02 530914                     /opt/libreoffice4.1/program/libeditenglo.so
+7fa589f41000-7fa589f43000 rw-p 00000000 00:00 0 
+7fa589f43000-7fa589f74000 r-xp 00000000 08:02 535949                     /opt/libreoffice4.1/program/libavmedialo.so
+7fa589f74000-7fa58a173000 ---p 00031000 08:02 535949                     /opt/libreoffice4.1/program/libavmedialo.so
+7fa58a173000-7fa58a177000 rw-p 00030000 08:02 535949                     /opt/libreoffice4.1/program/libavmedialo.so
+7fa58a177000-7fa58aeed000 r-xp 00000000 08:02 535844                     /opt/libreoffice4.1/program/libswlo.so
+7fa58aeed000-7fa58b0ed000 ---p 00d76000 08:02 535844                     /opt/libreoffice4.1/program/libswlo.so
+7fa58b0ed000-7fa58b1da000 rw-p 00d76000 08:02 535844                     /opt/libreoffice4.1/program/libswlo.so
+7fa58b1da000-7fa58b1e1000 rw-p 00000000 00:00 0 
+7fa58b1e1000-7fa58b1e2000 ---p 00000000 00:00 0 
+7fa58b1e2000-7fa58b9e2000 rw-p 00000000 00:00 0 
+7fa58b9e2000-7fa58b9e3000 r-xs 00000000 08:04 6294107                    /home/aleph/.execooo3KJ0qP (deleted)
+7fa58b9e3000-7fa58b9e4000 rw-s 00000000 08:04 6294107                    /home/aleph/.execooo3KJ0qP (deleted)
+7fa58b9e4000-7fa58ba04000 rw-p 00000000 00:00 0 
+7fa58ba04000-7fa58ba47000 r-xp 00000000 08:02 536018                     /opt/libreoffice4.1/program/libexpwraplo.so
+7fa58ba47000-7fa58bc46000 ---p 00043000 08:02 536018                     /opt/libreoffice4.1/program/libexpwraplo.so
+7fa58bc46000-7fa58bc4a000 rw-p 00042000 08:02 536018                     /opt/libreoffice4.1/program/libexpwraplo.so
+7fa58bc4a000-7fa58c04c000 r-xp 00000000 08:02 535932                     /opt/libreoffice4.1/program/libxolo.so
+7fa58c04c000-7fa58c24c000 ---p 00402000 08:02 535932                     /opt/libreoffice4.1/program/libxolo.so
+7fa58c24c000-7fa58c288000 rw-p 00402000 08:02 535932                     /opt/libreoffice4.1/program/libxolo.so
+7fa58c288000-7fa58c28a000 rw-p 00000000 00:00 0 
+7fa58c28a000-7fa58c328000 r-xp 00000000 08:02 535944                     /opt/libreoffice4.1/program/libxstor.so
+7fa58c328000-7fa58c527000 ---p 0009e000 08:02 535944                     /opt/libreoffice4.1/program/libxstor.so
+7fa58c527000-7fa58c52c000 rw-p 0009d000 08:02 535944                     /opt/libreoffice4.1/program/libxstor.so
+7fa58c52c000-7fa58c53c000 r-xp 00000000 08:02 536853                     /opt/libreoffice4.1/program/libswdlo.so
+7fa58c53c000-7fa58c73c000 ---p 00010000 08:02 536853                     /opt/libreoffice4.1/program/libswdlo.so
+7fa58c73c000-7fa58c73d000 rw-p 00010000 08:02 536853                     /opt/libreoffice4.1/program/libswdlo.so
+7fa58c73d000-7fa58c77d000 rw-p 00000000 00:00 0 
+7fa58c77d000-7fa58c7d7000 r-xp 00000000 08:02 535911                     /opt/libreoffice4.1/program/libfilterconfiglo.so
+7fa58c7d7000-7fa58c9d6000 ---p 0005a000 08:02 535911                     /opt/libreoffice4.1/program/libfilterconfiglo.so
+7fa58c9d6000-7fa58c9da000 rw-p 00059000 08:02 535911                     /opt/libreoffice4.1/program/libfilterconfiglo.so
+7fa58c9da000-7fa58ca2e000 r-xp 00000000 08:02 535874                     /opt/libreoffice4.1/program/libuuilo.so
+7fa58ca2e000-7fa58cc2d000 ---p 00054000 08:02 535874                     /opt/libreoffice4.1/program/libuuilo.so
+7fa58cc2d000-7fa58cc33000 rw-p 00053000 08:02 535874                     /opt/libreoffice4.1/program/libuuilo.so
+7fa58cc33000-7fa58cc55000 r-xp 00000000 08:02 669139                     /opt/libreoffice4.1/ure/lib/libstocserviceslo.so
+7fa58cc55000-7fa58ce55000 ---p 00022000 08:02 669139                     /opt/libreoffice4.1/ure/lib/libstocserviceslo.so
+7fa58ce55000-7fa58ce58000 rw-p 00022000 08:02 669139                     /opt/libreoffice4.1/ure/lib/libstocserviceslo.so
+7fa58ce58000-7fa58ce59000 ---p 00000000 00:00 0 
+7fa58ce59000-7fa58d659000 rw-p 00000000 00:00 0 
+7fa58d659000-7fa58d709000 r--s 00000000 08:02 1445322                    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans.ttf
+7fa58d709000-7fa58d725000 r--s 00000000 08:04 6295867                    /home/aleph/.fontconfig/41b7a36536bba358267c1b51ac8a6377-le64.cache-3
+7fa58d725000-7fa58d7d5000 r--p 00000000 08:02 1445322                    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans.ttf
+7fa58d7d5000-7fa58d7d7000 r-xp 00000000 08:02 1447980                    /usr/lib/x86_64-linux-gnu/pango/1.6.0/modules/pango-basic-fc.so
+7fa58d7d7000-7fa58d9d6000 ---p 00002000 08:02 1447980                    /usr/lib/x86_64-linux-gnu/pango/1.6.0/modules/pango-basic-fc.so
+7fa58d9d6000-7fa58d9d7000 r--p 00001000 08:02 1447980                    /usr/lib/x86_64-linux-gnu/pango/1.6.0/modules/pango-basic-fc.so
+7fa58d9d7000-7fa58d9d8000 rw-p 00002000 08:02 1447980                    /usr/lib/x86_64-linux-gnu/pango/1.6.0/modules/pango-basic-fc.so
+7fa58d9d8000-7fa58d9d9000 r--s 00000000 08:02 1987717                    /var/cache/fontconfig/c05880de57d1f5e948fdfacc138775d9-le64.cache-3
+7fa58d9d9000-7fa58d9e2000 r--s 00000000 08:02 1987716                    /var/cache/fontconfig/945677eb7aeaf62f1d50efc3fb3ec7d8-le64.cache-3
+7fa58d9e2000-7fa58d9e5000 r--s 00000000 08:02 1987714                    /var/cache/fontconfig/f24b2111ab8703b4e963115a8cf14259-le64.cache-3
+7fa58d9e5000-7fa58d9ea000 r--s 00000000 08:02 1987713                    /var/cache/fontconfig/6eb3985aa4124903f6ff08ba781cd364-le64.cache-3
+7fa58d9ea000-7fa58d9f3000 r--s 00000000 08:02 1987712                    /var/cache/fontconfig/6d41288fd70b0be22e8c3a91e032eec0-le64.cache-3
+7fa58d9f3000-7fa58d9f4000 r--s 00000000 08:02 1987711                    /var/cache/fontconfig/4794a0821666d79190d59a36cb4f44b5-le64.cache-3
+7fa58d9f4000-7fa58d9f7000 r--s 00000000 08:02 1987710                    /var/cache/fontconfig/c57959a16110560c8d0fcea73374aeeb-le64.cache-3
+7fa58d9f7000-7fa58d9fc000 r--s 00000000 08:02 1987709                    /var/cache/fontconfig/3047814df9a2f067bd2d96a2b9c36e5a-le64.cache-3
+7fa58d9fc000-7fa58d9ff000 r--s 00000000 08:02 1987708                    /var/cache/fontconfig/e49e89034d371f0f9de17aab02136486-le64.cache-3
+7fa58d9ff000-7fa58da01000 r--s 00000000 08:02 1987707                    /var/cache/fontconfig/4b14b093aebc79c320de5e86ae1d3314-le64.cache-3
+7fa58da01000-7fa58da12000 r--s 00000000 08:02 1987706                    /var/cache/fontconfig/d52a8644073d54c13679302ca1180695-le64.cache-3
+7fa58da12000-7fa58da19000 r--s 00000000 08:02 1987705                    /var/cache/fontconfig/3f7329c5293ffd510edef78f73874cfd-le64.cache-3
+7fa58da19000-7fa58da23000 r--s 00000000 08:02 1987703                    /var/cache/fontconfig/83bf95040141907cd45bb53cf7c1c148-le64.cache-3
+7fa58da23000-7fa58da24000 r--s 00000000 08:02 1987702                    /var/cache/fontconfig/62f91419b9ebdb6975e7e41ab6412357-le64.cache-3
+7fa58da24000-7fa58da27000 r--s 00000000 08:02 1987690                    /var/cache/fontconfig/e13b20fdb08344e0e664864cc2ede53d-le64.cache-3
+7fa58da27000-7fa58da29000 r--s 00000000 08:02 1987704                    /var/cache/fontconfig/7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-3
+7fa58da29000-7fa58da89000 rw-s 00000000 00:04 1572876                    /SYSV00000000 (deleted)
+7fa58da89000-7fa58db89000 rw-p 00000000 00:00 0 
+7fa58db89000-7fa58dc0f000 r-xp 00000000 08:02 535867                     /opt/libreoffice4.1/program/libpackage2.so
+7fa58dc0f000-7fa58de0f000 ---p 00086000 08:02 535867                     /opt/libreoffice4.1/program/libpackage2.so
+7fa58de0f000-7fa58de15000 rw-p 00086000 08:02 535867                     /opt/libreoffice4.1/program/libpackage2.so
+7fa58de15000-7fa58de53000 r-xp 00000000 08:02 535988                     /opt/libreoffice4.1/program/liblocaledata_en.so
+7fa58de53000-7fa58e052000 ---p 0003e000 08:02 535988                     /opt/libreoffice4.1/program/liblocaledata_en.so
+7fa58e052000-7fa58e05f000 rw-p 0003d000 08:02 535988                     /opt/libreoffice4.1/program/liblocaledata_en.so
+7fa58e05f000-7fa58e25a000 r-xp 00000000 08:02 536037                     /opt/libreoffice4.1/program/libicui18n.so.51.1
+7fa58e25a000-7fa58e45a000 ---p 001fb000 08:02 536037                     /opt/libreoffice4.1/program/libicui18n.so.51.1
+7fa58e45a000-7fa58e468000 rw-p 001fb000 08:02 536037                     /opt/libreoffice4.1/program/libicui18n.so.51.1
+7fa58e468000-7fa58e469000 rw-p 00000000 00:00 0 
+7fa58e469000-7fa58e60e000 r-xp 00000000 08:02 535846                     /opt/libreoffice4.1/program/libi18npoollo.so
+7fa58e60e000-7fa58e80e000 ---p 001a5000 08:02 535846                     /opt/libreoffice4.1/program/libi18npoollo.so
+7fa58e80e000-7fa58e82c000 rw-p 001a5000 08:02 535846                     /opt/libreoffice4.1/program/libi18npoollo.so
+7fa58e82c000-7fa58e82d000 rw-p 00000000 00:00 0 
+7fa58e82d000-7fa58e83a000 r-xp 00000000 08:02 536132                     /opt/libreoffice4.1/program/libgconfbe1lo.so
+7fa58e83a000-7fa58ea3a000 ---p 0000d000 08:02 536132                     /opt/libreoffice4.1/program/libgconfbe1lo.so
+7fa58ea3a000-7fa58ea3c000 rw-p 0000d000 08:02 536132                     /opt/libreoffice4.1/program/libgconfbe1lo.so
+7fa58ea3c000-7fa58ea46000 r-xp 00000000 08:02 535851                     /opt/libreoffice4.1/program/libdesktopbe1lo.so
+7fa58ea46000-7fa58ec46000 ---p 0000a000 08:02 535851                     /opt/libreoffice4.1/program/libdesktopbe1lo.so
+7fa58ec46000-7fa58ec47000 rw-p 0000a000 08:02 535851                     /opt/libreoffice4.1/program/libdesktopbe1lo.so
+7fa58ec47000-7fa58eca8000 r-xp 00000000 08:02 535961                     /opt/libreoffice4.1/program/libucpfile1.so
+7fa58eca8000-7fa58eea7000 ---p 00061000 08:02 535961                     /opt/libreoffice4.1/program/libucpfile1.so
+7fa58eea7000-7fa58eeac000 rw-p 00060000 08:02 535961                     /opt/libreoffice4.1/program/libucpfile1.so
+7fa58eeac000-7fa58f195000 r-xp 00000000 08:02 535886                     /opt/libreoffice4.1/program/libfwklo.so
+7fa58f195000-7fa58f395000 ---p 002e9000 08:02 535886                     /opt/libreoffice4.1/program/libfwklo.so
+7fa58f395000-7fa58f3b4000 rw-p 002e9000 08:02 535886                     /opt/libreoffice4.1/program/libfwklo.so
+7fa58f3b4000-7fa58f3b5000 rw-p 00000000 00:00 0 
+7fa58f3b5000-7fa58f3b7000 r-xp 00000000 08:02 921425                     /lib/x86_64-linux-gnu/libutil-2.13.so
+7fa58f3b7000-7fa58f5b6000 ---p 00002000 08:02 921425                     /lib/x86_64-linux-gnu/libutil-2.13.so
+7fa58f5b6000-7fa58f5b7000 r--p 00001000 08:02 921425                     /lib/x86_64-linux-gnu/libutil-2.13.so
+7fa58f5b7000-7fa58f5b8000 rw-p 00002000 08:02 921425                     /lib/x86_64-linux-gnu/libutil-2.13.so
+7fa58f5b8000-7fa58f5bb000 r-xp 00000000 08:02 1326067                    /usr/lib/x86_64-linux-gnu/libavahi-glib.so.1.0.2
+7fa58f5bb000-7fa58f7ba000 ---p 00003000 08:02 1326067                    /usr/lib/x86_64-linux-gnu/libavahi-glib.so.1.0.2
+7fa58f7ba000-7fa58f7bb000 r--p 00002000 08:02 1326067                    /usr/lib/x86_64-linux-gnu/libavahi-glib.so.1.0.2
+7fa58f7bb000-7fa58f7bc000 rw-p 00003000 08:02 1326067                    /usr/lib/x86_64-linux-gnu/libavahi-glib.so.1.0.2
+7fa58f7bc000-7fa58f81c000 r-xp 00000000 08:02 1334986                    /usr/lib/libORBit-2.so.0.1.0
+7fa58f81c000-7fa58fa1c000 ---p 00060000 08:02 1334986                    /usr/lib/libORBit-2.so.0.1.0
+7fa58fa1c000-7fa58fa2e000 rw-p 00060000 08:02 1334986                    /usr/lib/libORBit-2.so.0.1.0
+7fa58fa2e000-7fa58fa2f000 rw-p 00000000 00:00 0 
+7fa58fa2f000-7fa58fa5e000 r-xp 00000000 08:02 1319644                    /usr/lib/x86_64-linux-gnu/libgconf-2.so.4.1.5
+7fa58fa5e000-7fa58fc5e000 ---p 0002f000 08:02 1319644                    /usr/lib/x86_64-linux-gnu/libgconf-2.so.4.1.5
+7fa58fc5e000-7fa58fc5f000 r--p 0002f000 08:02 1319644                    /usr/lib/x86_64-linux-gnu/libgconf-2.so.4.1.5
+7fa58fc5f000-7fa58fc60000 rw-p 00030000 08:02 1319644                    /usr/lib/x86_64-linux-gnu/libgconf-2.so.4.1.5
+7fa58fc60000-7fa58fcc4000 r-xp 00000000 08:02 1335128                    /usr/lib/libgnomevfs-2.so.0.2400.4
+7fa58fcc4000-7fa58fec3000 ---p 00064000 08:02 1335128                    /usr/lib/libgnomevfs-2.so.0.2400.4
+7fa58fec3000-7fa58fec8000 rw-p 00063000 08:02 1335128                    /usr/lib/libgnomevfs-2.so.0.2400.4
+7fa58fec8000-7fa58fee9000 r-xp 00000000 08:02 536129                     /opt/libreoffice4.1/program/libucpgvfs1lo.so
+7fa58fee9000-7fa5900e9000 ---p 00021000 08:02 536129                     /opt/libreoffice4.1/program/libucpgvfs1lo.so
+7fa5900e9000-7fa5900eb000 rw-p 00021000 08:02 536129                     /opt/libreoffice4.1/program/libucpgvfs1lo.so
+7fa5900eb000-7fa59013c000 r-xp 00000000 08:02 535931                     /opt/libreoffice4.1/program/libucb1.so
+7fa59013c000-7fa59033c000 ---p 00051000 08:02 535931                     /opt/libreoffice4.1/program/libucb1.so
+7fa59033c000-7fa590340000 rw-p 00051000 08:02 535931                     /opt/libreoffice4.1/program/libucb1.so
+7fa590340000-7fa590341000 rw-p 00000000 00:00 0 
+7fa590341000-7fa590347000 r-xp 00000000 08:02 529927                     /opt/libreoffice4.1/program/libspl_unxlo.so
+7fa590347000-7fa590546000 ---p 00006000 08:02 529927                     /opt/libreoffice4.1/program/libspl_unxlo.so
+7fa590546000-7fa590547000 rw-p 00005000 08:02 529927                     /opt/libreoffice4.1/program/libspl_unxlo.so
+7fa590547000-7fa590548000 ---p 00000000 00:00 0 
+7fa590548000-7fa590d48000 rw-p 00000000 00:00 0 
+7fa590d48000-7fa590d49000 ---p 00000000 00:00 0 
+7fa590d49000-7fa591549000 rw-p 00000000 00:00 0 
+7fa591549000-7fa591552000 r-xp 00000000 08:02 535864                     /opt/libreoffice4.1/program/liblocalebe1lo.so
+7fa591552000-7fa591752000 ---p 00009000 08:02 535864                     /opt/libreoffice4.1/program/liblocalebe1lo.so
+7fa591752000-7fa591753000 rw-p 00009000 08:02 535864                     /opt/libreoffice4.1/program/liblocalebe1lo.so
+7fa591753000-7fa5917d3000 rw-p 00000000 00:00 0 
+7fa5917d7000-7fa591827000 rw-p 00000000 00:00 0 
+7fa591827000-7fa591828000 rw-s 00000000 08:04 6297401                    /home/aleph/.execoooJk3odL (deleted)
+7fa591828000-7fa59182a000 r--s 0000e000 08:02 669177                     /opt/libreoffice4.1/ure/share/java/juh.jar
+7fa59182a000-7fa59184a000 rw-p 00000000 00:00 0 
+7fa59184a000-7fa591851000 r--s 00000000 08:02 1345032                    /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7fa591851000-7fa591881000 rw-p 00000000 00:00 0 
+7fa591881000-7fa591882000 r--s 0000c000 08:02 797117                     /opt/libreoffice4.1/share/extensions/wiki-publisher/mediawiki.jar
+7fa591882000-7fa591883000 r-xs 00000000 08:04 6296845                    /home/aleph/.execooonql8RB (deleted)
+7fa591883000-7fa5919a3000 rw-p 00000000 00:00 0 
+7fa5919a3000-7fa5919a6000 r--s 0001b000 08:02 669174                     /opt/libreoffice4.1/ure/share/java/jurt.jar
+7fa5919ad000-7fa591a4d000 rw-p 00000000 00:00 0 
+7fa591a5a000-7fa591ada000 rw-p 00000000 00:00 0 
+7fa591ada000-7fa591adb000 rw-s 00000000 08:04 6296845                    /home/aleph/.execooonql8RB (deleted)
+7fa591adb000-7fa591adc000 r--s 00001000 08:02 669175                     /opt/libreoffice4.1/ure/share/java/java_uno.jar
+7fa591ae0000-7fa591af1000 rw-p 00000000 00:00 0 
+7fa591af1000-7fa591b81000 rw-p 00000000 00:00 0 
+7fa591b81000-7fa591c20000 r-xp 00000000 08:02 535859                     /opt/libreoffice4.1/program/libconfigmgrlo.so
+7fa591c20000-7fa591e1f000 ---p 0009f000 08:02 535859                     /opt/libreoffice4.1/program/libconfigmgrlo.so
+7fa591e1f000-7fa591e25000 rw-p 0009e000 08:02 535859                     /opt/libreoffice4.1/program/libconfigmgrlo.so
+7fa591e25000-7fa591e26000 rw-p 00000000 00:00 0 
+7fa591e26000-7fa591ec7000 r--s 00000000 08:02 530685                     /opt/libreoffice4.1/program/types/offapi.rdb
+7fa591ec7000-7fa591f1c000 r--s 00000000 08:02 525653                     /opt/libreoffice4.1/program/types/oovbaapi.rdb
+7fa591f1c000-7fa591f5c000 rw-p 00000000 00:00 0 
+7fa591f6b000-7fa591f7b000 rw-p 00000000 00:00 0 
+7fa591f7b000-7fa591f89000 r--s 00000000 08:02 669170                     /opt/libreoffice4.1/ure/share/misc/types.rdb
+7fa591f89000-7fa591f98000 r-xp 00000000 08:02 669130                     /opt/libreoffice4.1/ure/lib/libgcc3_uno.so
+7fa591f98000-7fa592197000 ---p 0000f000 08:02 669130                     /opt/libreoffice4.1/ure/lib/libgcc3_uno.so
+7fa592197000-7fa592198000 rw-p 0000e000 08:02 669130                     /opt/libreoffice4.1/ure/lib/libgcc3_uno.so
+7fa592198000-7fa5921a1000 r-xp 00000000 08:02 1583103                    /usr/lib/gtk-2.0/2.10.0/engines/libxfce.so
+7fa5921a1000-7fa5923a1000 ---p 00009000 08:02 1583103                    /usr/lib/gtk-2.0/2.10.0/engines/libxfce.so
+7fa5923a1000-7fa5923a2000 r--p 00009000 08:02 1583103                    /usr/lib/gtk-2.0/2.10.0/engines/libxfce.so
+7fa5923a2000-7fa5923a3000 rw-p 0000a000 08:02 1583103                    /usr/lib/gtk-2.0/2.10.0/engines/libxfce.so
+7fa5923a3000-7fa5923a7000 r-xp 00000000 08:02 917590                     /lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fa5923a7000-7fa5925a6000 ---p 00004000 08:02 917590                     /lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fa5925a6000-7fa5925a7000 r--p 00003000 08:02 917590                     /lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fa5925a7000-7fa5925a8000 rw-p 00004000 08:02 917590                     /lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fa5925a8000-7fa5925ce000 r-xp 00000000 08:02 921242                     /lib/x86_64-linux-gnu/libpng12.so.0.49.0
+7fa5925ce000-7fa5927cd000 ---p 00026000 08:02 921242                     /lib/x86_64-linux-gnu/libpng12.so.0.49.0
+7fa5927cd000-7fa5927ce000 r--p 00025000 08:02 921242                     /lib/x86_64-linux-gnu/libpng12.so.0.49.0
+7fa5927ce000-7fa5927cf000 rw-p 00026000 08:02 921242                     /lib/x86_64-linux-gnu/libpng12.so.0.49.0
+7fa5927cf000-7fa5927d9000 r-xp 00000000 08:02 1319918                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fa5927d9000-7fa5929d8000 ---p 0000a000 08:02 1319918                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fa5929d8000-7fa5929d9000 rw-p 00009000 08:02 1319918                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fa5929d9000-7fa5929e0000 r-xp 00000000 08:02 1319924                    /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fa5929e0000-7fa592be0000 ---p 00007000 08:02 1319924                    /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fa592be0000-7fa592be1000 rw-p 00007000 08:02 1319924                    /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fa592be1000-7fa592bef000 r-xp 00000000 08:02 1319920                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fa592bef000-7fa592def000 ---p 0000e000 08:02 1319920                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fa592def000-7fa592df0000 rw-p 0000e000 08:02 1319920                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fa592df0000-7fa592df2000 r-xp 00000000 08:02 1319922                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fa592df2000-7fa592ff1000 ---p 00002000 08:02 1319922                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fa592ff1000-7fa592ff2000 rw-p 00001000 08:02 1319922                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fa592ff2000-7fa592ffb000 r-xp 00000000 08:02 1319079                    /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7fa592ffb000-7fa5931fa000 ---p 00009000 08:02 1319079                    /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7fa5931fa000-7fa5931fb000 rw-p 00008000 08:02 1319079                    /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7fa5931fb000-7fa593225000 r-xp 00000000 08:02 1319567                    /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.3000.0
+7fa593225000-7fa593424000 ---p 0002a000 08:02 1319567                    /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.3000.0
+7fa593424000-7fa593425000 r--p 00029000 08:02 1319567                    /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.3000.0
+7fa593425000-7fa593426000 rw-p 0002a000 08:02 1319567                    /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.3000.0
+7fa593426000-7fa59342b000 r-xp 00000000 08:02 1319747                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fa59342b000-7fa59362a000 ---p 00005000 08:02 1319747                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fa59362a000-7fa59362b000 r--p 00004000 08:02 1319747                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fa59362b000-7fa59362c000 rw-p 00005000 08:02 1319747                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fa59362c000-7fa59362e000 r-xp 00000000 08:02 1319749                    /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fa59362e000-7fa59382d000 ---p 00002000 08:02 1319749                    /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fa59382d000-7fa59382e000 rw-p 00001000 08:02 1319749                    /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fa59382e000-7fa593830000 r-xp 00000000 08:02 1319745                    /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fa593830000-7fa593a2f000 ---p 00002000 08:02 1319745                    /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fa593a2f000-7fa593a30000 rw-p 00001000 08:02 1319745                    /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fa593a30000-7fa593ab2000 r-xp 00000000 08:02 525657                     /opt/libreoffice4.1/program/libpixman-1.so.0
+7fa593ab2000-7fa593cb2000 ---p 00082000 08:02 525657                     /opt/libreoffice4.1/program/libpixman-1.so.0
+7fa593cb2000-7fa593cb8000 rw-p 00082000 08:02 525657                     /opt/libreoffice4.1/program/libpixman-1.so.0
+7fa593cb8000-7fa593d4e000 r-xp 00000000 08:02 535952                     /opt/libreoffice4.1/program/libvclplug_genlo.so
+7fa593d4e000-7fa593f4d000 ---p 00096000 08:02 535952                     /opt/libreoffice4.1/program/libvclplug_genlo.so
+7fa593f4d000-7fa593f5a000 rw-p 00095000 08:02 535952                     /opt/libreoffice4.1/program/libvclplug_genlo.so
+7fa593f5a000-7fa593f5c000 rw-p 00000000 00:00 0 
+7fa593f5c000-7fa593f73000 r-xp 00000000 08:02 1321096                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7fa593f73000-7fa594172000 ---p 00017000 08:02 1321096                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7fa594172000-7fa594174000 rw-p 00016000 08:02 1321096                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7fa594174000-7fa594177000 rw-p 00000000 00:00 0 
+7fa594177000-7fa59417e000 r-xp 00000000 08:02 1321098                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7fa59417e000-7fa59437d000 ---p 00007000 08:02 1321098                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7fa59437d000-7fa59437e000 rw-p 00006000 08:02 1321098                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7fa59437e000-7fa59438f000 r-xp 00000000 08:02 1319751                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fa59438f000-7fa59458f000 ---p 00011000 08:02 1319751                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fa59458f000-7fa594590000 rw-p 00011000 08:02 1319751                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fa594590000-7fa5945af000 r-xp 00000000 08:02 1319534                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.2600.1
+7fa5945af000-7fa5947ae000 ---p 0001f000 08:02 1319534                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.2600.1
+7fa5947ae000-7fa5947af000 r--p 0001e000 08:02 1319534                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.2600.1
+7fa5947af000-7fa5947b0000 rw-p 0001f000 08:02 1319534                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.2600.1
+7fa5947b0000-7fa5947c0000 r-xp 00000000 08:02 1319533                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf_xlib-2.0.so.0.2600.1
+7fa5947c0000-7fa5949c0000 ---p 00010000 08:02 1319533                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf_xlib-2.0.so.0.2600.1
+7fa5949c0000-7fa5949c1000 r--p 00010000 08:02 1319533                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf_xlib-2.0.so.0.2600.1
+7fa5949c1000-7fa5949c2000 rw-p 00011000 08:02 1319533                    /usr/lib/x86_64-linux-gnu/libgdk_pixbuf_xlib-2.0.so.0.2600.1
+7fa5949c2000-7fa594aae000 r-xp 00000000 08:02 530665                     /opt/libreoffice4.1/program/libcairo.so.2
+7fa594aae000-7fa594cae000 ---p 000ec000 08:02 530665                     /opt/libreoffice4.1/program/libcairo.so.2
+7fa594cae000-7fa594cb0000 rw-p 000ec000 08:02 530665                     /opt/libreoffice4.1/program/libcairo.so.2
+7fa594cb0000-7fa594cb3000 rw-p 00000000 00:00 0 
+7fa594cb3000-7fa594cfd000 r-xp 00000000 08:02 1319561                    /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.3000.0
+7fa594cfd000-7fa594efd000 ---p 0004a000 08:02 1319561                    /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.3000.0
+7fa594efd000-7fa594eff000 r--p 0004a000 08:02 1319561                    /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.3000.0
+7fa594eff000-7fa594f00000 rw-p 0004c000 08:02 1319561                    /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.3000.0
+7fa594f00000-7fa594f0c000 r-xp 00000000 08:02 1319564                    /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.3000.0
+7fa594f0c000-7fa59510b000 ---p 0000c000 08:02 1319564                    /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.3000.0
+7fa59510b000-7fa59510c000 r--p 0000b000 08:02 1319564                    /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.3000.0
+7fa59510c000-7fa59510d000 rw-p 0000c000 08:02 1319564                    /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.3000.0
+7fa59510d000-7fa59512e000 r-xp 00000000 08:02 1319717                    /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.20409.1
+7fa59512e000-7fa59532d000 ---p 00021000 08:02 1319717                    /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.20409.1
+7fa59532d000-7fa59532f000 r--p 00020000 08:02 1319717                    /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.20409.1
+7fa59532f000-7fa595330000 rw-p 00022000 08:02 1319717                    /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.20409.1
+7fa595330000-7fa5953df000 r-xp 00000000 08:02 1321464                    /usr/lib/x86_64-linux-gnu/libgdk-x11-2.0.so.0.2400.10
+7fa5953df000-7fa5955de000 ---p 000af000 08:02 1321464                    /usr/lib/x86_64-linux-gnu/libgdk-x11-2.0.so.0.2400.10
+7fa5955de000-7fa5955e3000 rw-p 000ae000 08:02 1321464                    /usr/lib/x86_64-linux-gnu/libgdk-x11-2.0.so.0.2400.10
+7fa5955e3000-7fa595a15000 r-xp 00000000 08:02 1321444                    /usr/lib/x86_64-linux-gnu/libgtk-x11-2.0.so.0.2400.10
+7fa595a15000-7fa595c15000 ---p 00432000 08:02 1321444                    /usr/lib/x86_64-linux-gnu/libgtk-x11-2.0.so.0.2400.10
+7fa595c15000-7fa595c20000 rw-p 00432000 08:02 1321444                    /usr/lib/x86_64-linux-gnu/libgtk-x11-2.0.so.0.2400.10
+7fa595c20000-7fa595c22000 rw-p 00000000 00:00 0 
+7fa595c22000-7fa595ca6000 r-xp 00000000 08:02 536130                     /opt/libreoffice4.1/program/libvclplug_gtklo.so
+7fa595ca6000-7fa595ea5000 ---p 00084000 08:02 536130                     /opt/libreoffice4.1/program/libvclplug_gtklo.so
+7fa595ea5000-7fa595eaf000 rw-p 00083000 08:02 536130                     /opt/libreoffice4.1/program/libvclplug_gtklo.so
+7fa595eaf000-7fa595eba000 r-xp 00000000 08:02 921420                     /lib/x86_64-linux-gnu/libnss_files-2.13.so
+7fa595eba000-7fa5960b9000 ---p 0000b000 08:02 921420                     /lib/x86_64-linux-gnu/libnss_files-2.13.so
+7fa5960b9000-7fa5960ba000 r--p 0000a000 08:02 921420                     /lib/x86_64-linux-gnu/libnss_files-2.13.so
+7fa5960ba000-7fa5960bb000 rw-p 0000b000 08:02 921420                     /lib/x86_64-linux-gnu/libnss_files-2.13.so
+7fa5960bb000-7fa5960c5000 r-xp 00000000 08:02 921416                     /lib/x86_64-linux-gnu/libnss_nis-2.13.so
+7fa5960c5000-7fa5962c4000 ---p 0000a000 08:02 921416                     /lib/x86_64-linux-gnu/libnss_nis-2.13.so
+7fa5962c4000-7fa5962c5000 r--p 00009000 08:02 921416                     /lib/x86_64-linux-gnu/libnss_nis-2.13.so
+7fa5962c5000-7fa5962c6000 rw-p 0000a000 08:02 921416                     /lib/x86_64-linux-gnu/libnss_nis-2.13.so
+7fa5962c6000-7fa5962db000 r-xp 00000000 08:02 921414                     /lib/x86_64-linux-gnu/libnsl-2.13.so
+7fa5962db000-7fa5964da000 ---p 00015000 08:02 921414                     /lib/x86_64-linux-gnu/libnsl-2.13.so
+7fa5964da000-7fa5964db000 r--p 00014000 08:02 921414                     /lib/x86_64-linux-gnu/libnsl-2.13.so
+7fa5964db000-7fa5964dc000 rw-p 00015000 08:02 921414                     /lib/x86_64-linux-gnu/libnsl-2.13.so
+7fa5964dc000-7fa5964de000 rw-p 00000000 00:00 0 
+7fa5964de000-7fa5964e5000 r-xp 00000000 08:02 921409                     /lib/x86_64-linux-gnu/libnss_compat-2.13.so
+7fa5964e5000-7fa5966e4000 ---p 00007000 08:02 921409                     /lib/x86_64-linux-gnu/libnss_compat-2.13.so
+7fa5966e4000-7fa5966e5000 r--p 00006000 08:02 921409                     /lib/x86_64-linux-gnu/libnss_compat-2.13.so
+7fa5966e5000-7fa5966e6000 rw-p 00007000 08:02 921409                     /lib/x86_64-linux-gnu/libnss_compat-2.13.so
+7fa5966f0000-7fa596721000 rw-p 00000000 00:00 0 
+7fa596721000-7fa596722000 ---p 00000000 00:00 0 
+7fa596722000-7fa596f22000 rw-p 00000000 00:00 0 
+7fa596f22000-7fa596f25000 r-xp 00000000 08:02 917818                     /lib/x86_64-linux-gnu/libgpg-error.so.0.8.0
+7fa596f25000-7fa597124000 ---p 00003000 08:02 917818                     /lib/x86_64-linux-gnu/libgpg-error.so.0.8.0
+7fa597124000-7fa597125000 rw-p 00002000 08:02 917818                     /lib/x86_64-linux-gnu/libgpg-error.so.0.8.0
+7fa597125000-7fa597143000 r-xp 00000000 08:02 917548                     /lib/x86_64-linux-gnu/libselinux.so.1
+7fa597143000-7fa597342000 ---p 0001e000 08:02 917548                     /lib/x86_64-linux-gnu/libselinux.so.1
+7fa597342000-7fa597343000 r--p 0001d000 08:02 917548                     /lib/x86_64-linux-gnu/libselinux.so.1
+7fa597343000-7fa597344000 rw-p 0001e000 08:02 917548                     /lib/x86_64-linux-gnu/libselinux.so.1
+7fa597344000-7fa597345000 rw-p 00000000 00:00 0 
+7fa597345000-7fa597348000 r-xp 00000000 08:02 1318361                    /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.3200.4
+7fa597348000-7fa597547000 ---p 00003000 08:02 1318361                    /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.3200.4
+7fa597547000-7fa597548000 r--p 00002000 08:02 1318361                    /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.3200.4
+7fa597548000-7fa597549000 rw-p 00003000 08:02 1318361                    /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.3200.4
+7fa597549000-7fa59755a000 r-xp 00000000 08:02 1315564                    /usr/lib/x86_64-linux-gnu/libp11-kit.so.0.0.0
+7fa59755a000-7fa597759000 ---p 00011000 08:02 1315564                    /usr/lib/x86_64-linux-gnu/libp11-kit.so.0.0.0
+7fa597759000-7fa59775a000 r--p 00010000 08:02 1315564                    /usr/lib/x86_64-linux-gnu/libp11-kit.so.0.0.0
+7fa59775a000-7fa59775b000 rw-p 00011000 08:02 1315564                    /usr/lib/x86_64-linux-gnu/libp11-kit.so.0.0.0
+7fa59775b000-7fa5977d5000 r-xp 00000000 08:02 917816                     /lib/x86_64-linux-gnu/libgcrypt.so.11.7.0
+7fa5977d5000-7fa5979d5000 ---p 0007a000 08:02 917816                     /lib/x86_64-linux-gnu/libgcrypt.so.11.7.0
+7fa5979d5000-7fa5979d6000 r--p 0007a000 08:02 917816                     /lib/x86_64-linux-gnu/libgcrypt.so.11.7.0
+7fa5979d6000-7fa5979d9000 rw-p 0007b000 08:02 917816                     /lib/x86_64-linux-gnu/libgcrypt.so.11.7.0
+7fa5979d9000-7fa5979e9000 r-xp 00000000 08:02 1315482                    /usr/lib/x86_64-linux-gnu/libtasn1.so.3.1.16
+7fa5979e9000-7fa597be8000 ---p 00010000 08:02 1315482                    /usr/lib/x86_64-linux-gnu/libtasn1.so.3.1.16
+7fa597be8000-7fa597be9000 r--p 0000f000 08:02 1315482                    /usr/lib/x86_64-linux-gnu/libtasn1.so.3.1.16
+7fa597be9000-7fa597bea000 rw-p 00010000 08:02 1315482                    /usr/lib/x86_64-linux-gnu/libtasn1.so.3.1.16
+7fa597bea000-7fa597bfd000 r-xp 00000000 08:02 921405                     /lib/x86_64-linux-gnu/libresolv-2.13.so
+7fa597bfd000-7fa597dfc000 ---p 00013000 08:02 921405                     /lib/x86_64-linux-gnu/libresolv-2.13.so
+7fa597dfc000-7fa597dfd000 r--p 00012000 08:02 921405                     /lib/x86_64-linux-gnu/libresolv-2.13.so
+7fa597dfd000-7fa597dfe000 rw-p 00013000 08:02 921405                     /lib/x86_64-linux-gnu/libresolv-2.13.so
+7fa597dfe000-7fa597e00000 rw-p 00000000 00:00 0 
+7fa597e00000-7fa597e03000 r-xp 00000000 08:02 921222                     /lib/x86_64-linux-gnu/libkeyutils.so.1.4
+7fa597e03000-7fa598002000 ---p 00003000 08:02 921222                     /lib/x86_64-linux-gnu/libkeyutils.so.1.4
+7fa598002000-7fa598003000 r--p 00002000 08:02 921222                     /lib/x86_64-linux-gnu/libkeyutils.so.1.4
+7fa598003000-7fa598004000 rw-p 00003000 08:02 921222                     /lib/x86_64-linux-gnu/libkeyutils.so.1.4
+7fa598004000-7fa59800c000 r-xp 00000000 08:02 1318309                    /usr/lib/x86_64-linux-gnu/libkrb5support.so.0.1
+7fa59800c000-7fa59820b000 ---p 00008000 08:02 1318309                    /usr/lib/x86_64-linux-gnu/libkrb5support.so.0.1
+7fa59820b000-7fa59820c000 r--p 00007000 08:02 1318309                    /usr/lib/x86_64-linux-gnu/libkrb5support.so.0.1
+7fa59820c000-7fa59820d000 rw-p 00008000 08:02 1318309                    /usr/lib/x86_64-linux-gnu/libkrb5support.so.0.1
+7fa59820d000-7fa598210000 r-xp 00000000 08:02 917514                     /lib/x86_64-linux-gnu/libcom_err.so.2.1
+7fa598210000-7fa59840f000 ---p 00003000 08:02 917514                     /lib/x86_64-linux-gnu/libcom_err.so.2.1
+7fa59840f000-7fa598410000 r--p 00002000 08:02 917514                     /lib/x86_64-linux-gnu/libcom_err.so.2.1
+7fa598410000-7fa598411000 rw-p 00003000 08:02 917514                     /lib/x86_64-linux-gnu/libcom_err.so.2.1
+7fa598411000-7fa598437000 r-xp 00000000 08:02 1318315                    /usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1
+7fa598437000-7fa598637000 ---p 00026000 08:02 1318315                    /usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1
+7fa598637000-7fa598638000 r--p 00026000 08:02 1318315                    /usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1
+7fa598638000-7fa598639000 rw-p 00027000 08:02 1318315                    /usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1
+7fa598639000-7fa59863a000 rw-p 00000000 00:00 0 
+7fa59863a000-7fa598703000 r-xp 00000000 08:02 1318317                    /usr/lib/x86_64-linux-gnu/libkrb5.so.3.3
+7fa598703000-7fa598902000 ---p 000c9000 08:02 1318317                    /usr/lib/x86_64-linux-gnu/libkrb5.so.3.3
+7fa598902000-7fa59890c000 r--p 000c8000 08:02 1318317                    /usr/lib/x86_64-linux-gnu/libkrb5.so.3.3
+7fa59890c000-7fa59890e000 rw-p 000d2000 08:02 1318317                    /usr/lib/x86_64-linux-gnu/libkrb5.so.3.3
+7fa59890e000-7fa598913000 r-xp 00000000 08:02 1318581                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fa598913000-7fa598b12000 ---p 00005000 08:02 1318581                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fa598b12000-7fa598b13000 rw-p 00004000 08:02 1318581                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fa598b13000-7fa598b15000 r-xp 00000000 08:02 1318579                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fa598b15000-7fa598d15000 ---p 00002000 08:02 1318579                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fa598d15000-7fa598d16000 rw-p 00002000 08:02 1318579                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fa598d16000-7fa598d19000 r-xp 00000000 08:02 535974                     /opt/libreoffice4.1/program/libplds4.so
+7fa598d19000-7fa598f19000 ---p 00003000 08:02 535974                     /opt/libreoffice4.1/program/libplds4.so
+7fa598f19000-7fa598f1a000 rw-p 00003000 08:02 535974                     /opt/libreoffice4.1/program/libplds4.so
+7fa598f1a000-7fa598f1e000 r-xp 00000000 08:02 536003                     /opt/libreoffice4.1/program/libplc4.so
+7fa598f1e000-7fa59911e000 ---p 00004000 08:02 536003                     /opt/libreoffice4.1/program/libplc4.so
+7fa59911e000-7fa59911f000 rw-p 00004000 08:02 536003                     /opt/libreoffice4.1/program/libplc4.so
+7fa59911f000-7fa599147000 r-xp 00000000 08:02 536036                     /opt/libreoffice4.1/program/libnssutil3.so
+7fa599147000-7fa599347000 ---p 00028000 08:02 536036                     /opt/libreoffice4.1/program/libnssutil3.so
+7fa599347000-7fa59934d000 rw-p 00028000 08:02 536036                     /opt/libreoffice4.1/program/libnssutil3.so
+7fa59934d000-7fa599374000 r-xp 00000000 08:02 917566                     /lib/x86_64-linux-gnu/libexpat.so.1.6.0
+7fa599374000-7fa599574000 ---p 00027000 08:02 917566                     /lib/x86_64-linux-gnu/libexpat.so.1.6.0
+7fa599574000-7fa599576000 r--p 00027000 08:02 917566                     /lib/x86_64-linux-gnu/libexpat.so.1.6.0
+7fa599576000-7fa599577000 rw-p 00029000 08:02 917566                     /lib/x86_64-linux-gnu/libexpat.so.1.6.0
+7fa599577000-7fa5995b3000 r-xp 00000000 08:02 921232                     /lib/x86_64-linux-gnu/libpcre.so.3.13.1
+7fa5995b3000-7fa5997b3000 ---p 0003c000 08:02 921232                     /lib/x86_64-linux-gnu/libpcre.so.3.13.1
+7fa5997b3000-7fa5997b4000 rw-p 0003c000 08:02 921232                     /lib/x86_64-linux-gnu/libpcre.so.3.13.1
+7fa5997b4000-7fa5997c0000 r-xp 00000000 08:02 1318357                    /usr/lib/x86_64-linux-gnu/libffi.so.5.0.10
+7fa5997c0000-7fa5999c0000 ---p 0000c000 08:02 1318357                    /usr/lib/x86_64-linux-gnu/libffi.so.5.0.10
+7fa5999c0000-7fa5999c1000 rw-p 0000c000 08:02 1318357                    /usr/lib/x86_64-linux-gnu/libffi.so.5.0.10
+7fa5999c1000-7fa5999c2000 r-xp 00000000 08:02 1318360                    /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.3200.4
+7fa5999c2000-7fa599bc1000 ---p 00001000 08:02 1318360                    /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.3200.4
+7fa599bc1000-7fa599bc2000 r--p 00000000 08:02 1318360                    /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.3200.4
+7fa599bc2000-7fa599bc3000 rw-p 00001000 08:02 1318360                    /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.3200.4
+7fa599bc3000-7fa599d0f000 r-xp 00000000 08:02 1318364                    /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.3200.4
+7fa599d0f000-7fa599f0e000 ---p 0014c000 08:02 1318364                    /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.3200.4
+7fa599f0e000-7fa599f12000 r--p 0014b000 08:02 1318364                    /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.3200.4
+7fa599f12000-7fa599f14000 rw-p 0014f000 08:02 1318364                    /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.3200.4
+7fa599f14000-7fa599f16000 rw-p 00000000 00:00 0 
+7fa599f16000-7fa599f26000 r-xp 00000000 08:02 1318536                    /usr/lib/x86_64-linux-gnu/libavahi-client.so.3.2.9
+7fa599f26000-7fa59a125000 ---p 00010000 08:02 1318536                    /usr/lib/x86_64-linux-gnu/libavahi-client.so.3.2.9
+7fa59a125000-7fa59a126000 r--p 0000f000 08:02 1318536                    /usr/lib/x86_64-linux-gnu/libavahi-client.so.3.2.9
+7fa59a126000-7fa59a127000 rw-p 00010000 08:02 1318536                    /usr/lib/x86_64-linux-gnu/libavahi-client.so.3.2.9
+7fa59a127000-7fa59a133000 r-xp 00000000 08:02 1318533                    /usr/lib/x86_64-linux-gnu/libavahi-common.so.3.5.3
+7fa59a133000-7fa59a332000 ---p 0000c000 08:02 1318533                    /usr/lib/x86_64-linux-gnu/libavahi-common.so.3.5.3
+7fa59a332000-7fa59a333000 r--p 0000b000 08:02 1318533                    /usr/lib/x86_64-linux-gnu/libavahi-common.so.3.5.3
+7fa59a333000-7fa59a334000 rw-p 0000c000 08:02 1318533                    /usr/lib/x86_64-linux-gnu/libavahi-common.so.3.5.3
+7fa59a334000-7fa59a3ed000 r-xp 00000000 08:02 1311528                    /usr/lib/x86_64-linux-gnu/libgnutls.so.26.22.4
+7fa59a3ed000-7fa59a5ec000 ---p 000b9000 08:02 1311528                    /usr/lib/x86_64-linux-gnu/libgnutls.so.26.22.4
+7fa59a5ec000-7fa59a5f2000 r--p 000b8000 08:02 1311528                    /usr/lib/x86_64-linux-gnu/libgnutls.so.26.22.4
+7fa59a5f2000-7fa59a5f4000 rw-p 000be000 08:02 1311528                    /usr/lib/x86_64-linux-gnu/libgnutls.so.26.22.4
+7fa59a5f4000-7fa59a630000 r-xp 00000000 08:02 1318320                    /usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2.2
+7fa59a630000-7fa59a830000 ---p 0003c000 08:02 1318320                    /usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2.2
+7fa59a830000-7fa59a831000 r--p 0003c000 08:02 1318320                    /usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2.2
+7fa59a831000-7fa59a833000 rw-p 0003d000 08:02 1318320                    /usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2.2
+7fa59a833000-7fa59a852000 r-xp 00000000 08:02 1318583                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fa59a852000-7fa59aa51000 ---p 0001f000 08:02 1318583                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fa59aa51000-7fa59aa52000 r--p 0001e000 08:02 1318583                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fa59aa52000-7fa59aa53000 rw-p 0001f000 08:02 1318583                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fa59aa53000-7fa59aa8a000 r-xp 00000000 08:02 535873                     /opt/libreoffice4.1/program/libfwilo.so
+7fa59aa8a000-7fa59ac8a000 ---p 00037000 08:02 535873                     /opt/libreoffice4.1/program/libfwilo.so
+7fa59ac8a000-7fa59ac8d000 rw-p 00037000 08:02 535873                     /opt/libreoffice4.1/program/libfwilo.so
+7fa59ac8d000-7fa59ace2000 r-xp 00000000 08:02 535868                     /opt/libreoffice4.1/program/libcppcanvaslo.so
+7fa59ace2000-7fa59aee1000 ---p 00055000 08:02 535868                     /opt/libreoffice4.1/program/libcppcanvaslo.so
+7fa59aee1000-7fa59aee7000 rw-p 00054000 08:02 535868                     /opt/libreoffice4.1/program/libcppcanvaslo.so
+7fa59aee7000-7fa59af25000 r-xp 00000000 08:02 535881                     /opt/libreoffice4.1/program/libcanvastoolslo.so
+7fa59af25000-7fa59b124000 ---p 0003e000 08:02 535881                     /opt/libreoffice4.1/program/libcanvastoolslo.so
+7fa59b124000-7fa59b127000 rw-p 0003d000 08:02 535881                     /opt/libreoffice4.1/program/libcanvastoolslo.so
+7fa59b127000-7fa59b144000 r-xp 00000000 08:02 669154                     /opt/libreoffice4.1/ure/lib/libstorelo.so
+7fa59b144000-7fa59b344000 ---p 0001d000 08:02 669154                     /opt/libreoffice4.1/ure/lib/libstorelo.so
+7fa59b344000-7fa59b345000 rw-p 0001d000 08:02 669154                     /opt/libreoffice4.1/ure/lib/libstorelo.so
+7fa59b345000-7fa59c88d000 r--p 00000000 08:02 535987                     /opt/libreoffice4.1/program/libicudata.so.51.1
+7fa59c88d000-7fa59ca8c000 ---p 01548000 08:02 535987                     /opt/libreoffice4.1/program/libicudata.so.51.1
+7fa59ca8c000-7fa59ca8d000 rw-p 01547000 08:02 535987                     /opt/libreoffice4.1/program/libicudata.so.51.1
+7fa59ca8d000-7fa59cadb000 r-xp 00000000 08:02 525655                     /opt/libreoffice4.1/program/liblcms2.so.2
+7fa59cadb000-7fa59ccda000 ---p 0004e000 08:02 525655                     /opt/libreoffice4.1/program/liblcms2.so.2
+7fa59ccda000-7fa59ccdf000 rw-p 0004d000 08:02 525655                     /opt/libreoffice4.1/program/liblcms2.so.2
+7fa59ccdf000-7fa59cce0000 rw-p 00000000 00:00 0 
+7fa59cce0000-7fa59cd37000 r-xp 00000000 08:02 536014                     /opt/libreoffice4.1/program/libicule.so.51.1
+7fa59cd37000-7fa59cf36000 ---p 00057000 08:02 536014                     /opt/libreoffice4.1/program/libicule.so.51.1
+7fa59cf36000-7fa59cf39000 rw-p 00056000 08:02 536014                     /opt/libreoffice4.1/program/libicule.so.51.1
+7fa59cf39000-7fa59cf3f000 r-xp 00000000 08:02 669161                     /opt/libreoffice4.1/ure/lib/libjvmaccesslo.so
+7fa59cf3f000-7fa59d13f000 ---p 00006000 08:02 669161                     /opt/libreoffice4.1/ure/lib/libjvmaccesslo.so
+7fa59d13f000-7fa59d140000 rw-p 00006000 08:02 669161                     /opt/libreoffice4.1/ure/lib/libjvmaccesslo.so
+7fa59d140000-7fa59d175000 r-xp 00000000 08:02 536005                     /opt/libreoffice4.1/program/libsmime3.so
+7fa59d175000-7fa59d374000 ---p 00035000 08:02 536005                     /opt/libreoffice4.1/program/libsmime3.so
+7fa59d374000-7fa59d378000 rw-p 00034000 08:02 536005                     /opt/libreoffice4.1/program/libsmime3.so
+7fa59d378000-7fa59d50f000 r-xp 00000000 08:02 536039                     /opt/libreoffice4.1/program/libnss3.so
+7fa59d50f000-7fa59d70f000 ---p 00197000 08:02 536039                     /opt/libreoffice4.1/program/libnss3.so
+7fa59d70f000-7fa59d716000 rw-p 00197000 08:02 536039                     /opt/libreoffice4.1/program/libnss3.so
+7fa59d716000-7fa59d717000 rw-p 00000000 00:00 0 
+7fa59d717000-7fa59d763000 r-xp 00000000 08:02 536009                     /opt/libreoffice4.1/program/libnspr4.so
+7fa59d763000-7fa59d962000 ---p 0004c000 08:02 536009                     /opt/libreoffice4.1/program/libnspr4.so
+7fa59d962000-7fa59d965000 rw-p 0004b000 08:02 536009                     /opt/libreoffice4.1/program/libnspr4.so
+7fa59d965000-7fa59d967000 rw-p 00000000 00:00 0 
+7fa59d967000-7fa59da00000 r-xp 00000000 08:02 1318561                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.8.1
+7fa59da00000-7fa59dbff000 ---p 00099000 08:02 1318561                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.8.1
+7fa59dbff000-7fa59dc05000 r--p 00098000 08:02 1318561                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.8.1
+7fa59dc05000-7fa59dc06000 rw-p 0009e000 08:02 1318561                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.8.1
+7fa59dc06000-7fa59dc3b000 r-xp 00000000 08:02 1318574                    /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.5.0
+7fa59dc3b000-7fa59de3b000 ---p 00035000 08:02 1318574                    /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.5.0
+7fa59de3b000-7fa59de3c000 r--p 00035000 08:02 1318574                    /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.5.0
+7fa59de3c000-7fa59de3d000 rw-p 00036000 08:02 1318574                    /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.5.0
+7fa59de3d000-7fa59df32000 r-xp 00000000 08:02 921238                     /lib/x86_64-linux-gnu/libglib-2.0.so.0.3200.4
+7fa59df32000-7fa59e132000 ---p 000f5000 08:02 921238                     /lib/x86_64-linux-gnu/libglib-2.0.so.0.3200.4
+7fa59e132000-7fa59e133000 r--p 000f5000 08:02 921238                     /lib/x86_64-linux-gnu/libglib-2.0.so.0.3200.4
+7fa59e133000-7fa59e134000 rw-p 000f6000 08:02 921238                     /lib/x86_64-linux-gnu/libglib-2.0.so.0.3200.4
+7fa59e134000-7fa59e135000 rw-p 00000000 00:00 0 
+7fa59e135000-7fa59e183000 r-xp 00000000 08:02 1318359                    /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.3200.4
+7fa59e183000-7fa59e383000 ---p 0004e000 08:02 1318359                    /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.3200.4
+7fa59e383000-7fa59e384000 r--p 0004e000 08:02 1318359                    /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.3200.4
+7fa59e384000-7fa59e385000 rw-p 0004f000 08:02 1318359                    /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.3200.4
+7fa59e385000-7fa59e3c9000 r-xp 00000000 08:02 921240                     /lib/x86_64-linux-gnu/libdbus-1.so.3.7.2
+7fa59e3c9000-7fa59e5c9000 ---p 00044000 08:02 921240                     /lib/x86_64-linux-gnu/libdbus-1.so.3.7.2
+7fa59e5c9000-7fa59e5ca000 r--p 00044000 08:02 921240                     /lib/x86_64-linux-gnu/libdbus-1.so.3.7.2
+7fa59e5ca000-7fa59e5cb000 rw-p 00045000 08:02 921240                     /lib/x86_64-linux-gnu/libdbus-1.so.3.7.2
+7fa59e5cb000-7fa59e5f1000 r-xp 00000000 08:02 1318968                    /usr/lib/x86_64-linux-gnu/libdbus-glib-1.so.2.2.2
+7fa59e5f1000-7fa59e7f0000 ---p 00026000 08:02 1318968                    /usr/lib/x86_64-linux-gnu/libdbus-glib-1.so.2.2.2
+7fa59e7f0000-7fa59e7f2000 rw-p 00025000 08:02 1318968                    /usr/lib/x86_64-linux-gnu/libdbus-glib-1.so.2.2.2
+7fa59e7f2000-7fa59e845000 r-xp 00000000 08:02 1319063                    /usr/lib/x86_64-linux-gnu/libcups.so.2
+7fa59e845000-7fa59ea44000 ---p 00053000 08:02 1319063                    /usr/lib/x86_64-linux-gnu/libcups.so.2
+7fa59ea44000-7fa59ea49000 r--p 00052000 08:02 1319063                    /usr/lib/x86_64-linux-gnu/libcups.so.2
+7fa59ea49000-7fa59ea4a000 rw-p 00057000 08:02 1319063                    /usr/lib/x86_64-linux-gnu/libcups.so.2
+7fa59ea4a000-7fa59ea60000 r-xp 00000000 08:02 917643                     /lib/x86_64-linux-gnu/libz.so.1.2.7
+7fa59ea60000-7fa59ec5f000 ---p 00016000 08:02 917643                     /lib/x86_64-linux-gnu/libz.so.1.2.7
+7fa59ec5f000-7fa59ec60000 r--p 00015000 08:02 917643                     /lib/x86_64-linux-gnu/libz.so.1.2.7
+7fa59ec60000-7fa59ec61000 rw-p 00016000 08:02 917643                     /lib/x86_64-linux-gnu/libz.so.1.2.7
+7fa59ec61000-7fa59ed96000 r-xp 00000000 08:02 1318588                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fa59ed96000-7fa59ef96000 ---p 00135000 08:02 1318588                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fa59ef96000-7fa59ef9c000 rw-p 00135000 08:02 1318588                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fa59ef9c000-7fa59efb7000 r-xp 00000000 08:02 669135                     /opt/libreoffice4.1/ure/lib/libjvmfwklo.so
+7fa59efb7000-7fa59f1b6000 ---p 0001b000 08:02 669135                     /opt/libreoffice4.1/ure/lib/libjvmfwklo.so
+7fa59f1b6000-7fa59f1b7000 rw-p 0001a000 08:02 669135                     /opt/libreoffice4.1/ure/lib/libjvmfwklo.so
+7fa59f1b7000-7fa59f1ca000 r-xp 00000000 08:02 535898                     /opt/libreoffice4.1/program/libi18nutil.so
+7fa59f1ca000-7fa59f3c9000 ---p 00013000 08:02 535898                     /opt/libreoffice4.1/program/libi18nutil.so
+7fa59f3c9000-7fa59f3cc000 rw-p 00012000 08:02 535898                     /opt/libreoffice4.1/program/libi18nutil.so
+7fa59f3cc000-7fa59f3cf000 rw-p 00000000 00:00 0 
+7fa59f3cf000-7fa59f430000 r-xp 00000000 08:02 535926                     /opt/libreoffice4.1/program/libsotlo.so
+7fa59f430000-7fa59f630000 ---p 00061000 08:02 535926                     /opt/libreoffice4.1/program/libsotlo.so
+7fa59f630000-7fa59f635000 rw-p 00061000 08:02 535926                     /opt/libreoffice4.1/program/libsotlo.so
+7fa59f635000-7fa59f7ec000 r-xp 00000000 08:02 535913                     /opt/libreoffice4.1/program/libsblo.so
+7fa59f7ec000-7fa59f9ec000 ---p 001b7000 08:02 535913                     /opt/libreoffice4.1/program/libsblo.so
+7fa59f9ec000-7fa59fa0f000 rw-p 001b7000 08:02 535913                     /opt/libreoffice4.1/program/libsblo.so
+7fa59fa0f000-7fa59fa10000 rw-p 00000000 00:00 0 
+7fa59fa10000-7fa59fa2f000 r-xp 00000000 08:02 535957                     /opt/libreoffice4.1/program/libsaxlo.so
+7fa59fa2f000-7fa59fc2f000 ---p 0001f000 08:02 535957                     /opt/libreoffice4.1/program/libsaxlo.so
+7fa59fc2f000-7fa59fc30000 rw-p 0001f000 08:02 535957                     /opt/libreoffice4.1/program/libsaxlo.so
+7fa59fc30000-7fa59fcc1000 r-xp 00000000 08:02 535860                     /opt/libreoffice4.1/program/libfwelo.so
+7fa59fcc1000-7fa59fec0000 ---p 00091000 08:02 535860                     /opt/libreoffice4.1/program/libfwelo.so
+7fa59fec0000-7fa59fec7000 rw-p 00090000 08:02 535860                     /opt/libreoffice4.1/program/libfwelo.so
+7fa59fec7000-7fa5a0021000 r-xp 00000000 08:02 535948                     /opt/libreoffice4.1/program/libdrawinglayerlo.so
+7fa5a0021000-7fa5a0221000 ---p 0015a000 08:02 535948                     /opt/libreoffice4.1/program/libdrawinglayerlo.so
+7fa5a0221000-7fa5a0230000 rw-p 0015a000 08:02 535948                     /opt/libreoffice4.1/program/libdrawinglayerlo.so
+7fa5a0230000-7fa5a02d5000 r-xp 00000000 08:02 535950                     /opt/libreoffice4.1/program/libbasegfxlo.so
+7fa5a02d5000-7fa5a04d5000 ---p 000a5000 08:02 535950                     /opt/libreoffice4.1/program/libbasegfxlo.so
+7fa5a04d5000-7fa5a04d7000 rw-p 000a5000 08:02 535950                     /opt/libreoffice4.1/program/libbasegfxlo.so
+7fa5a04d7000-7fa5a0684000 r-xp 00000000 08:02 669163                     /opt/libreoffice4.1/ure/lib/libxml2.so.2
+7fa5a0684000-7fa5a0883000 ---p 001ad000 08:02 669163                     /opt/libreoffice4.1/ure/lib/libxml2.so.2
+7fa5a0883000-7fa5a088d000 rw-p 001ac000 08:02 669163                     /opt/libreoffice4.1/ure/lib/libxml2.so.2
+7fa5a088d000-7fa5a088e000 rw-p 00000000 00:00 0 
+7fa5a088e000-7fa5a092e000 r-xp 00000000 08:02 535937                     /opt/libreoffice4.1/program/libxmlscriptlo.so
+7fa5a092e000-7fa5a0b2d000 ---p 000a0000 08:02 535937                     /opt/libreoffice4.1/program/libxmlscriptlo.so
+7fa5a0b2d000-7fa5a0b35000 rw-p 0009f000 08:02 535937                     /opt/libreoffice4.1/program/libxmlscriptlo.so
+7fa5a0b35000-7fa5a0b36000 rw-p 00000000 00:00 0 
+7fa5a0b36000-7fa5a0b41000 r-xp 00000000 08:02 669140                     /opt/libreoffice4.1/ure/lib/libxmlreaderlo.so
+7fa5a0b41000-7fa5a0d40000 ---p 0000b000 08:02 669140                     /opt/libreoffice4.1/ure/lib/libxmlreaderlo.so
+7fa5a0d40000-7fa5a0d41000 rw-p 0000a000 08:02 669140                     /opt/libreoffice4.1/ure/lib/libxmlreaderlo.so
+7fa5a0d41000-7fa5a0d6d000 r-xp 00000000 08:02 669142                     /opt/libreoffice4.1/ure/lib/libunoidllo.so
+7fa5a0d6d000-7fa5a0f6c000 ---p 0002c000 08:02 669142                     /opt/libreoffice4.1/ure/lib/libunoidllo.so
+7fa5a0f6c000-7fa5a0f6e000 rw-p 0002b000 08:02 669142                     /opt/libreoffice4.1/ure/lib/libunoidllo.so
+7fa5a0f6e000-7fa5a0f88000 r-xp 00000000 08:02 669151                     /opt/libreoffice4.1/ure/lib/libreglo.so
+7fa5a0f88000-7fa5a1188000 ---p 0001a000 08:02 669151                     /opt/libreoffice4.1/ure/lib/libreglo.so
+7fa5a1188000-7fa5a1189000 rw-p 0001a000 08:02 669151                     /opt/libreoffice4.1/ure/lib/libreglo.so
+7fa5a1189000-7fa5a12eb000 r-xp 00000000 08:02 535992                     /opt/libreoffice4.1/program/libicuuc.so.51.1
+7fa5a12eb000-7fa5a14eb000 ---p 00162000 08:02 535992                     /opt/libreoffice4.1/program/libicuuc.so.51.1
+7fa5a14eb000-7fa5a14fd000 rw-p 00162000 08:02 535992                     /opt/libreoffice4.1/program/libicuuc.so.51.1
+7fa5a14fd000-7fa5a1500000 rw-p 00000000 00:00 0 
+7fa5a1500000-7fa5a1b3b000 r-xp 00000000 08:02 535959                     /opt/libreoffice4.1/program/libvcllo.so
+7fa5a1b3b000-7fa5a1d3a000 ---p 0063b000 08:02 535959                     /opt/libreoffice4.1/program/libvcllo.so
+7fa5a1d3a000-7fa5a1d75000 rw-p 0063a000 08:02 535959                     /opt/libreoffice4.1/program/libvcllo.so
+7fa5a1d75000-7fa5a1d7a000 rw-p 00000000 00:00 0 
+7fa5a1d7a000-7fa5a1ea5000 r-xp 00000000 08:02 535953                     /opt/libreoffice4.1/program/libutllo.so
+7fa5a1ea5000-7fa5a20a4000 ---p 0012b000 08:02 535953                     /opt/libreoffice4.1/program/libutllo.so
+7fa5a20a4000-7fa5a20b1000 rw-p 0012a000 08:02 535953                     /opt/libreoffice4.1/program/libutllo.so
+7fa5a20b1000-7fa5a212b000 r-xp 00000000 08:02 535936                     /opt/libreoffice4.1/program/libucbhelper.so
+7fa5a212b000-7fa5a232a000 ---p 0007a000 08:02 535936                     /opt/libreoffice4.1/program/libucbhelper.so
+7fa5a232a000-7fa5a2330000 rw-p 00079000 08:02 535936                     /opt/libreoffice4.1/program/libucbhelper.so
+7fa5a2330000-7fa5a2331000 rw-p 00000000 00:00 0 
+7fa5a2331000-7fa5a23af000 r-xp 00000000 08:02 535850                     /opt/libreoffice4.1/program/libtllo.so
+7fa5a23af000-7fa5a25af000 ---p 0007e000 08:02 535850                     /opt/libreoffice4.1/program/libtllo.so
+7fa5a25af000-7fa5a25b4000 rw-p 0007e000 08:02 535850                     /opt/libreoffice4.1/program/libtllo.so
+7fa5a25b4000-7fa5a295d000 r-xp 00000000 08:02 535930                     /opt/libreoffice4.1/program/libtklo.so
+7fa5a295d000-7fa5a2b5c000 ---p 003a9000 08:02 535930                     /opt/libreoffice4.1/program/libtklo.so
+7fa5a2b5c000-7fa5a2bc2000 rw-p 003a8000 08:02 535930                     /opt/libreoffice4.1/program/libtklo.so
+7fa5a2bc2000-7fa5a2bc6000 rw-p 00000000 00:00 0 
+7fa5a2bc6000-7fa5a2f6f000 r-xp 00000000 08:02 535947                     /opt/libreoffice4.1/program/libsvtlo.so
+7fa5a2f6f000-7fa5a316e000 ---p 003a9000 08:02 535947                     /opt/libreoffice4.1/program/libsvtlo.so
+7fa5a316e000-7fa5a31ac000 rw-p 003a8000 08:02 535947                     /opt/libreoffice4.1/program/libsvtlo.so
+7fa5a31ac000-7fa5a31ad000 rw-p 00000000 00:00 0 
+7fa5a31ad000-7fa5a32ba000 r-xp 00000000 08:02 535849                     /opt/libreoffice4.1/program/libsvllo.so
+7fa5a32ba000-7fa5a34b9000 ---p 0010d000 08:02 535849                     /opt/libreoffice4.1/program/libsvllo.so
+7fa5a34b9000-7fa5a34c5000 rw-p 0010c000 08:02 535849                     /opt/libreoffice4.1/program/libsvllo.so
+7fa5a34c5000-7fa5a34c6000 rw-p 00000000 00:00 0 
+7fa5a34c6000-7fa5a39b8000 r-xp 00000000 08:02 535941                     /opt/libreoffice4.1/program/libsfxlo.so
+7fa5a39b8000-7fa5a3bb8000 ---p 004f2000 08:02 535941                     /opt/libreoffice4.1/program/libsfxlo.so
+7fa5a3bb8000-7fa5a3bf9000 rw-p 004f2000 08:02 535941                     /opt/libreoffice4.1/program/libsfxlo.so
+7fa5a3bf9000-7fa5a3bfb000 rw-p 00000000 00:00 0 
+7fa5a3bfb000-7fa5a3c02000 r-xp 00000000 08:02 669145                     /opt/libreoffice4.1/ure/lib/libuno_salhelpergcc3.so.3
+7fa5a3c02000-7fa5a3e01000 ---p 00007000 08:02 669145                     /opt/libreoffice4.1/ure/lib/libuno_salhelpergcc3.so.3
+7fa5a3e01000-7fa5a3e02000 rw-p 00006000 08:02 669145                     /opt/libreoffice4.1/ure/lib/libuno_salhelpergcc3.so.3
+7fa5a3e02000-7fa5a3e32000 r-xp 00000000 08:02 530920                     /opt/libreoffice4.1/program/libi18nlangtag.so
+7fa5a3e32000-7fa5a4031000 ---p 00030000 08:02 530920                     /opt/libreoffice4.1/program/libi18nlangtag.so
+7fa5a4031000-7fa5a4034000 rw-p 0002f000 08:02 530920                     /opt/libreoffice4.1/program/libi18nlangtag.so
+7fa5a4034000-7fa5a4063000 r-xp 00000000 08:02 535876                     /opt/libreoffice4.1/program/libdeploymentmisclo.so
+7fa5a4063000-7fa5a4263000 ---p 0002f000 08:02 535876                     /opt/libreoffice4.1/program/libdeploymentmisclo.so
+7fa5a4263000-7fa5a4265000 rw-p 0002f000 08:02 535876                     /opt/libreoffice4.1/program/libdeploymentmisclo.so
+7fa5a4265000-7fa5a433d000 r-xp 00000000 08:02 669127                     /opt/libreoffice4.1/ure/lib/libuno_cppuhelpergcc3.so.3
+7fa5a433d000-7fa5a453d000 ---p 000d8000 08:02 669127                     /opt/libreoffice4.1/ure/lib/libuno_cppuhelpergcc3.so.3
+7fa5a453d000-7fa5a4548000 rw-p 000d8000 08:02 669127                     /opt/libreoffice4.1/ure/lib/libuno_cppuhelpergcc3.so.3
+7fa5a4548000-7fa5a4549000 rw-p 00000000 00:00 0 
+7fa5a4549000-7fa5a457b000 r-xp 00000000 08:02 669138                     /opt/libreoffice4.1/ure/lib/libuno_cppu.so.3
+7fa5a457b000-7fa5a477b000 ---p 00032000 08:02 669138                     /opt/libreoffice4.1/ure/lib/libuno_cppu.so.3
+7fa5a477b000-7fa5a477c000 rw-p 00032000 08:02 669138                     /opt/libreoffice4.1/ure/lib/libuno_cppu.so.3
+7fa5a477c000-7fa5a4901000 r-xp 00000000 08:02 530916                     /opt/libreoffice4.1/program/libcomphelper.so
+7fa5a4901000-7fa5a4b00000 ---p 00185000 08:02 530916                     /opt/libreoffice4.1/program/libcomphelper.so
+7fa5a4b00000-7fa5a4b14000 rw-p 00184000 08:02 530916                     /opt/libreoffice4.1/program/libcomphelper.so
+7fa5a4b14000-7fa5a4b15000 rw-p 00000000 00:00 0 
+7fa5a4b15000-7fa5a4b2a000 r-xp 00000000 08:02 917546                     /lib/x86_64-linux-gnu/libgcc_s.so.1
+7fa5a4b2a000-7fa5a4d2a000 ---p 00015000 08:02 917546                     /lib/x86_64-linux-gnu/libgcc_s.so.1
+7fa5a4d2a000-7fa5a4d2b000 rw-p 00015000 08:02 917546                     /lib/x86_64-linux-gnu/libgcc_s.so.1
+7fa5a4d2b000-7fa5a4dac000 r-xp 00000000 08:02 921411                     /lib/x86_64-linux-gnu/libm-2.13.so
+7fa5a4dac000-7fa5a4fab000 ---p 00081000 08:02 921411                     /lib/x86_64-linux-gnu/libm-2.13.so
+7fa5a4fab000-7fa5a4fac000 r--p 00080000 08:02 921411                     /lib/x86_64-linux-gnu/libm-2.13.so
+7fa5a4fac000-7fa5a4fad000 rw-p 00081000 08:02 921411                     /lib/x86_64-linux-gnu/libm-2.13.so
+7fa5a4fad000-7fa5a5095000 r-xp 00000000 08:02 1315179                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.17
+7fa5a5095000-7fa5a5295000 ---p 000e8000 08:02 1315179                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.17
+7fa5a5295000-7fa5a529d000 r--p 000e8000 08:02 1315179                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.17
+7fa5a529d000-7fa5a529f000 rw-p 000f0000 08:02 1315179                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.17
+7fa5a529f000-7fa5a52b4000 rw-p 00000000 00:00 0 
+7fa5a52b4000-7fa5a52bb000 r-xp 00000000 08:02 921424                     /lib/x86_64-linux-gnu/librt-2.13.so
+7fa5a52bb000-7fa5a54ba000 ---p 00007000 08:02 921424                     /lib/x86_64-linux-gnu/librt-2.13.so
+7fa5a54ba000-7fa5a54bb000 r--p 00006000 08:02 921424                     /lib/x86_64-linux-gnu/librt-2.13.so
+7fa5a54bb000-7fa5a54bc000 rw-p 00007000 08:02 921424                     /lib/x86_64-linux-gnu/librt-2.13.so
+7fa5a54bc000-7fa5a54be000 r-xp 00000000 08:02 921418                     /lib/x86_64-linux-gnu/libdl-2.13.so
+7fa5a54be000-7fa5a56be000 ---p 00002000 08:02 921418                     /lib/x86_64-linux-gnu/libdl-2.13.so
+7fa5a56be000-7fa5a56bf000 r--p 00002000 08:02 921418                     /lib/x86_64-linux-gnu/libdl-2.13.so
+7fa5a56bf000-7fa5a56c0000 rw-p 00003000 08:02 921418                     /lib/x86_64-linux-gnu/libdl-2.13.so
+7fa5a56c0000-7fa5a56d7000 r-xp 00000000 08:02 921422                     /lib/x86_64-linux-gnu/libpthread-2.13.so
+7fa5a56d7000-7fa5a58d6000 ---p 00017000 08:02 921422                     /lib/x86_64-linux-gnu/libpthread-2.13.so
+7fa5a58d6000-7fa5a58d7000 r--p 00016000 08:02 921422                     /lib/x86_64-linux-gnu/libpthread-2.13.so
+7fa5a58d7000-7fa5a58d8000 rw-p 00017000 08:02 921422                     /lib/x86_64-linux-gnu/libpthread-2.13.so
+7fa5a58d8000-7fa5a58dc000 rw-p 00000000 00:00 0 
+7fa5a58dc000-7fa5a5a5e000 r-xp 00000000 08:02 921404                     /lib/x86_64-linux-gnu/libc-2.13.so
+7fa5a5a5e000-7fa5a5c5d000 ---p 00182000 08:02 921404                     /lib/x86_64-linux-gnu/libc-2.13.so
+7fa5a5c5d000-7fa5a5c61000 r--p 00181000 08:02 921404                     /lib/x86_64-linux-gnu/libc-2.13.so
+7fa5a5c61000-7fa5a5c62000 rw-p 00185000 08:02 921404                     /lib/x86_64-linux-gnu/libc-2.13.so
+7fa5a5c62000-7fa5a5c67000 rw-p 00000000 00:00 0 
+7fa5a5c67000-7fa5a5cdc000 r-xp 00000000 08:02 535922                     /opt/libreoffice4.1/program/libsofficeapp.so
+7fa5a5cdc000-7fa5a5edb000 ---p 00075000 08:02 535922                     /opt/libreoffice4.1/program/libsofficeapp.so
+7fa5a5edb000-7fa5a5edf000 rw-p 00074000 08:02 535922                     /opt/libreoffice4.1/program/libsofficeapp.so
+7fa5a5edf000-7fa5a5f34000 r-xp 00000000 08:02 669158                     /opt/libreoffice4.1/ure/lib/libuno_sal.so.3
+7fa5a5f34000-7fa5a6133000 ---p 00055000 08:02 669158                     /opt/libreoffice4.1/ure/lib/libuno_sal.so.3
+7fa5a6133000-7fa5a6138000 rw-p 00054000 08:02 669158                     /opt/libreoffice4.1/ure/lib/libuno_sal.so.3
+7fa5a6138000-7fa5a6141000 rw-p 00000000 00:00 0 
+7fa5a6141000-7fa5a6161000 r-xp 00000000 08:02 921426                     /lib/x86_64-linux-gnu/ld-2.13.so
+7fa5a6161000-7fa5a6162000 r--p 00000000 00:00 0 
+7fa5a6162000-7fa5a6172000 rw-p 00000000 00:00 0 
+7fa5a6172000-7fa5a62e9000 r--p 00000000 08:02 1322011                    /usr/lib/locale/locale-archive
+7fa5a62e9000-7fa5a6342000 rw-p 00000000 00:00 0 
+7fa5a6344000-7fa5a6345000 rw-p 00000000 00:00 0 
+7fa5a6345000-7fa5a6346000 r-xs 00000000 08:04 6294248                    /home/aleph/.execoootd9Tkf (deleted)
+7fa5a6346000-7fa5a6347000 rw-s 00000000 08:04 6294248                    /home/aleph/.execoootd9Tkf (deleted)
+7fa5a6347000-7fa5a6348000 r-xs 00000000 08:04 6294224                    /home/aleph/.execoooehHQkr (deleted)
+7fa5a6348000-7fa5a6349000 rw-s 00000000 08:04 6294224                    /home/aleph/.execoooehHQkr (deleted)
+7fa5a6349000-7fa5a634a000 r-xs 00000000 08:04 6294217                    /home/aleph/.execoooYXfUnD (deleted)
+7fa5a634a000-7fa5a634b000 rw-s 00000000 08:04 6294217                    /home/aleph/.execoooYXfUnD (deleted)
+7fa5a634b000-7fa5a634c000 r--s 00000000 08:04 6295110                    /home/aleph/.local/share/mime/mime.cache
+7fa5a634c000-7fa5a6360000 rw-p 00000000 00:00 0 
+7fa5a6360000-7fa5a6361000 r--p 0001f000 08:02 921426                     /lib/x86_64-linux-gnu/ld-2.13.so
+7fa5a6361000-7fa5a6362000 rw-p 00020000 08:02 921426                     /lib/x86_64-linux-gnu/ld-2.13.so
+7fa5a6362000-7fa5a6363000 rw-p 00000000 00:00 0 
+7fff65f81000-7fff6607d000 rw-p 00000000 00:00 0                          [stack]
+7fff6619e000-7fff6619f000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 r-xp 00000000 00:00 0                  [vsyscall]
+
+VM Arguments:
+jvm_args: abort -Dorg.openoffice.native= -Duser.language=en -Duser.country=US 
+java_command: <unknown>
+Launcher Type: generic
+
+Environment Variables:
+JAVA_HOME=/usr/lib/jvm/java-6-openjdk-amd64/jre
+PATH=/home/aleph/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games
+USERNAME=aleph
+LD_LIBRARY_PATH=/usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/client:/usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/server:/usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64/native_threads:/usr/lib/jvm/java-6-openjdk-amd64/jre/lib/amd64
+SHELL=/bin/bash
+DISPLAY=:0.0
+
+Signal Handlers:
+SIGSEGV: [libjvm.so+0x84e640], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGBUS: [libjvm.so+0x84e640], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGFPE: [libjvm.so+0x6f1a20], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGPIPE: [libjvm.so+0x6f1a20], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGXFSZ: [libjvm.so+0x6f1a20], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGILL: [libjvm.so+0x6f1a20], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGUSR1: SIG_DFL, sa_mask[0]=0x00000000, sa_flags=0x00000000
+SIGUSR2: [libjvm.so+0x6f1dd0], sa_mask[0]=0x00000000, sa_flags=0x10000004
+SIGHUP: SIG_IGN, sa_mask[0]=0x00000000, sa_flags=0x00000000
+SIGINT: [libjvm.so+0x6f1f10], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGTERM: [libjvm.so+0x6f1f10], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+SIGQUIT: [libjvm.so+0x6f1f10], sa_mask[0]=0x7ffbfeff, sa_flags=0x10000004
+
+
+---------------  S Y S T E M  ---------------
+
+OS:7.5
+
+uname:Linux 3.2.0-4-amd64 #1 SMP Debian 3.2.57-3+deb7u1 x86_64
+libc:glibc 2.13 NPTL 2.13 
+rlimit: STACK 8192k, CORE 0k, NPROC 62642, NOFILE 4096, AS infinity
+load average:0.04 0.13 0.13
+
+/proc/meminfo:
+MemTotal:        8030372 kB
+MemFree:          164944 kB
+Buffers:          276480 kB
+Cached:          4806268 kB
+SwapCached:         4760 kB
+Active:          6248776 kB
+Inactive:        1060948 kB
+Active(anon):    2076248 kB
+Inactive(anon):   455260 kB
+Active(file):    4172528 kB
+Inactive(file):   605688 kB
+Unevictable:          32 kB
+Mlocked:              32 kB
+SwapTotal:       1952764 kB
+SwapFree:        1896472 kB
+Dirty:                88 kB
+Writeback:            12 kB
+AnonPages:       2223232 kB
+Mapped:           277020 kB
+Shmem:            304272 kB
+Slab:             469640 kB
+SReclaimable:     265236 kB
+SUnreclaim:       204404 kB
+KernelStack:        3664 kB
+PageTables:        37052 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5967948 kB
+Committed_AS:    4423968 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:      370288 kB
+VmallocChunk:   34359294200 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+DirectMap4k:       73728 kB
+DirectMap2M:     8157184 kB
+
+
+CPU:total 4 (4 cores per cpu, 1 threads per core) family 6 model 58 stepping 9, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, tsc, tscinvbit, tscinv
+
+/proc/cpuinfo:
+processor	: 0
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 58
+model name	: Intel(R) Core(TM) i5-3470S CPU @ 2.90GHz
+stepping	: 9
+microcode	: 0x15
+cpu MHz		: 1600.000
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 4
+core id		: 0
+cpu cores	: 4
+apicid		: 0
+initial apicid	: 0
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm ida arat epb xsaveopt pln pts dtherm tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms
+bogomips	: 5787.76
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 36 bits physical, 48 bits virtual
+power management:
+
+processor	: 1
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 58
+model name	: Intel(R) Core(TM) i5-3470S CPU @ 2.90GHz
+stepping	: 9
+microcode	: 0x15
+cpu MHz		: 1600.000
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 4
+core id		: 1
+cpu cores	: 4
+apicid		: 2
+initial apicid	: 2
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm ida arat epb xsaveopt pln pts dtherm tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms
+bogomips	: 5786.59
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 36 bits physical, 48 bits virtual
+power management:
+
+processor	: 2
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 58
+model name	: Intel(R) Core(TM) i5-3470S CPU @ 2.90GHz
+stepping	: 9
+microcode	: 0x15
+cpu MHz		: 1600.000
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 4
+core id		: 2
+cpu cores	: 4
+apicid		: 4
+initial apicid	: 4
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm ida arat epb xsaveopt pln pts dtherm tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms
+bogomips	: 5786.58
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 36 bits physical, 48 bits virtual
+power management:
+
+processor	: 3
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 58
+model name	: Intel(R) Core(TM) i5-3470S CPU @ 2.90GHz
+stepping	: 9
+microcode	: 0x15
+cpu MHz		: 1600.000
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 4
+core id		: 3
+cpu cores	: 4
+apicid		: 6
+initial apicid	: 6
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm ida arat epb xsaveopt pln pts dtherm tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms
+bogomips	: 5786.58
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 36 bits physical, 48 bits virtual
+power management:
+
+
+
+Memory: 4k page, physical 8030372k(164944k free), swap 1952764k(1896472k free)
+
+vm_info: OpenJDK 64-Bit Server VM (23.25-b01) for linux-amd64 JRE (1.6.0_31-b31), built on Apr 24 2014 11:42:30 by "buildd" with gcc 4.7.2
+
+time: Mon Jan  5 14:13:07 2015
+elapsed time: 7606034 seconds
+
