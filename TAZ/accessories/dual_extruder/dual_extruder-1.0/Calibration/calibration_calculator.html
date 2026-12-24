@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+<title>LulzBot Dual Extruder Calibration Calculator</title>
+<!-- non-secure script source leads to security error and manual user interaction -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script> 
+<script type="text/javascript">
+
+$(document).ready(function(){
+	$('.display').prop('readonly',true)
+                     .click(function(){
+			alert('Not editable.');
+		     });
+	
+
+	$('.userinput').keyup(function(){
+		var allInputReceived=true;
+		$('.userinput').each(function(index) {
+			allInputReceived = allInputReceived && ($(this).val() != '');
+
+			if(!allInputReceived) {
+				return false; //break loop
+			}
+		});
+
+		if(allInputReceived) {
+			var oldX = parseFloat($('#oldx').val());
+			var oldY = parseFloat($('#oldy').val());
+			var lGap = parseFloat($('#lgap').val());
+			var tGap = parseFloat($('#tgap').val());
+			var rGap = parseFloat($('#rgap').val());
+			var bGap = parseFloat($('#bgap').val());
+
+			var newY = ((bGap - tGap) / 2) + oldY;
+			var newX = ((lGap - rGap) / 2) + oldX;
+
+			$('#newx').val(newX.toFixed(3));
+			$('#newy').val(newY.toFixed(3));
+		} else {
+			$('.display').val('');
+		}
+	});
+});
+
+</script>
+</head>
+<body>
+<h1>LulzBot Dual Extruder Calibration Calculator</h1>
+
+<div>old x</div>
+<input type="text" id="oldx" class="userinput"></input>
+
+<div>old y</div>
+<input type="text" id="oldy" class="userinput"></input>
+
+<div>left gap</div>
+<input type="text" id="lgap" class="userinput"></input>
+
+<div>top gap</div>
+<input type="text" id="tgap" class="userinput"></input>
+
+<div>right gap</div>
+<input type="text" id="rgap" class="userinput"></input>
+
+<div>bottom gap</div>
+<input type="text" id="bgap" class="userinput"></input>
+<hr>
+<div>new x</div>
+<input type="text" id="newx" class="display"></input>
+
+<div>new y</div>
+<input type="text" id="newy" class="display"></input>
+
+</body>
+</html>
